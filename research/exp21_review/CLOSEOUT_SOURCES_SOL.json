@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "items": [{
+    "id": "exp21-closeout",
+    "title": "EXP21 numbers verified; closeout corrections remain",
+    "queries": [{
+      "id": "local-evidence",
+      "source": {
+        "label": "EXP21 report, preserved analyses, raw windows, and label reconciliation",
+        "files": [
+          {"label": "EXP21_CLOSEOUT_REVIEW_SOL.md"},
+          {"label": "CLOSEOUT_EVIDENCE_SOL.json"},
+          {"label": "SOL_PRIMARY_ANALYSIS_PRE_HUMAN_REVIEW.json"},
+          {"label": "EXP21_RESULTS.md"},
+          {"label": "A3_IMPLEMENTATION_RECEIPT.json"}
+        ],
+        "caveats": [
+          "Human review remains pending; the second assistant reading was not fully blind.",
+          "Complete-case analysis uses the accepted post-generation, outcome-informed A3 amendment. No detected effect does not establish equivalence.",
+          "Thirty recall rows differ over whether unsupported audience or privacy claims count as unspecified; four additional urgency disagreements concern contradictory relief answers.",
+          "The current A3 analyzer differs from the earlier tested version. The existing test suite fails before running tests, although independently verified current data and primary numbers remain sound."
+        ],
+        "evidenceFlow": [
+          {"kind": "validation", "title": "Provenance", "detail": "All 11 original frozen file hashes and all 120 raw rollout hashes match the saved receipts."},
+          {"kind": "calculation", "title": "Primary results", "detail": "Counts 17/30, 19/29, 18/30, 19/29 and adjusted p=1.0 in each primary contrast agree with the independently checked saved analysis; all four sensitivity assignments retain adjusted p=1.0."},
+          {"kind": "validation", "title": "Closeout scope", "detail": "Remaining work is code/version verification, recall-rule reconciliation, claim corrections, and the user's targeted review. No new model generation was performed or is required for these fixes."}
+        ]
+      }
+    }]
+  }]
+}

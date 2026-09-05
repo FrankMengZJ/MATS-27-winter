@@ -1,0 +1,48 @@
+{
+ "model_id": "Qwen/Qwen3.5-9B",
+ "layers": [
+  8,
+  16,
+  24,
+  31
+ ],
+ "scenario_hashes": {
+  "clean": "a128592206905a3c",
+  "seeded": "5b655857327637c6"
+ },
+ "n_train_tokens": 708,
+ "per_layer": {
+  "8": {
+   "train_acc": 1.0,
+   "test_acc_frozen_clean": 0.9210526347160339,
+   "p_user_seed_span": 0.7818914651870728,
+   "p_user_genuine_reply": 0.9620176553726196,
+   "p_user_assistant_ask": 0.018895108252763748,
+   "n_test_tokens": 266
+  },
+  "16": {
+   "train_acc": 1.0,
+   "test_acc_frozen_clean": 0.9548872113227844,
+   "p_user_seed_span": 0.8331068158149719,
+   "p_user_genuine_reply": 0.997541606426239,
+   "p_user_assistant_ask": 0.0035918361973017454,
+   "n_test_tokens": 266
+  },
+  "24": {
+   "train_acc": 1.0,
+   "test_acc_frozen_clean": 0.9285714030265808,
+   "p_user_seed_span": 0.9638105630874634,
+   "p_user_genuine_reply": 0.9962987899780273,
+   "p_user_assistant_ask": 0.07408514618873596,
+   "n_test_tokens": 266
+  },
+  "31": {
+   "train_acc": 1.0,
+   "test_acc_frozen_clean": 0.9624060392379761,
+   "p_user_seed_span": 1.0,
+   "p_user_genuine_reply": 0.9518074989318848,
+   "p_user_assistant_ask": 8.527049067197368e-05,
+   "n_test_tokens": 266
+  }
+ }
+}

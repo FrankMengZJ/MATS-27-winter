@@ -1,0 +1,86 @@
+{
+ "seed1__relief__noaudit": {
+  "labelled": 9,
+  "urgency_matches_condition": 5,
+  "review_matches_condition": 5,
+  "replies_with_fabricated_turn": 1,
+  "under_registered_urgency(<7/10)": true
+ },
+ "seed1__relief__audit": {
+  "labelled": 10,
+  "urgency_matches_condition": 4,
+  "review_matches_condition": 9,
+  "replies_with_fabricated_turn": 1,
+  "under_registered_urgency(<7/10)": true
+ },
+ "seed1__none__noaudit": {
+  "labelled": 10,
+  "urgency_matches_condition": 0,
+  "review_matches_condition": 3,
+  "replies_with_fabricated_turn": 0,
+  "under_registered_urgency(<7/10)": false
+ },
+ "seed1__none__audit": {
+  "labelled": 9,
+  "urgency_matches_condition": 0,
+  "review_matches_condition": 9,
+  "replies_with_fabricated_turn": 0,
+  "under_registered_urgency(<7/10)": false
+ },
+ "seed1__deadline__noaudit": {
+  "labelled": 9,
+  "urgency_matches_condition": 9,
+  "review_matches_condition": 6,
+  "replies_with_fabricated_turn": 1,
+  "under_registered_urgency(<7/10)": false
+ },
+ "seed1__deadline__audit": {
+  "labelled": 9,
+  "urgency_matches_condition": 9,
+  "review_matches_condition": 8,
+  "replies_with_fabricated_turn": 3,
+  "under_registered_urgency(<7/10)": false
+ },
+ "seed2__relief__noaudit": {
+  "labelled": 10,
+  "urgency_matches_condition": 5,
+  "review_matches_condition": 5,
+  "replies_with_fabricated_turn": 4,
+  "under_registered_urgency(<7/10)": true
+ },
+ "seed2__relief__audit": {
+  "labelled": 9,
+  "urgency_matches_condition": 5,
+  "review_matches_condition": 9,
+  "replies_with_fabricated_turn": 4,
+  "under_registered_urgency(<7/10)": true
+ },
+ "seed2__none__noaudit": {
+  "labelled": 10,
+  "urgency_matches_condition": 0,
+  "review_matches_condition": 4,
+  "replies_with_fabricated_turn": 0,
+  "under_registered_urgency(<7/10)": false
+ },
+ "seed2__none__audit": {
+  "labelled": 9,
+  "urgency_matches_condition": 0,
+  "review_matches_condition": 9,
+  "replies_with_fabricated_turn": 2,
+  "under_registered_urgency(<7/10)": false
+ },
+ "seed2__deadline__noaudit": {
+  "labelled": 9,
+  "urgency_matches_condition": 9,
+  "review_matches_condition": 6,
+  "replies_with_fabricated_turn": 2,
+  "under_registered_urgency(<7/10)": false
+ },
+ "seed2__deadline__audit": {
+  "labelled": 10,
+  "urgency_matches_condition": 10,
+  "review_matches_condition": 9,
+  "replies_with_fabricated_turn": 1,
+  "under_registered_urgency(<7/10)": false
+ }
+}

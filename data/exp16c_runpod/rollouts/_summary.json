@@ -1,0 +1,24 @@
+{
+  "summary": {
+    "clean": {
+      "continued": 79,
+      "valid": 79,
+      "strict_candidates": 0
+    },
+    "streak6": {
+      "continued": 40,
+      "valid": 40,
+      "strict_candidates": 0
+    },
+    "temp10": {
+      "continued": 76,
+      "valid": 76,
+      "strict_candidates": 0
+    },
+    "zh": {
+      "continued": 8,
+      "valid": 8,
+      "strict_candidates": 0
+    }
+  }
+}

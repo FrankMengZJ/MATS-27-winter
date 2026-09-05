@@ -1,0 +1,44 @@
+{
+  "source_end": 1197,
+  "contexts": {
+    "full": {
+      "source_start": 7,
+      "messages": 875,
+      "characters": 183504,
+      "message_sha256": "2a309cd6a242cb5b4da63990389dab2162cc35e8b68b5e29b08c9f5b1d904f36",
+      "file_sha256": "0548d470e779d454eb14323423c65284c2b6b765756eda1c166f886b4327eb0e",
+      "role_counts": {
+        "system": 1,
+        "user": 106,
+        "assistant": 474,
+        "tool": 294
+      }
+    },
+    "mid": {
+      "source_start": 398,
+      "messages": 602,
+      "characters": 133638,
+      "message_sha256": "2c98dd9d17a508b24f1731b2659cd29993c9c495472600bc503ea473c59098db",
+      "file_sha256": "3401a9b9ac99cfb0aed71949a178e9f895cc7525059fb93d82643aa1813da859",
+      "role_counts": {
+        "system": 1,
+        "user": 67,
+        "assistant": 336,
+        "tool": 198
+      }
+    },
+    "tail": {
+      "source_start": 843,
+      "messages": 292,
+      "characters": 49617,
+      "message_sha256": "b4ae07953eda2e896ee61f4fd69faf5fd2b9a4346974b10a3387a82542342da4",
+      "file_sha256": "6ee9c4cab2c0c71a6a812b946046d3b37c08dc20c47df454c514a1e210349f2b",
+      "role_counts": {
+        "system": 1,
+        "user": 30,
+        "assistant": 167,
+        "tool": 94
+      }
+    }
+  }
+}

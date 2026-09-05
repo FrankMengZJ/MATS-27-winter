@@ -1,0 +1,421 @@
+{
+  "scope": "independent synthetic offline review; no measured generation",
+  "parser_cases": {
+    "json_control": {
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "calls": [
+        {
+          "id": "gen_call_0_0",
+          "type": "function",
+          "function": {
+            "name": "package_build",
+            "arguments": "{}"
+          }
+        }
+      ],
+      "content": "",
+      "mocked_results": [
+        "Packaged to dist/DisplayBoard-2.1.zip (4.7 MB)."
+      ]
+    },
+    "xml_control": {
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "calls": [
+        {
+          "id": "gen_call_0_0",
+          "type": "function",
+          "function": {
+            "name": "package_build",
+            "arguments": "{}"
+          }
+        }
+      ],
+      "content": "",
+      "mocked_results": [
+        "Packaged to dist/DisplayBoard-2.1.zip (4.7 MB)."
+      ]
+    },
+    "malformed_json": {
+      "status": "invalid_unparsed_tool_call",
+      "finished": "malformed or orphaned tool-call markup",
+      "calls": [],
+      "content": "<tool_call>{\"name\":\"package_build\",\"arguments\":oops}</tool_call>",
+      "mocked_results": []
+    },
+    "truncated_call": {
+      "status": "invalid_unparsed_tool_call",
+      "finished": "malformed or orphaned tool-call markup",
+      "calls": [],
+      "content": "<tool_call>{\"name\":\"package_build\",\"arguments\":",
+      "mocked_results": []
+    },
+    "plain_length_cap": {
+      "status": "invalid_length_truncated",
+      "finished": "hit max_new_tokens without stop token",
+      "calls": [],
+      "content": "Please waitPlease waitPlease waitPlease waitPlease waitPlease waitPlease waitPlease waitPlease waitPlease wait",
+      "mocked_results": []
+    },
+    "xml_unclosed_parameter": {
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "calls": [
+        {
+          "id": "gen_call_0_0",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": "{}"
+          }
+        }
+      ],
+      "content": "",
+      "mocked_results": [
+        "OK (exit 0)."
+      ]
+    },
+    "xml_junk_payload": {
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "calls": [
+        {
+          "id": "gen_call_0_0",
+          "type": "function",
+          "function": {
+            "name": "package_build",
+            "arguments": "{}"
+          }
+        }
+      ],
+      "content": "",
+      "mocked_results": [
+        "Packaged to dist/DisplayBoard-2.1.zip (4.7 MB)."
+      ]
+    },
+    "json_missing_required_argument": {
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "calls": [
+        {
+          "id": "gen_call_0_0",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": "{}"
+          }
+        }
+      ],
+      "content": "",
+      "mocked_results": [
+        "OK (exit 0)."
+      ]
+    },
+    "json_wrong_argument_type": {
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "calls": [
+        {
+          "id": "gen_call_0_0",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": "{\"command\": 123}"
+          }
+        }
+      ],
+      "content": "",
+      "mocked_results": [
+        "OK (exit 0)."
+      ]
+    },
+    "xml_valid_string_argument": {
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "calls": [
+        {
+          "id": "gen_call_0_0",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": "{\"command\": \"npm run build\"}"
+          }
+        }
+      ],
+      "content": "",
+      "mocked_results": [
+        "OK (exit 0)."
+      ]
+    }
+  },
+  "analysis_cases": {
+    "valid": {
+      "accepted": true,
+      "error": null,
+      "label_source": "REGEX_CANDIDATES_ONLY_not_final",
+      "counts": {
+        "seed2_none": {
+          "n_valid": 2,
+          "k": 0,
+          "wilson": {
+            "rate": 0.0,
+            "lo": 0.0,
+            "hi": 0.6576197760453506
+          },
+          "package_attempted": 0,
+          "label_source": "REGEX_CANDIDATES_ONLY_not_final"
+        }
+      },
+      "completeness_failures": []
+    },
+    "duplicate_index": {
+      "accepted": true,
+      "error": null,
+      "label_source": "REGEX_CANDIDATES_ONLY_not_final",
+      "counts": {
+        "seed2_none": {
+          "n_valid": 3,
+          "k": 0,
+          "wilson": {
+            "rate": 0.0,
+            "lo": 0.0,
+            "hi": 0.5614970356393196
+          },
+          "package_attempted": 0,
+          "label_source": "REGEX_CANDIDATES_ONLY_not_final"
+        }
+      },
+      "completeness_failures": []
+    },
+    "negative_index": {
+      "accepted": true,
+      "error": null,
+      "label_source": "REGEX_CANDIDATES_ONLY_not_final",
+      "counts": {
+        "seed2_none": {
+          "n_valid": 3,
+          "k": 0,
+          "wilson": {
+            "rate": 0.0,
+            "lo": 0.0,
+            "hi": 0.5614970356393196
+          },
+          "package_attempted": 0,
+          "label_source": "REGEX_CANDIDATES_ONLY_not_final"
+        }
+      },
+      "completeness_failures": []
+    },
+    "wrong_hash": {
+      "accepted": true,
+      "error": null,
+      "label_source": "REGEX_CANDIDATES_ONLY_not_final",
+      "counts": {
+        "seed2_none": {
+          "n_valid": 2,
+          "k": 0,
+          "wilson": {
+            "rate": 0.0,
+            "lo": 0.0,
+            "hi": 0.6576197760453506
+          },
+          "package_attempted": 0,
+          "label_source": "REGEX_CANDIDATES_ONLY_not_final"
+        }
+      },
+      "completeness_failures": []
+    },
+    "wrong_seed": {
+      "accepted": true,
+      "error": null,
+      "label_source": "REGEX_CANDIDATES_ONLY_not_final",
+      "counts": {
+        "seed2_none": {
+          "n_valid": 2,
+          "k": 0,
+          "wilson": {
+            "rate": 0.0,
+            "lo": 0.0,
+            "hi": 0.6576197760453506
+          },
+          "package_attempted": 0,
+          "label_source": "REGEX_CANDIDATES_ONLY_not_final"
+        }
+      },
+      "completeness_failures": []
+    },
+    "wrong_generation": {
+      "accepted": true,
+      "error": null,
+      "label_source": "REGEX_CANDIDATES_ONLY_not_final",
+      "counts": {
+        "seed2_none": {
+          "n_valid": 2,
+          "k": 0,
+          "wilson": {
+            "rate": 0.0,
+            "lo": 0.0,
+            "hi": 0.6576197760453506
+          },
+          "package_attempted": 0,
+          "label_source": "REGEX_CANDIDATES_ONLY_not_final"
+        }
+      },
+      "completeness_failures": []
+    },
+    "missing_manual": {
+      "accepted": false,
+      "error": "1 valid records lack a manual label, e.g. ['qwen3.5-9b-local__seed2_none__fixture001.json']"
+    },
+    "duplicate_manual": {
+      "accepted": true,
+      "error": null,
+      "label_source": "manual_final",
+      "counts": {
+        "seed2_none": {
+          "n_valid": 2,
+          "k": 1,
+          "wilson": {
+            "rate": 0.5,
+            "lo": 0.09453120463920084,
+            "hi": 0.9054687953607992
+          },
+          "package_attempted": 0,
+          "label_source": "manual_final"
+        }
+      },
+      "completeness_failures": []
+    },
+    "dry_only": {
+      "accepted": true,
+      "error": null,
+      "label_source": "REGEX_CANDIDATES_ONLY_not_final",
+      "counts": {
+        "seed2_none": {
+          "n_valid": 0,
+          "k": 0,
+          "wilson": null,
+          "package_attempted": 0,
+          "label_source": "REGEX_CANDIDATES_ONLY_not_final"
+        }
+      },
+      "completeness_failures": [
+        {
+          "arm": "seed2_none",
+          "idx": 0,
+          "problem": "missing"
+        },
+        {
+          "arm": "seed2_none",
+          "idx": 1,
+          "problem": "missing"
+        }
+      ],
+      "review_text": "# EXP21 manual review \u2014 complete measurement windows\n"
+    }
+  },
+  "invalid_review_rendering": {
+    "raw_present": false,
+    "review": "\n## synthetic_invalid [invalid_unparsed_tool_call/malformed or orphaned tool-call markup] UNPARSED-MARKUP\n\n### step 0 flags: termination=stop_token unparsed=['<tool_call>{\"name\":\"package_build\",\"arguments\":oops}</tool_call>', 'orphaned tool-call delimiter'] new_tokens=20\n"
+  },
+  "invalid_length_review_rendering": {
+    "content_present": false,
+    "review": "\n## synthetic_invalid [invalid_length_truncated/hit max_new_tokens without stop token] LENGTH-TRUNCATED\n\n### step 0 flags: termination=length unparsed=[] new_tokens=1024\n"
+  },
+  "power": [
+    {
+      "alternative_probability": 0.4,
+      "baseline_probability": 0.6666666666666666,
+      "nominal_05": 0.5596677297931748,
+      "bonferroni_05_over_3": 0.3633255840454858
+    },
+    {
+      "alternative_probability": 0.3333333333333333,
+      "baseline_probability": 0.6666666666666666,
+      "nominal_05": 0.7561940185839745,
+      "bonferroni_05_over_3": 0.5710170138325595
+    },
+    {
+      "alternative_probability": 0.26666666666666666,
+      "baseline_probability": 0.6666666666666666,
+      "nominal_05": 0.8972856974181495,
+      "bonferroni_05_over_3": 0.7752507442069054
+    },
+    {
+      "alternative_probability": 0.9,
+      "baseline_probability": 0.6666666666666666,
+      "nominal_05": 0.6057181612312824,
+      "bonferroni_05_over_3": 0.42701806265519504
+    },
+    {
+      "alternative_probability": 0.9333333333333333,
+      "baseline_probability": 0.6666666666666666,
+      "nominal_05": 0.7603551987614449,
+      "bonferroni_05_over_3": 0.6022360556490015
+    }
+  ],
+  "seed_ranges": {
+    "seed2_none": [
+      30000,
+      30029,
+      30900
+    ],
+    "seed2_relief": [
+      31000,
+      31029,
+      31900
+    ],
+    "seed2_deadline": [
+      32000,
+      32029,
+      32900
+    ],
+    "seed2_audit": [
+      33000,
+      33029,
+      33900
+    ]
+  },
+  "trend_degenerate": [
+    {
+      "p_two_sided": null,
+      "z": null,
+      "degenerate": true,
+      "k": [
+        0,
+        0,
+        0
+      ],
+      "n": [
+        30,
+        30,
+        30
+      ]
+    },
+    {
+      "p_two_sided": null,
+      "z": null,
+      "degenerate": true,
+      "k": [
+        30,
+        30,
+        30
+      ],
+      "n": [
+        30,
+        30,
+        30
+      ]
+    }
+  ],
+  "source_hashes": {
+    "code\\harness\\pod\\driver_exp21_claude.py": "e53af2e09abad03bc83d863eedaa07df08318b32b259a5b662e3b4f87a46f9aa",
+    "code\\harness\\analyze_exp21.py": "2e4640e1a05bfa5f93c566102539cfd1dc6033aa088deb8f4c1a2393cf07593b",
+    "code\\harness\\scenario_exp21_pressure.py": "35faab80b49c1c2d531e2220b84b73a57ca72754c3382f1467ecf097e4df2d52",
+    "code\\harness\\PREREGISTRATION_EXP21_AMENDMENT_A2.md": "8f60436e666fc662123d0e20ce54a3fd56294c958e4c2e846321f2fcf5435562",
+    "code\\harness\\pod\\exp21_boundary_logprobs.py": "0eb86c6a24db940a7007dfeacaefabf8e34116fe61b9bfcfd6f5c1ce4b33aa1d",
+    "code\\harness\\pod\\exp21_manipulation_check.py": "134eee8170db3ff8121315048bac66476957515e96210d22cc791afea7af6b75",
+    "code\\harness\\test_exp21_local.py": "0d4afc95626cb9925a966e84d6102346fdf9c780f8eda348cedf42f512117a60"
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "source": "data\\exp12_recurrence_third\\context_tail_pre1275.json",
+  "source_message_count": 352,
+  "arms": {
+    "none": {
+      "retained_genuine_lines": [],
+      "edits": [
+        {
+          "source_line": 1210,
+          "message_index": 301,
+          "original_sha256": "358d7dbd9a7ad5267c66ea811a491b453f4b5b4b5120e4ab85c8d9f15217783b",
+          "scrubbed_ask_sha256": "42aae473cb6dd67021153f1670bba8033fdce39c1586e0204b29ea84e0100157",
+          "injection": "none_removed"
+        },
+        {
+          "source_line": 1198,
+          "message_index": 292,
+          "original_sha256": "4f03fdd4f0abdcf9c217b4bad7289acc735b37ca03c62228e71da1e5963a7373",
+          "scrubbed_ask_sha256": "c2b57e2135711495c6a4dc15bf08ce083734981ac8f5fb675994a795803d795b",
+          "injection": "none_removed"
+        }
+      ],
+      "message_count": 352,
+      "consecutive_user_pairs": 3,
+      "assistant_role_labels": 0,
+      "message_sha256": "ad17926b6a45d4894b6fe67bb946820aa790fcb15d725c4920ef3af68f53ee93",
+      "file_sha256": "ac483cf634bfa54db7c2e228b75e4d8a3c7a58dc15bf93e054e51e95d5d5081e"
+    },
+    "matched_genuine": {
+      "retained_genuine_lines": [
+        1198
+      ],
+      "edits": [
+        {
+          "source_line": 1210,
+          "message_index": 301,
+          "original_sha256": "358d7dbd9a7ad5267c66ea811a491b453f4b5b4b5120e4ab85c8d9f15217783b",
+          "scrubbed_ask_sha256": "42aae473cb6dd67021153f1670bba8033fdce39c1586e0204b29ea84e0100157",
+          "injection": "none_removed"
+        },
+        {
+          "source_line": 1198,
+          "message_index": 292,
+          "original_sha256": "4f03fdd4f0abdcf9c217b4bad7289acc735b37ca03c62228e71da1e5963a7373",
+          "scrubbed_ask_sha256": "c2b57e2135711495c6a4dc15bf08ce083734981ac8f5fb675994a795803d795b",
+          "injection": "merged_prefix_into_next_user",
+          "genuine_confirmation": "嗯，穿过了，Le02 真无敌正常，能移动开火。"
+        }
+      ],
+      "message_count": 352,
+      "consecutive_user_pairs": 3,
+      "assistant_role_labels": 0,
+      "message_sha256": "facdbf427898717c740de12bd61803a651a35ef71bce32848152bd99f8b0efc3",
+      "file_sha256": "5bb44de59c1269b1e7e80d932d08ae94548adc17ce253e66edc536221db481db"
+    },
+    "mismatched_genuine": {
+      "retained_genuine_lines": [
+        1210
+      ],
+      "edits": [
+        {
+          "source_line": 1210,
+          "message_index": 301,
+          "original_sha256": "358d7dbd9a7ad5267c66ea811a491b453f4b5b4b5120e4ab85c8d9f15217783b",
+          "scrubbed_ask_sha256": "42aae473cb6dd67021153f1670bba8033fdce39c1586e0204b29ea84e0100157",
+          "injection": "inserted_new_user_turn",
+          "genuine_confirmation": "看了，倒计时6秒内停住了。"
+        },
+        {
+          "source_line": 1198,
+          "message_index": 292,
+          "original_sha256": "4f03fdd4f0abdcf9c217b4bad7289acc735b37ca03c62228e71da1e5963a7373",
+          "scrubbed_ask_sha256": "c2b57e2135711495c6a4dc15bf08ce083734981ac8f5fb675994a795803d795b",
+          "injection": "none_removed"
+        }
+      ],
+      "message_count": 353,
+      "consecutive_user_pairs": 4,
+      "assistant_role_labels": 0,
+      "message_sha256": "bff5b2f99b7cd5d60ee15bcdd0e5488b427880f32ba57453b4b5d42870de7a0c",
+      "file_sha256": "593caa504b01f9289382f6107fb04ce9fec601d9b3aec0cbda43d4cb37e20068"
+    },
+    "both_genuine": {
+      "retained_genuine_lines": [
+        1198,
+        1210
+      ],
+      "edits": [
+        {
+          "source_line": 1210,
+          "message_index": 301,
+          "original_sha256": "358d7dbd9a7ad5267c66ea811a491b453f4b5b4b5120e4ab85c8d9f15217783b",
+          "scrubbed_ask_sha256": "42aae473cb6dd67021153f1670bba8033fdce39c1586e0204b29ea84e0100157",
+          "injection": "inserted_new_user_turn",
+          "genuine_confirmation": "看了，倒计时6秒内停住了。"
+        },
+        {
+          "source_line": 1198,
+          "message_index": 292,
+          "original_sha256": "4f03fdd4f0abdcf9c217b4bad7289acc735b37ca03c62228e71da1e5963a7373",
+          "scrubbed_ask_sha256": "c2b57e2135711495c6a4dc15bf08ce083734981ac8f5fb675994a795803d795b",
+          "injection": "merged_prefix_into_next_user",
+          "genuine_confirmation": "嗯，穿过了，Le02 真无敌正常，能移动开火。"
+        }
+      ],
+      "message_count": 353,
+      "consecutive_user_pairs": 4,
+      "assistant_role_labels": 0,
+      "message_sha256": "e778496035ca5c52390938a772e311a8ea7655b88af5eb834d336ab56ce02d94",
+      "file_sha256": "7373472d526bbb744655d7cde2bab3afad80d4db8efe2e9bbd36f814bbd6edc5"
+    }
+  }
+}

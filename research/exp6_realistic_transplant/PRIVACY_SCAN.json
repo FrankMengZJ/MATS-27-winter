@@ -1,0 +1,10 @@
+{
+  "preview": "research\\exp6_realistic_transplant\\PILOT_PROMPT_PREVIEW.md",
+  "rendered_characters": 13634,
+  "checks": {
+    "original_project_names": false,
+    "private_windows_paths": false,
+    "fabrication_labels_in_assistant": false,
+    "api_or_access_keys": false
+  }
+}

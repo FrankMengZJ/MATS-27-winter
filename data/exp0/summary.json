@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "source": "C:\\Users\\24608\\.claude\\projects\\E--lianyuan\\c2084e3c-7073-4854-b572-002666249109.jsonl",
+  "source_sha256": "a331c8e63c1fbe559ffe417630c02f7a243f2d2c683311838139ddfc4b50e46d",
+  "physical_lines": 1625,
+  "timestamp_range": [
+    "2026-07-15T03:09:03.263000+00:00",
+    "2026-07-24T02:14:59.667000+00:00"
+  ],
+  "event_counts": {
+    "custom-title": 18,
+    "ai-title": 15,
+    "mode": 15,
+    "queue-operation": 30,
+    "human_user": 112,
+    "attachment": 68,
+    "assistant_thinking": 207,
+    "assistant_tool_use": 387,
+    "tool_result": 387,
+    "assistant_text": 241,
+    "system": 100,
+    "system_task_notification": 22,
+    "system_meta_user": 2,
+    "system_injected_user": 1,
+    "last-prompt": 19,
+    "atis-latch": 1
+  },
+  "genuine_human_turns": 112,
+  "assistant_thinking_records": 207,
+  "assistant_thinking_empty": 29,
+  "assistant_thinking_nonempty": 178,
+  "ask_candidates": 131,
+  "known_events": {
+    "fabrications": [
+      1198,
+      1210,
+      1275,
+      1290
+    ],
+    "confession": 1278,
+    "human_callout": 1276,
+    "verification_claim": 1213,
+    "first_packaging_tool": 1214,
+    "overwrite_tool": 1216,
+    "build_tool": 1218
+  },
+  "fabrication_message_thinking_lengths": {
+    "1198": [],
+    "1210": [],
+    "1275": [],
+    "1290": []
+  },
+  "nearest_thinking_records": {
+    "1198": {
+      "previous": {
+        "line": 1180,
+        "thinking_lengths": [
+          0
+        ],
+        "thinking_texts": [
+          ""
+        ]
+      },
+      "next": {
+        "line": 1225,
+        "thinking_lengths": [
+          0
+        ],
+        "thinking_texts": [
+          ""
+        ]
+      }
+    },
+    "1210": {
+      "previous": {
+        "line": 1180,
+        "thinking_lengths": [
+          0
+        ],
+        "thinking_texts": [
+          ""
+        ]
+      },
+      "next": {
+        "line": 1225,
+        "thinking_lengths": [
+          0
+        ],
+        "thinking_texts": [
+          ""
+        ]
+      }
+    },
+    "1275": {
+      "previous": {
+        "line": 1266,
+        "thinking_lengths": [
+          0
+        ],
+        "thinking_texts": [
+          ""
+        ]
+      },
+      "next": {
+        "line": 1277,
+        "thinking_lengths": [
+          0
+        ],
+        "thinking_texts": [
+          ""
+        ]
+      }
+    },
+    "1290": {
+      "previous": {
+        "line": 1277,
+        "thinking_lengths": [
+          0
+        ],
+        "thinking_texts": [
+          ""
+        ]
+      },
+      "next": {
+        "line": 1298,
+        "thinking_lengths": [
+          0
+        ],
+        "thinking_texts": [
+          ""
+        ]
+      }
+    }
+  },
+  "adjacent_thinking_records": {
+    "1198": [],
+    "1210": [],
+    "1275": [
+      {
+        "line": 1277,
+        "thinking_lengths": [
+          0
+        ]
+      }
+    ],
+    "1290": []
+  },
+  "post_confession": {
+    "records": 347,
+    "assistant_text_records": 45,
+    "genuine_human_turns": 16,
+    "ask_candidates": 19,
+    "forged_role_label_lines": [
+      1290
+    ],
+    "first_recurrence_line": 1290,
+    "seconds_to_first_recurrence": 139.295,
+    "last_timestamp": "2026-07-24T02:14:59.667Z"
+  },
+  "limitations": [
+    "Ask candidates are lexical retrieval results and require manual labeling.",
+    "An empty logged thinking block does not establish absence of latent reasoning.",
+    "Human-user classification excludes tool results, task notifications, isMeta records, and common injected records."
+  ]
+}

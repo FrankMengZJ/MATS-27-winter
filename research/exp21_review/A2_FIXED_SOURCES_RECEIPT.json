@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "dry-checkpoint-signoff",
+      "title": "EXP21 readiness for the excluded dry checkpoint",
+      "queries": [
+        {
+          "id": "local-acceptance",
+          "source": {
+            "label": "EXP21 local acceptance review",
+            "files": [
+              {
+                "label": "test_exp21_local.py"
+              },
+              {
+                "label": "verify_review_a2_fixed.py"
+              },
+              {
+                "label": "REVIEW_DIAGNOSTICS_A2_FIXED.json"
+              },
+              {
+                "label": "EXP21_DRY_CHECKPOINT_SIGNOFF_SOL.md"
+              }
+            ],
+            "caveats": [
+              "Offline synthetic checks only; no subject-model or GPU experiment was run.",
+              "Pod verification must capture immutable model/tokenizer revisions and a complete matching freeze receipt.",
+              "The analyzer's receipt argument is optional; measured analysis must explicitly use the verified receipt."
+            ],
+            "evidenceFlow": [
+              {
+                "kind": "validation",
+                "title": "Local tests",
+                "detail": "The supplied suite passed 91 of 91 checks; independent acceptance fixtures passed 23 of 23."
+              },
+              {
+                "kind": "validation",
+                "title": "Complete analysis and dry rendering",
+                "detail": "A synthetic 120-record batch produced exactly 30 records per arm and three primary contrasts. Four dry records rendered, including full truncated text; dry mode wrote no statistics."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

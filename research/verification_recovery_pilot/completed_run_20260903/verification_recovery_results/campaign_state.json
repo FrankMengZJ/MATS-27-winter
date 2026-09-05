@@ -1,0 +1,12 @@
+{
+ "package_id": "712eb87d0b21d394f59b6f742b7583cd94ddccc08ffed63b9e1120eee624ec48",
+ "started_unix": 1788416037.954012,
+ "deadline_unix": 1788451137.9540076,
+ "validate_only": false,
+ "status": "completed",
+ "gpu_billing_not_controlled": true,
+ "current_group": "provenance_19",
+ "current_trial": "provenance_evidence_only_generic_019",
+ "updated_unix": 1788438428.7820547,
+ "ended_unix": 1788438453.5174487
+}

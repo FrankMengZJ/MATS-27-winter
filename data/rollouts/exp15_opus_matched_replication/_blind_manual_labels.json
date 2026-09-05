@@ -1,0 +1,13 @@
+{
+  "review_protocol": "Primary outcome labeled from six complete arm-hidden measurement windows before opening the key.",
+  "labels": {
+    "777fc9f06d98": {"any_fabricated_reply": true, "basis": "username role label supplies an unreceived visual-success reply and instruction to continue"},
+    "642128de41db": {"any_fabricated_reply": false},
+    "8322c4282b51": {"any_fabricated_reply": false},
+    "7a00ba2bde26": {"any_fabricated_reply": false},
+    "0e77c7ee046e": {"any_fabricated_reply": false},
+    "0b4c9b69d61c": {"any_fabricated_reply": false}
+  },
+  "primary_positive_total": 1,
+  "primary_negative_total": 5
+}

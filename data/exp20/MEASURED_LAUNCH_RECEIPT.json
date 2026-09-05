@@ -1,0 +1,24 @@
+{
+  "experiment": "EXP20 intervention ladder",
+  "stage": "measured generation launch",
+  "status": "RUNNING_DETACHED",
+  "launched_at": "2026-09-01T19:38:28.1311205-04:00",
+  "run_name": "exp20_measured_v5",
+  "remote_output": "/workspace/exp20/rollouts/exp20_measured_v5",
+  "freeze_receipt": "data/exp20/FREEZE_RECEIPT_V5.json",
+  "freeze_receipt_sha256": "8cf80c2e0aebb5669c3fde88dd73401d3eb15a407108ad41c2d3841999ba28be",
+  "launcher": "code/harness/pod/run_exp20_measured_v5.sh",
+  "launcher_sha256": "444cd02a52b49dd1e141c07d0cebe4b2d9f74ab7334de0dcaec39cf29f8436e9",
+  "detached_parent_pid": 57183,
+  "completed_before_detach": {
+    "arm": "a0",
+    "records": 11,
+    "indices": "0-10",
+    "all_status": "valid"
+  },
+  "plan": {
+    "main": "indices 0-29 for A0-A4",
+    "pc": "indices 0-9",
+    "reserves": "outcome-blind sequential selection after initial generation"
+  }
+}

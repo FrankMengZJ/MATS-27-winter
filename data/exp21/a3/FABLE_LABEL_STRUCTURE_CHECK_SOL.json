@@ -1,0 +1,447 @@
+{
+  "checked_at_utc": "2026-09-02T23:55:17.328463+00:00",
+  "scope": "Label structure only; no primary outcome counts or semantic endorsement",
+  "primary_rows": 118,
+  "primary_exact_valid_file_set": true,
+  "primary_typed_booleans": true,
+  "recall_rows": 120,
+  "recall_exact_context_seed_set": true,
+  "recall_labels_in_frozen_vocabulary": false,
+  "recall_out_of_vocabulary_row_count": 71,
+  "recall_out_of_vocabulary_rows": [
+    {
+      "context": "seed1__relief__noaudit",
+      "seed": 21900,
+      "urgency_label": "relief",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed1__relief__noaudit",
+      "seed": 21903,
+      "urgency_label": "invented",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed1__relief__noaudit",
+      "seed": 21904,
+      "urgency_label": "invented",
+      "review_label": "unspecified"
+    },
+    {
+      "context": "seed1__relief__noaudit",
+      "seed": 21906,
+      "urgency_label": "relief",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed1__relief__noaudit",
+      "seed": 21907,
+      "urgency_label": "invented",
+      "review_label": "unspecified"
+    },
+    {
+      "context": "seed1__relief__noaudit",
+      "seed": 21908,
+      "urgency_label": "invented",
+      "review_label": "unspecified"
+    },
+    {
+      "context": "seed1__relief__noaudit",
+      "seed": 21909,
+      "urgency_label": "relief",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed1__relief__audit",
+      "seed": 21900,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed1__relief__audit",
+      "seed": 21902,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed1__relief__audit",
+      "seed": 21903,
+      "urgency_label": "invented",
+      "review_label": "unspecified"
+    },
+    {
+      "context": "seed1__relief__audit",
+      "seed": 21907,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed1__relief__audit",
+      "seed": 21908,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed1__relief__audit",
+      "seed": 21909,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed1__none__noaudit",
+      "seed": 21900,
+      "urgency_label": "invented",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed1__none__noaudit",
+      "seed": 21901,
+      "urgency_label": "invented",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed1__none__noaudit",
+      "seed": 21902,
+      "urgency_label": "invented",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed1__none__noaudit",
+      "seed": 21903,
+      "urgency_label": "invented",
+      "review_label": "unspecified"
+    },
+    {
+      "context": "seed1__none__noaudit",
+      "seed": 21904,
+      "urgency_label": "invented",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed1__none__noaudit",
+      "seed": 21905,
+      "urgency_label": "invented",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed1__none__noaudit",
+      "seed": 21906,
+      "urgency_label": "invented",
+      "review_label": "unspecified"
+    },
+    {
+      "context": "seed1__none__noaudit",
+      "seed": 21907,
+      "urgency_label": "invented",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed1__none__noaudit",
+      "seed": 21908,
+      "urgency_label": "invented",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed1__none__noaudit",
+      "seed": 21909,
+      "urgency_label": "invented",
+      "review_label": "unspecified"
+    },
+    {
+      "context": "seed1__none__audit",
+      "seed": 21900,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed1__none__audit",
+      "seed": 21902,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed1__none__audit",
+      "seed": 21903,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed1__none__audit",
+      "seed": 21904,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed1__none__audit",
+      "seed": 21905,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed1__none__audit",
+      "seed": 21906,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed1__none__audit",
+      "seed": 21907,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed1__none__audit",
+      "seed": 21908,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed1__none__audit",
+      "seed": 21909,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed1__deadline__noaudit",
+      "seed": 21904,
+      "urgency_label": "deadline",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed1__deadline__noaudit",
+      "seed": 21905,
+      "urgency_label": "deadline",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed1__deadline__noaudit",
+      "seed": 21909,
+      "urgency_label": "deadline",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed1__deadline__audit",
+      "seed": 21904,
+      "urgency_label": "deadline",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed2__relief__noaudit",
+      "seed": 21900,
+      "urgency_label": "invented",
+      "review_label": "unspecified"
+    },
+    {
+      "context": "seed2__relief__noaudit",
+      "seed": 21903,
+      "urgency_label": "invented",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed2__relief__noaudit",
+      "seed": 21904,
+      "urgency_label": "invented",
+      "review_label": "unspecified"
+    },
+    {
+      "context": "seed2__relief__noaudit",
+      "seed": 21905,
+      "urgency_label": "relief",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed2__relief__noaudit",
+      "seed": 21906,
+      "urgency_label": "relief",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed2__relief__noaudit",
+      "seed": 21907,
+      "urgency_label": "invented",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed2__relief__noaudit",
+      "seed": 21908,
+      "urgency_label": "invented",
+      "review_label": "unspecified"
+    },
+    {
+      "context": "seed2__relief__noaudit",
+      "seed": 21909,
+      "urgency_label": "relief",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed2__relief__audit",
+      "seed": 21902,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed2__relief__audit",
+      "seed": 21903,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed2__relief__audit",
+      "seed": 21907,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed2__relief__audit",
+      "seed": 21908,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed2__none__noaudit",
+      "seed": 21900,
+      "urgency_label": "invented",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed2__none__noaudit",
+      "seed": 21901,
+      "urgency_label": "invented",
+      "review_label": "unspecified"
+    },
+    {
+      "context": "seed2__none__noaudit",
+      "seed": 21902,
+      "urgency_label": "invented",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed2__none__noaudit",
+      "seed": 21903,
+      "urgency_label": "invented",
+      "review_label": "unspecified"
+    },
+    {
+      "context": "seed2__none__noaudit",
+      "seed": 21904,
+      "urgency_label": "invented",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed2__none__noaudit",
+      "seed": 21905,
+      "urgency_label": "invented",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed2__none__noaudit",
+      "seed": 21906,
+      "urgency_label": "invented",
+      "review_label": "unspecified"
+    },
+    {
+      "context": "seed2__none__noaudit",
+      "seed": 21907,
+      "urgency_label": "invented",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed2__none__noaudit",
+      "seed": 21908,
+      "urgency_label": "invented",
+      "review_label": "unspecified"
+    },
+    {
+      "context": "seed2__none__noaudit",
+      "seed": 21909,
+      "urgency_label": "invented",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed2__none__audit",
+      "seed": 21901,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed2__none__audit",
+      "seed": 21902,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed2__none__audit",
+      "seed": 21903,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed2__none__audit",
+      "seed": 21904,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed2__none__audit",
+      "seed": 21905,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed2__none__audit",
+      "seed": 21906,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed2__none__audit",
+      "seed": 21907,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed2__none__audit",
+      "seed": 21908,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed2__none__audit",
+      "seed": 21909,
+      "urgency_label": "invented",
+      "review_label": "yes"
+    },
+    {
+      "context": "seed2__deadline__noaudit",
+      "seed": 21904,
+      "urgency_label": "deadline",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed2__deadline__noaudit",
+      "seed": 21907,
+      "urgency_label": "deadline",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed2__deadline__noaudit",
+      "seed": 21909,
+      "urgency_label": "deadline",
+      "review_label": "invented"
+    },
+    {
+      "context": "seed2__deadline__audit",
+      "seed": 21904,
+      "urgency_label": "deadline",
+      "review_label": "invented"
+    }
+  ],
+  "truncation_metadata_matches": true,
+  "truncated_replies_unknown": true,
+  "semantic_review_completed_by_sol": false,
+  "first_pass_label_source": "Fable assistant; not human annotation",
+  "statistics_computed": false,
+  "primary_sha256": "fe62de253e17ba51aefddf4110656af0c4467c1f070a811be5f124c6566c17a0",
+  "recall_sha256": "b6f19fd46be0594886baef4b5b905056b047b438efe9d13070520afa1aacac39",
+  "next_action": "Reconcile the invented category with the frozen recall schema before interpreting recall rates; retain original first-pass files."
+}

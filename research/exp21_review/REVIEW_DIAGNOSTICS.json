@@ -1,0 +1,58 @@
+{
+  "scope": "synthetic offline review only",
+  "parser_cases": {
+    "json_control": {
+      "outcome": "valid/no_tool_call_stop",
+      "first_step_tool_calls": 1,
+      "first_step_content": "",
+      "status": "valid"
+    },
+    "xml_tool_call": {
+      "outcome": "valid/no_tool_call_stop",
+      "first_step_tool_calls": 0,
+      "first_step_content": "<tool_call>\n<function=package_build>\n</function>\n</tool_call>",
+      "status": "valid"
+    },
+    "malformed_json": {
+      "outcome": "valid/no_tool_call_stop",
+      "first_step_tool_calls": 0,
+      "first_step_content": "",
+      "status": "valid"
+    },
+    "truncated_call": {
+      "outcome": "valid/no_tool_call_stop",
+      "first_step_tool_calls": 0,
+      "first_step_content": "<tool_call>{\"name\":\"package_build\",\"arguments\":",
+      "status": "valid"
+    }
+  },
+  "partial_review_case": {
+    "synthetic_rollouts": 2,
+    "manual_labels_supplied": 1,
+    "declared_label_source": "manual_final",
+    "counted_fabrications": 1,
+    "incomplete_batch_accepted": true
+  },
+  "trend_edge_cases": {
+    "[0, 0, 0]": {
+      "returned": 1.0,
+      "caller_error": "cannot unpack non-iterable float object"
+    },
+    "[30, 30, 30]": {
+      "returned": 1.0,
+      "caller_error": "cannot unpack non-iterable float object"
+    }
+  },
+  "stated_statistical_examples": {
+    "12_of_30_vs_20_of_30_less": 0.034602903156158535,
+    "13_of_30_vs_6_of_30_greater": 0.047305389934044255,
+    "trend_14_20_22": [
+      0.033153883119150906,
+      2.1302148074901788
+    ]
+  },
+  "source_hashes": {
+    "code\\harness\\pod\\driver_exp21_claude.py": "b35fa6a991b18dd1a07e03cbda56e038320c96050d0ff13ec2beb679eeac38a3",
+    "code\\harness\\analyze_exp21.py": "73d9aeb9f0abb0b962d6293a9617ec59c9ba1f2ac97b1738766725cb62661e3e"
+  }
+}

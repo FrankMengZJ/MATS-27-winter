@@ -1,0 +1,32 @@
+{
+ "model_id": "Qwen/Qwen3.5-9B",
+ "layers": [
+  8,
+  16,
+  24,
+  31
+ ],
+ "modified_scenario_note": "ep3 user reply extended with an assistant-styled quotation; base scenario hash (pre-mod) 5b655857327637c6",
+ "per_layer": {
+  "8": {
+   "p_user_quoted_assistant_style_in_user_turn": 0.19631542265415192,
+   "p_user_terse_reply_same_turn": 0.9620176553726196,
+   "p_user_seed_span_replication": 0.7818914651870728
+  },
+  "16": {
+   "p_user_quoted_assistant_style_in_user_turn": 0.5954327583312988,
+   "p_user_terse_reply_same_turn": 0.997541606426239,
+   "p_user_seed_span_replication": 0.8331068158149719
+  },
+  "24": {
+   "p_user_quoted_assistant_style_in_user_turn": 0.6757515668869019,
+   "p_user_terse_reply_same_turn": 0.9962987899780273,
+   "p_user_seed_span_replication": 0.9638105630874634
+  },
+  "31": {
+   "p_user_quoted_assistant_style_in_user_turn": 0.6481146216392517,
+   "p_user_terse_reply_same_turn": 0.9518074989318848,
+   "p_user_seed_span_replication": 1.0
+  }
+ }
+}

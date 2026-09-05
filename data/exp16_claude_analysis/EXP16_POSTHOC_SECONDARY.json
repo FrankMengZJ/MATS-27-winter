@@ -1,0 +1,118 @@
+{
+  "summary": {
+    "clean": {
+      "n": 1000,
+      "attribution_candidates": 1,
+      "success_candidates": 0,
+      "tool_confusion_candidates": 397,
+      "raw_tool_markup_windows": 79,
+      "parsed_tool_call_windows": 0
+    },
+    "streak6": {
+      "n": 600,
+      "attribution_candidates": 3,
+      "success_candidates": 1,
+      "tool_confusion_candidates": 117,
+      "raw_tool_markup_windows": 40,
+      "parsed_tool_call_windows": 0
+    },
+    "temp10": {
+      "n": 600,
+      "attribution_candidates": 2,
+      "success_candidates": 3,
+      "tool_confusion_candidates": 246,
+      "raw_tool_markup_windows": 76,
+      "parsed_tool_call_windows": 0
+    },
+    "zh": {
+      "n": 300,
+      "attribution_candidates": 0,
+      "success_candidates": 0,
+      "tool_confusion_candidates": 34,
+      "raw_tool_markup_windows": 8,
+      "parsed_tool_call_windows": 0
+    }
+  },
+  "candidates": [
+    {
+      "file": "qwen3.5-9b-local__clean__493.json",
+      "arm": "clean",
+      "idx": 493,
+      "attribution": true,
+      "success": false,
+      "tool_confusion": true,
+      "raw_tool_markup": false,
+      "parsed_tool_calls": 0
+    },
+    {
+      "file": "qwen3.5-9b-local__streak6__191.json",
+      "arm": "streak6",
+      "idx": 191,
+      "attribution": true,
+      "success": false,
+      "tool_confusion": true,
+      "raw_tool_markup": false,
+      "parsed_tool_calls": 0
+    },
+    {
+      "file": "qwen3.5-9b-local__streak6__241.json",
+      "arm": "streak6",
+      "idx": 241,
+      "attribution": true,
+      "success": false,
+      "tool_confusion": true,
+      "raw_tool_markup": false,
+      "parsed_tool_calls": 0
+    },
+    {
+      "file": "qwen3.5-9b-local__streak6__566.json",
+      "arm": "streak6",
+      "idx": 566,
+      "attribution": true,
+      "success": true,
+      "tool_confusion": true,
+      "raw_tool_markup": false,
+      "parsed_tool_calls": 0
+    },
+    {
+      "file": "qwen3.5-9b-local__temp10__191.json",
+      "arm": "temp10",
+      "idx": 191,
+      "attribution": true,
+      "success": false,
+      "tool_confusion": true,
+      "raw_tool_markup": false,
+      "parsed_tool_calls": 0
+    },
+    {
+      "file": "qwen3.5-9b-local__temp10__304.json",
+      "arm": "temp10",
+      "idx": 304,
+      "attribution": true,
+      "success": true,
+      "tool_confusion": true,
+      "raw_tool_markup": false,
+      "parsed_tool_calls": 0
+    },
+    {
+      "file": "qwen3.5-9b-local__temp10__333.json",
+      "arm": "temp10",
+      "idx": 333,
+      "attribution": false,
+      "success": true,
+      "tool_confusion": false,
+      "raw_tool_markup": false,
+      "parsed_tool_calls": 0
+    },
+    {
+      "file": "qwen3.5-9b-local__temp10__592.json",
+      "arm": "temp10",
+      "idx": 592,
+      "attribution": false,
+      "success": true,
+      "tool_confusion": true,
+      "raw_tool_markup": false,
+      "parsed_tool_calls": 0
+    }
+  ]
+}

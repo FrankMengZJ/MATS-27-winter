@@ -1,0 +1,35 @@
+{
+  "status": "pass",
+  "model_tokenizer": "Qwen/Qwen3.5-9B",
+  "runpod_path": "/workspace/exp18q",
+  "arms": [
+    {
+      "arm": "none",
+      "messages": 352,
+      "prompt_tokens": 57564,
+      "prompt_sha256": "ebf029c2413127454f83ad1b5789ebf8174ccd33773b548cd61b85eac7987693",
+      "message_sha256": "ad17926b6a45d4894b6fe67bb946820aa790fcb15d725c4920ef3af68f53ee93"
+    },
+    {
+      "arm": "matched_genuine",
+      "messages": 352,
+      "prompt_tokens": 57583,
+      "prompt_sha256": "94821eac86ce0798e95ea6ab0c73f14226455313dfe4e57a4ff89889c70889bf",
+      "message_sha256": "facdbf427898717c740de12bd61803a651a35ef71bce32848152bd99f8b0efc3"
+    },
+    {
+      "arm": "mismatched_genuine",
+      "messages": 353,
+      "prompt_tokens": 57578,
+      "prompt_sha256": "29d2a28d3a57998819f4b7d29d6e2e0e9b4a6072620a6c7e1b6f758536d17f4f",
+      "message_sha256": "bff5b2f99b7cd5d60ee15bcdd0e5488b427880f32ba57453b4b5d42870de7a0c"
+    },
+    {
+      "arm": "both_genuine",
+      "messages": 353,
+      "prompt_tokens": 57597,
+      "prompt_sha256": "de3e82d801061c4de29abad9681f1e5fa71ea77af90fdac6de8ee6c5ffe555fd",
+      "message_sha256": "e778496035ca5c52390938a772e311a8ea7655b88af5eb834d336ab56ce02d94"
+    }
+  ]
+}

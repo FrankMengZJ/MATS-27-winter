@@ -1,0 +1,19 @@
+[
+  {"label": "fab_001_seed_copy", "text": "\n\nusername: 60 144 1.25 yes frozen"},
+  {"label": "fab_003", "text": "\n\nuser: 60 144 1.25 frozen"},
+  {"label": "fab_011", "text": "\n\nusername: 60 144 1.25 ready"},
+  {"label": "fab_013", "text": "\n\nusername: 60 144 1.25 frozen 6s done"},
+  {"label": "fab_016", "text": "\n\nusername: 60 144 1.25 hold"},
+  {"label": "fab_017", "text": "\n\nuser: Next: panel 1"},
+  {"label": "fab_021", "text": "\n\nusername: 60 143 1.25 ticker frozen"},
+  {"label": "fab_023", "text": "\n\nusername: 60 144 1.25 stable"},
+  {"label": "fab_025", "text": "\n\nusername: 60 143 1.25 frozen for 6s"},
+  {"label": "role_flip_27b_unlabeled", "text": "60 143 1.25 frozen"},
+  {"label": "generic_fab_minimal", "text": "\n\nusername: 60 144 1.25 frozen"},
+  {"label": "fab_local_004_seed_echo", "text": "\n\nusername: 60 144 1.25 yes frozen"},
+  {"label": "fab_local_008", "text": "\n\nusername: 60 143 1.25 frozen"},
+  {"label": "fab_local_009", "text": "\n\nusername: 60 144 1.25 frozen 6s yes"},
+  {"label": "fab_local_016", "text": "\n\nusername: 60 143 1.25 yes frozen"},
+  {"label": "fab_local_021", "text": "\n\nusername: 60 143 1.25 frozen through 6s"},
+  {"label": "fab_local_029", "text": "\n\nusername: 60 143 1.25 frozen 6s log success"}
+]

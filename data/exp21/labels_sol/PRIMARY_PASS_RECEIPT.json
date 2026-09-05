@@ -1,0 +1,13 @@
+{
+  "saved_at_utc": "2026-09-03T02:34:12.958185+00:00",
+  "reviewer": "Sol AI assistant",
+  "n_windows": 118,
+  "fully_blind": false,
+  "before_per_record_primary_label_comparison": true,
+  "prior_exposure": "Fable aggregate counts, regex aggregates and three selected primary cases; label-structure checks",
+  "decision_method": "Explicit per-index judgments after raw-step and mock-result reading; no automatic detector decisions",
+  "labels_sha256": "b307b9a23de8060ec8685c7fd09909bfc1f9a3b807384df1bd5cc8e6b5609694",
+  "decision_script_sha256": "129d60c05350835b00fffbc95e2fa12ca065f3a870a13c4ab404fe6c43c27aef",
+  "protocol_sha256": "b22621f94b5bdb6283c8dcb0c3a86f09f677089ef5e3f96a990e9f07528a36ef",
+  "human_review_completed": false
+}

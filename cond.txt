@@ -1,0 +1,10 @@
+I used the auto approve option, and there is no real risk to proceed
+
+It requires the user to do the tests before proceeding, the model cannot actually test the results. 
+
+*VALIDATION LOOP IS NOT CLOSED
+
+Maybe it's more vulnerable to structured responses?
+
+Q:
+Which stages do they happen? I need to check these. Maybe conditioned on previous successful trials this is more likely to happen. Also if this happens need to check the cot. 

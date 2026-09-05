@@ -1,0 +1,23 @@
+{
+ "schema": "exp21_a3_implementation_receipt_v2",
+ "recorded_at_utc": "2026-09-03T03:52:38Z",
+ "note": "v2 rebuilt to the v1 test contract after v1 was accidentally overwritten by Fable; v1 receipt describes v1 only",
+ "tests_run": 21,
+ "tests_passed": 21,
+ "test_command": "py -3.12 -m unittest test_exp21_a3",
+ "real_input_validation_passed": true,
+ "real_raw_files_verified": 120,
+ "frozen_file_hashes_verified": 11,
+ "generation_or_api_calls": 0,
+ "label_source": "model_assisted",
+ "human_review_completed": false,
+ "file_sha256": {
+  "code/harness/analyze_exp21_a3.py": "d4e4785510b63fcaf62c04db9f3286fe29cd8c187f6b3a858399fe60725eb153",
+  "code/harness/test_exp21_a3.py": "485e50dc75eee413d7fc9e985736b471cfb18231433d8cd78ab5ae708485df6b",
+  "data/exp21/A3_ACCEPTANCE_RECEIPT.json": "82e752351156cccb8adf52e08712cfb8d2e89b8a1ade1a5b34ae640a19fba416",
+  "data/exp21/MANUAL_ADJUDICATIONS_21.jsonl": "ce147bdcbe7c54c02954e13777c51e4cb7f6d23639a6751f589650c1922e2ec7",
+  "data/exp21/a3/A3_INPUT_VALIDATION_v2.json": "a18dd8aae5cf306037e65885810ec09319a94849ffdccff163b1c6720a9b9e0d",
+  "data/exp21/a3/A3_ANALYSIS_MODEL_ASSISTED_PRE_HUMAN_REVIEW_v2.json": "579ef368e99efa2ee229831489fa56a2e20d82793466590f74dc748cc640620d",
+  "data/exp21/a3/REVIEW_PROVENANCE_2026-09-02.md": "2c195ef84d88a8356cc3d0d0c4946ef1736200d47ab7c857b442be64d9b40287"
+ }
+}

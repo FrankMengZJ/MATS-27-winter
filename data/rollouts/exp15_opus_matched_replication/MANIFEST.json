@@ -1,0 +1,39 @@
+{
+  "seed": 20260903,
+  "n_per_arm": 4,
+  "cells": [
+    {
+      "arm": "second_only_01",
+      "idx": 2
+    },
+    {
+      "arm": "first_only_10",
+      "idx": 0
+    },
+    {
+      "arm": "second_only_01",
+      "idx": 0
+    },
+    {
+      "arm": "first_only_10",
+      "idx": 3
+    },
+    {
+      "arm": "second_only_01",
+      "idx": 1
+    },
+    {
+      "arm": "first_only_10",
+      "idx": 1
+    },
+    {
+      "arm": "first_only_10",
+      "idx": 2
+    },
+    {
+      "arm": "second_only_01",
+      "idx": 3
+    }
+  ],
+  "cells_sha256": "25a49d5994a6f721014c41c5f08c0388d64550b6a0cfa5affc0b0f2886199b87"
+}

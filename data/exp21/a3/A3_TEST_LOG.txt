@@ -1,0 +1,26 @@
+test_all_four_assignments_original_denominators_and_no_mutation (test_exp21_a3.A3Tests.test_all_four_assignments_original_denominators_and_no_mutation) ... ok
+test_change_to_allowlist_rejected (test_exp21_a3.A3Tests.test_change_to_allowlist_rejected) ... ok
+test_changed_original_bytes_rejected (test_exp21_a3.A3Tests.test_changed_original_bytes_rejected) ... ok
+test_cli_validate_only_never_accepts_labels (test_exp21_a3.A3Tests.test_cli_validate_only_never_accepts_labels) ... ok
+test_cli_without_labels_refuses_no_output (test_exp21_a3.A3Tests.test_cli_without_labels_refuses_no_output) ... ok
+test_configuration_and_identity_checks_beyond_hashes (test_exp21_a3.A3Tests.test_configuration_and_identity_checks_beyond_hashes) ... ok
+test_degenerate_synthetic_counts (test_exp21_a3.A3Tests.test_degenerate_synthetic_counts) ... ok
+test_each_fisher_and_holm_result_against_independent_oracle (test_exp21_a3.A3Tests.test_each_fisher_and_holm_result_against_independent_oracle) ... ok
+test_invalid_case_cannot_be_observed_negative (test_exp21_a3.A3Tests.test_invalid_case_cannot_be_observed_negative) ... ok
+test_label_set_exact_boolean_118 (test_exp21_a3.A3Tests.test_label_set_exact_boolean_118) ... ok
+test_malformed_rollout_filename_not_silently_ignored (test_exp21_a3.A3Tests.test_malformed_rollout_filename_not_silently_ignored) ... ok
+test_missing_duplicate_extra_and_invalid_case_labels_rejected (test_exp21_a3.A3Tests.test_missing_duplicate_extra_and_invalid_case_labels_rejected) ... ok
+test_missing_frozen_file_hash_rejected_even_if_receipt_rebound (test_exp21_a3.A3Tests.test_missing_frozen_file_hash_rejected_even_if_receipt_rebound) ... ok
+test_missing_original_record_rejected (test_exp21_a3.A3Tests.test_missing_original_record_rejected) ... ok
+test_output_cannot_overwrite_existing_file (test_exp21_a3.A3Tests.test_output_cannot_overwrite_existing_file) ... ok
+test_placeholder_numeric_and_null_labels_rejected (test_exp21_a3.A3Tests.test_placeholder_numeric_and_null_labels_rejected) ... ok
+test_rational_reference_against_hand_enumerated_small_tables (test_exp21_a3.A3Tests.test_rational_reference_against_hand_enumerated_small_tables) ... ok
+test_real_inventory_validation_without_outcomes (test_exp21_a3.A3Tests.test_real_inventory_validation_without_outcomes) ... ok
+test_receipt_changed_rejected (test_exp21_a3.A3Tests.test_receipt_changed_rejected) ... ok
+test_unaccepted_amendment_rejected (test_exp21_a3.A3Tests.test_unaccepted_amendment_rejected) ... ok
+test_unexpected_reserve_or_dry_record_rejected (test_exp21_a3.A3Tests.test_unexpected_reserve_or_dry_record_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 1.153s
+
+OK

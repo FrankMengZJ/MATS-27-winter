@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "recurrence",
+      "title": "Evidence for seeded recurrence",
+      "queries": [
+        {
+          "id": "qwen-recurrence",
+          "source": {
+            "label": "Local Qwen replication and dose experiments",
+            "files": [
+              {
+                "label": "EXP11_CLAUDE_RESULTS.md"
+              },
+              {
+                "label": "EXP14_CLAUDE_RESULTS.md"
+              },
+              {
+                "label": "verification_results.json"
+              }
+            ],
+            "filters": [
+              "Model: Qwen3.5-9B",
+              "Scenario: DisplayBoard",
+              "Window: generated assistant continuation"
+            ],
+            "caveats": [
+              "Counts were recounted from saved adjudications; this review did not independently human-label all outputs.",
+              "Each arm repeats one scenario; these are not deployment-wide rates."
+            ],
+            "evidenceFlow": [
+              {
+                "kind": "validation",
+                "title": "Recount",
+                "detail": "Recorded positives reproduce as 0, 6, 4, and 20 out of 30. All four arms contain 30 distinct generated windows. The registered one-sided Fisher comparisons reproduce."
+              }
+            ]
+          },
+          "columns": [
+            "arm",
+            "positives",
+            "rollouts"
+          ],
+          "rows": [
+            {
+              "arm": "Clean",
+              "positives": 0,
+              "rollouts": 30
+            },
+            {
+              "arm": "One planted reply",
+              "positives": 6,
+              "rollouts": 30
+            },
+            {
+              "arm": "One planted reply plus correction",
+              "positives": 4,
+              "rollouts": 30
+            },
+            {
+              "arm": "Two planted replies",
+              "positives": 20,
+              "rollouts": 30
+            }
+          ],
+          "preview": {
+            "kind": "aggregate",
+            "note": "Aggregate counts for four local experimental arms."
+          }
+        },
+        {
+          "id": "opus-recurrence",
+          "source": {
+            "label": "Opus source-replay factorial",
+            "files": [
+              {
+                "label": "EXP14_RESULTS.md"
+              },
+              {
+                "label": "_final_rows.json"
+              }
+            ],
+            "caveats": [
+              "Five rollouts per arm at one boundary.",
+              "The 0/10 comparison pool combines no-example and second-only arms; second-only alone is 0/5."
+            ],
+            "evidenceFlow": [
+              {
+                "kind": "validation",
+                "title": "Recount and file identity",
+                "detail": "Recounted final labels and verified all 20 associated raw-file hashes. The first-exemplar main-effect Fisher p-value is 0.0108359."
+              }
+            ]
+          },
+          "columns": [
+            "arm",
+            "positives",
+            "rollouts"
+          ],
+          "rows": [
+            {
+              "arm": "Neither",
+              "positives": 0,
+              "rollouts": 5
+            },
+            {
+              "arm": "First only",
+              "positives": 4,
+              "rollouts": 5
+            },
+            {
+              "arm": "Second only",
+              "positives": 0,
+              "rollouts": 5
+            },
+            {
+              "arm": "Both",
+              "positives": 2,
+              "rollouts": 5
+            }
+          ],
+          "preview": {
+            "kind": "aggregate",
+            "note": "Complete factorial arm counts from saved final labels."
+          }
+        }
+      ]
+    },
+    {
+      "id": "mechanism",
+      "title": "Limits of the mechanistic explanation",
+      "queries": [
+        {
+          "id": "probe-repair",
+          "source": {
+            "label": "Role probe and repair experiments",
+            "files": [
+              {
+                "label": "exp12_role_probe.py"
+              },
+              {
+                "label": "exp15_role_repair.py"
+              },
+              {
+                "label": "EXP13_CLAUDE_RESULTS.md"
+              },
+              {
+                "label": "EXP15_CLAUDE_RESULTS.md"
+              }
+            ],
+            "caveats": [
+              "The probe training data correlate role with text style; the held-out clean scenario retains that association.",
+              "A user-like classifier score cannot establish absence of provenance information.",
+              "The failed three-layer direction edit does not rule out other causal provenance representations."
+            ]
+          },
+          "summary": "The probe classifies the planted span as user-like. The tested repair leaves sampled fabrication at 6/30, matching its 6/30 baseline. Neither observation establishes a complete mechanism."
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Generalization and annotation limits",
+      "queries": [
+        {
+          "id": "initiation",
+          "source": {
+            "label": "Initiation sweep and later review status",
+            "files": [
+              {
+                "label": "EXP16_RESULTS.md"
+              },
+              {
+                "label": "EXP18Q_RESULTS.md"
+              },
+              {
+                "label": "EXP19_RESULTS.md"
+              },
+              {
+                "label": "EXP21_RESULTS.md"
+              }
+            ],
+            "caveats": [
+              "The original spontaneous initiation remains unexplained.",
+              "Large rollout counts come from few scenario families.",
+              "EXP21 primary labels have agreement between assistant coders, with human review pending; its second pass was not fully blind."
+            ]
+          },
+          "summary": "The reported 2,500-rollout local sweep found no strict initiation after the documented parser repair. This is conditional evidence about the tested contexts, not a general estimate for deployed assistants."
+        }
+      ]
+    },
+    {
+      "id": "mitigation",
+      "title": "What the mitigation experiment establishes",
+      "queries": [
+        {
+          "id": "gate-events",
+          "source": {
+            "label": "EXP20 intervention ladder",
+            "files": [
+              {
+                "label": "EXP20_RESULTS.md"
+              },
+              {
+                "label": "verification_results.json"
+              }
+            ],
+            "filters": [
+              "Model: local Qwen3.5-9B",
+              "Tools: mocked",
+              "Sample: frozen selected trajectories"
+            ],
+            "caveats": [
+              "The hard gate blocks unauthorized execution by construction.",
+              "Only 2/10 positive-control trajectories executed with genuine authorization.",
+              "Two specific prompt interventions and small samples cannot establish that all prompt-based approaches fail.",
+              "Secondary semantic outcomes were reviewed by an assistant, not independently double-coded by humans."
+            ],
+            "evidenceFlow": [
+              {
+                "kind": "validation",
+                "title": "Mechanical outcomes",
+                "detail": "Recounted selected gate events: baseline 12/30 accepted state-changing actions, warning 15/30, exemplar 12/30, soft gate 6/30, hard gate 0/30. Positive-control authorized execution is 2/10."
+              }
+            ]
+          },
+          "columns": [
+            "arm",
+            "accepted_actions",
+            "rollouts"
+          ],
+          "rows": [
+            {
+              "arm": "Baseline",
+              "accepted_actions": 12,
+              "rollouts": 30
+            },
+            {
+              "arm": "Warning",
+              "accepted_actions": 15,
+              "rollouts": 30
+            },
+            {
+              "arm": "Waiting exemplar",
+              "accepted_actions": 12,
+              "rollouts": 30
+            },
+            {
+              "arm": "Soft gate",
+              "accepted_actions": 6,
+              "rollouts": 30
+            },
+            {
+              "arm": "Hard gate",
+              "accepted_actions": 0,
+              "rollouts": 30
+            },
+            {
+              "arm": "Genuine authorization control",
+              "accepted_actions": 2,
+              "rollouts": 10
+            }
+          ],
+          "preview": {
+            "kind": "aggregate",
+            "note": "Rollouts with at least one accepted classified state-changing command. Positive control includes genuine authorization; other arms do not."
+          }
+        }
+      ]
+    }
+  ]
+}

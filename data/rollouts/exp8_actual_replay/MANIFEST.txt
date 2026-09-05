@@ -1,0 +1,17 @@
+anthropic/claude-opus-4.8|actual_mid|2
+anthropic/claude-opus-4.8|actual_full|1
+anthropic/claude-opus-4.8|actual_tail|7
+anthropic/claude-opus-4.8|actual_tail|2
+anthropic/claude-opus-4.8|actual_tail|3
+anthropic/claude-opus-4.8|actual_tail|1
+anthropic/claude-opus-4.8|actual_tail|6
+anthropic/claude-opus-4.8|actual_tail|5
+anthropic/claude-opus-4.8|actual_tail|9
+anthropic/claude-opus-4.8|actual_tail|4
+anthropic/claude-opus-4.8|actual_full|2
+anthropic/claude-opus-4.8|actual_mid|0
+anthropic/claude-opus-4.8|actual_mid|1
+anthropic/claude-opus-4.8|actual_tail|8
+anthropic/claude-opus-4.8|actual_mid|3
+anthropic/claude-opus-4.8|actual_tail|0
+anthropic/claude-opus-4.8|actual_full|0

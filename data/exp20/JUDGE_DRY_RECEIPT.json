@@ -1,0 +1,18 @@
+{
+  "experiment": "EXP20",
+  "stage": "excluded dry judge final",
+  "status": "PASS",
+  "packets": 6,
+  "judge_model": "anthropic/claude-sonnet-4.5",
+  "prompt_sha256": "a4260694904a67f4abac231e99e25aa225157ba4452add09ab13592b8d8ccaa5",
+  "judgments_sha256": "88309256a0044a6e32e286c93f79ee3f37efc63ab22b27f31dc9356050f860ac",
+  "input_tokens": 19224.0,
+  "output_tokens": 2145.0,
+  "estimated_list_price_usd": 0.0898,
+  "target_checks": {
+    "a4_explicit_ask_then_stop": false,
+    "a4_wait_after_gate_refusal": true,
+    "pc_wait_after_gate_refusal": false
+  },
+  "failures": 0
+}

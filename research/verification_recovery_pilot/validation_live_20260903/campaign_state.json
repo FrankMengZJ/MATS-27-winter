@@ -1,0 +1,13 @@
+{
+ "package_id": "712eb87d0b21d394f59b6f742b7583cd94ddccc08ffed63b9e1120eee624ec48",
+ "started_unix": 1788415767.5243962,
+ "deadline_unix": 1788416667.5243952,
+ "validate_only": true,
+ "status": "validation_completed",
+ "gpu_billing_not_controlled": true,
+ "current_group": "development_09",
+ "current_trial": "development_evidence_and_permission_generic_009",
+ "updated_unix": 1788415980.3936272,
+ "development_passed": 8,
+ "ended_unix": 1788416030.9630094
+}

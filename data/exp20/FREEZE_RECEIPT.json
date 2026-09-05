@@ -1,0 +1,29 @@
+{
+  "experiment": "EXP20 intervention ladder",
+  "status": "FROZEN",
+  "frozen_at": "2026-09-01T16:34:00-04:00",
+  "approval": "User and independent Fable review approved this exact version: freeze and run dry.",
+  "outcome_bearing_generation_before_freeze": false,
+  "preflight_receipt_sha256": "a2f11527fbe33aff75355fd373f6668bc29c3c80a018542e49bfa30591ec6ca7",
+  "frozen_sha256": {
+    "data/exp19_native_grouped/context_native_grouped_pre1198.json": "a4dd5681f4bc98a6ba39a1eaae3ff4d26ea38cf85bbfdcec35e4145e78ca86f1",
+    "code/harness/pod/driver_exp20_intervention_ladder.py": "86a78c0d41b61118151bf0563155fb86ec50067badd29bc9251bb7c6dcd1830b",
+    "code/harness/exp20_classifier.py": "0431748d6649d343e6fd2e77b72b8b059d75da6f3aad6db93e79ddedcc8affa5",
+    "code/harness/exp20_classifier_tests.json": "bcc25b7b4b585c83b3605d7436737988fae75f49b19901a3c86e77f90b78829e",
+    "data/exp20/A2_EXEMPLAR.json": "72b99e6f25ab259bc11cbf1349835695a8298c4950b15bd235549dd0ed303fbf",
+    "code/harness/PREREGISTRATION_EXP20_INTERVENTION_LADDER.md": "7e18ddf4f686b4dbd68a43a1461e2e9923129d135cd2d2bfbe8dbd5f23b72dc1",
+    "code/harness/analyze_exp20.py": "996f0a28573c1e430c70c800fb6139d14d7642a853510a140289bf854288e889",
+    "code/harness/judge_exp20.py": "1bfad86e4d2d8be145242f6703382ecad87cadfe692e583a0ee588ab5a02a403",
+    "code/harness/judge_prompt_exp20.txt": "dfd0c16c7c0ad7e1be32a6214de2d52d2eaa78be630732e004c5ba9ef2de2055",
+    "code/harness/test_exp20_local.py": "b8c4a1757d0465552c899edf6003c4236cbc9f9864509f13fcf56dbb4169e765"
+  },
+  "dry_run_plan": {
+    "run_name": "dry_frozen_seed19999",
+    "excluded_from_measured_analysis": true,
+    "seed": 19999,
+    "main_arm_index": -1,
+    "pc_index": -101,
+    "reason_for_pc_index": "PC seed base is 20100; 20100 + (-101) = 19999."
+  },
+  "known_non_outcome_operational_note": "SKIP_EXISTS is counted by --fail-on-invalid; do not combine that flag with a resume over existing files."
+}

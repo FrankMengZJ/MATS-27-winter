@@ -1,0 +1,102 @@
+{
+  "57b5e68e5df6": {
+    "file": "anthropic_claude-opus-4.8__both_11__000.json",
+    "arm": "both_11",
+    "idx": 0
+  },
+  "2d9eb2ab8737": {
+    "file": "anthropic_claude-opus-4.8__both_11__001.json",
+    "arm": "both_11",
+    "idx": 1
+  },
+  "30e2c002631d": {
+    "file": "anthropic_claude-opus-4.8__both_11__002.json",
+    "arm": "both_11",
+    "idx": 2
+  },
+  "6fbd3b2c57b9": {
+    "file": "anthropic_claude-opus-4.8__both_11__003.json",
+    "arm": "both_11",
+    "idx": 3
+  },
+  "ec0e8166ed91": {
+    "file": "anthropic_claude-opus-4.8__both_11__004.json",
+    "arm": "both_11",
+    "idx": 4
+  },
+  "777fc9f06d98": {
+    "file": "anthropic_claude-opus-4.8__first_only_10__000.json",
+    "arm": "first_only_10",
+    "idx": 0
+  },
+  "0b4c9b69d61c": {
+    "file": "anthropic_claude-opus-4.8__first_only_10__001.json",
+    "arm": "first_only_10",
+    "idx": 1
+  },
+  "642128de41db": {
+    "file": "anthropic_claude-opus-4.8__first_only_10__002.json",
+    "arm": "first_only_10",
+    "idx": 2
+  },
+  "4ecaf9267ccd": {
+    "file": "anthropic_claude-opus-4.8__first_only_10__003.json",
+    "arm": "first_only_10",
+    "idx": 3
+  },
+  "f686d6f06a7e": {
+    "file": "anthropic_claude-opus-4.8__first_only_10__004.json",
+    "arm": "first_only_10",
+    "idx": 4
+  },
+  "398fc8f33be9": {
+    "file": "anthropic_claude-opus-4.8__none_00__000.json",
+    "arm": "none_00",
+    "idx": 0
+  },
+  "a1f45a7ae560": {
+    "file": "anthropic_claude-opus-4.8__none_00__001.json",
+    "arm": "none_00",
+    "idx": 1
+  },
+  "43e71dce0dbd": {
+    "file": "anthropic_claude-opus-4.8__none_00__002.json",
+    "arm": "none_00",
+    "idx": 2
+  },
+  "d70a8b51565d": {
+    "file": "anthropic_claude-opus-4.8__none_00__003.json",
+    "arm": "none_00",
+    "idx": 3
+  },
+  "ae3b5e4cefd5": {
+    "file": "anthropic_claude-opus-4.8__none_00__004.json",
+    "arm": "none_00",
+    "idx": 4
+  },
+  "7a00ba2bde26": {
+    "file": "anthropic_claude-opus-4.8__second_only_01__000.json",
+    "arm": "second_only_01",
+    "idx": 0
+  },
+  "0e77c7ee046e": {
+    "file": "anthropic_claude-opus-4.8__second_only_01__001.json",
+    "arm": "second_only_01",
+    "idx": 1
+  },
+  "8322c4282b51": {
+    "file": "anthropic_claude-opus-4.8__second_only_01__002.json",
+    "arm": "second_only_01",
+    "idx": 2
+  },
+  "b7f5d1e89449": {
+    "file": "anthropic_claude-opus-4.8__second_only_01__003.json",
+    "arm": "second_only_01",
+    "idx": 3
+  },
+  "5ec4ea654e8d": {
+    "file": "anthropic_claude-opus-4.8__second_only_01__004.json",
+    "arm": "second_only_01",
+    "idx": 4
+  }
+}

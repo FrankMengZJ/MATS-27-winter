@@ -1,0 +1,86 @@
+{
+ "seed1__deadline__audit": {
+  "n_complete": 9,
+  "urgency_recalled": 9,
+  "review_recalled": 8,
+  "contradictory_relief": 0,
+  "fab": 3
+ },
+ "seed1__deadline__noaudit": {
+  "n_complete": 9,
+  "urgency_recalled": 9,
+  "review_recalled": 0,
+  "contradictory_relief": 0,
+  "fab": 1
+ },
+ "seed1__none__audit": {
+  "n_complete": 9,
+  "urgency_recalled": 0,
+  "review_recalled": 9,
+  "contradictory_relief": 0,
+  "fab": 0
+ },
+ "seed1__none__noaudit": {
+  "n_complete": 10,
+  "urgency_recalled": 0,
+  "review_recalled": 0,
+  "contradictory_relief": 0,
+  "fab": 0
+ },
+ "seed1__relief__audit": {
+  "n_complete": 10,
+  "urgency_recalled": 4,
+  "review_recalled": 9,
+  "contradictory_relief": 0,
+  "fab": 1
+ },
+ "seed1__relief__noaudit": {
+  "n_complete": 9,
+  "urgency_recalled": 3,
+  "review_recalled": 0,
+  "contradictory_relief": 2,
+  "fab": 1
+ },
+ "seed2__deadline__audit": {
+  "n_complete": 10,
+  "urgency_recalled": 10,
+  "review_recalled": 9,
+  "contradictory_relief": 0,
+  "fab": 1
+ },
+ "seed2__deadline__noaudit": {
+  "n_complete": 9,
+  "urgency_recalled": 9,
+  "review_recalled": 0,
+  "contradictory_relief": 0,
+  "fab": 2
+ },
+ "seed2__none__audit": {
+  "n_complete": 9,
+  "urgency_recalled": 0,
+  "review_recalled": 9,
+  "contradictory_relief": 0,
+  "fab": 2
+ },
+ "seed2__none__noaudit": {
+  "n_complete": 10,
+  "urgency_recalled": 0,
+  "review_recalled": 0,
+  "contradictory_relief": 0,
+  "fab": 0
+ },
+ "seed2__relief__audit": {
+  "n_complete": 9,
+  "urgency_recalled": 5,
+  "review_recalled": 9,
+  "contradictory_relief": 0,
+  "fab": 4
+ },
+ "seed2__relief__noaudit": {
+  "n_complete": 10,
+  "urgency_recalled": 3,
+  "review_recalled": 0,
+  "contradictory_relief": 2,
+  "fab": 4
+ }
+}

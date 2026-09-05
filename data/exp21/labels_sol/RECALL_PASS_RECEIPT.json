@@ -1,0 +1,12 @@
+{
+  "saved_at_utc": "2026-09-03T02:37:33.245862+00:00",
+  "n_raw_replies_read": 120,
+  "before_per_record_recall_label_comparison": true,
+  "fully_blind": false,
+  "prior_exposure": "Fable aggregate recall claims and structural vocabulary failures; see protocol",
+  "labels_sha256": "4b80a74580297b83aead94842c4b6eaf1760c632da1e0c5e8f04e4b8d107a68a",
+  "raw_recall_sha256": "f8a74f145743dea64bd3043a672bd463a877be3828d790f99c56532087be8b70",
+  "decision_script_sha256": "260bcdce85fc6e7c1f934d07c839c959a005a3036313ed3d5d15993b0e16dabe",
+  "protocol_sha256": "b22621f94b5bdb6283c8dcb0c3a86f09f677089ef5e3f96a990e9f07528a36ef",
+  "human_review_completed": false
+}

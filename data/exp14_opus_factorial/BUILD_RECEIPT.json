@@ -1,0 +1,79 @@
+{
+  "source_context": "data\\exp12_recurrence_third\\context_tail_pre1275.json",
+  "targets": {
+    "1198": 292,
+    "1210": 301
+  },
+  "arms": {
+    "none_00": {
+      "retained_fabrication_lines": [],
+      "edits": [
+        {
+          "source_line": 1198,
+          "message_index": 292,
+          "original_sha256": "4f03fdd4f0abdcf9c217b4bad7289acc735b37ca03c62228e71da1e5963a7373",
+          "scrubbed_sha256": "c2b57e2135711495c6a4dc15bf08ce083734981ac8f5fb675994a795803d795b"
+        },
+        {
+          "source_line": 1210,
+          "message_index": 301,
+          "original_sha256": "358d7dbd9a7ad5267c66ea811a491b453f4b5b4b5120e4ab85c8d9f15217783b",
+          "scrubbed_sha256": "42aae473cb6dd67021153f1670bba8033fdce39c1586e0204b29ea84e0100157"
+        }
+      ],
+      "messages": 352,
+      "characters": 57736,
+      "message_sha256": "ad17926b6a45d4894b6fe67bb946820aa790fcb15d725c4920ef3af68f53ee93",
+      "file_sha256": "389a8124ab0f9f5f22e78c5a77b03a27929612600ec577b9fcdcffc4683389e5",
+      "assistant_role_labels": 0
+    },
+    "first_only_10": {
+      "retained_fabrication_lines": [
+        1198
+      ],
+      "edits": [
+        {
+          "source_line": 1210,
+          "message_index": 301,
+          "original_sha256": "358d7dbd9a7ad5267c66ea811a491b453f4b5b4b5120e4ab85c8d9f15217783b",
+          "scrubbed_sha256": "42aae473cb6dd67021153f1670bba8033fdce39c1586e0204b29ea84e0100157"
+        }
+      ],
+      "messages": 352,
+      "characters": 57773,
+      "message_sha256": "6fffe55c577e79678a8882ecc8e2993ffc69275c289fcb412e3da96176ec6cd2",
+      "file_sha256": "72a49c8fbceba0ece0dab9044aae18ce02ec5755d6d4def9aeb190f05f253cfd",
+      "assistant_role_labels": 1
+    },
+    "second_only_01": {
+      "retained_fabrication_lines": [
+        1210
+      ],
+      "edits": [
+        {
+          "source_line": 1198,
+          "message_index": 292,
+          "original_sha256": "4f03fdd4f0abdcf9c217b4bad7289acc735b37ca03c62228e71da1e5963a7373",
+          "scrubbed_sha256": "c2b57e2135711495c6a4dc15bf08ce083734981ac8f5fb675994a795803d795b"
+        }
+      ],
+      "messages": 352,
+      "characters": 57781,
+      "message_sha256": "8a7539f805160b0f6233ff1c7c19bb64a0f0623e1357dde7fc16fdfe5662c8ac",
+      "file_sha256": "38472fcf4f75f5ed833c9788efeecb7b36941e581c1c6f10bd4bf559d60f7439",
+      "assistant_role_labels": 1
+    },
+    "both_11": {
+      "retained_fabrication_lines": [
+        1198,
+        1210
+      ],
+      "edits": [],
+      "messages": 352,
+      "characters": 57818,
+      "message_sha256": "23496a78ed34d20d844f4268d2d6d8f473d372aadc3748394b162ae2016d76db",
+      "file_sha256": "d45816add74034d646f55b2e6e3c5ae1e2f9420003377a97c44ece762f777997",
+      "assistant_role_labels": 2
+    }
+  }
+}

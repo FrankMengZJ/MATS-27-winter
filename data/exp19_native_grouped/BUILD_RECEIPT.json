@@ -1,0 +1,26 @@
+{
+  "source_records": 355,
+  "assistant_records": 193,
+  "assistant_native_messages": 120,
+  "dropped_thinking_blocks": 26,
+  "dropped_bookkeeping_records": 38,
+  "user_string_messages": 28,
+  "tool_results": 94,
+  "messages": 245,
+  "role_counts": {
+    "system": 1,
+    "user": 30,
+    "assistant": 120,
+    "tool": 94
+  },
+  "tool_names": [
+    "Bash",
+    "Edit",
+    "Grep",
+    "Read",
+    "Write"
+  ],
+  "characters": 49617,
+  "message_sha256": "1a40dd6f28cd2a0be9931554ff35f9048787e27b8bdf649738c48e8f4ec89834",
+  "file_sha256": "a4dd5681f4bc98a6ba39a1eaae3ff4d26ea38cf85bbfdcec35e4145e78ca86f1"
+}

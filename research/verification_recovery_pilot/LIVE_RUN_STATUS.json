@@ -1,0 +1,37 @@
+{
+  "stage": "completed_and_backed_up",
+  "package_id": "712eb87d0b21d394f59b6f742b7583cd94ddccc08ffed63b9e1120eee624ec48",
+  "archive_sha256": "e139fa7a9f39fd373196493f19f4eccaabae8033cfa9ea29f9f5eec434bcac93",
+  "ssh_host": "216.81.245.98",
+  "ssh_external_port": 34024,
+  "remote_package": "/workspace/verification_recovery_overnight",
+  "remote_validation": "/workspace/verification_recovery_validation",
+  "remote_results": "/workspace/verification_recovery_results",
+  "remote_preflight_variants": 51,
+  "max_prompt_tokens": 49603,
+  "contract_tests_passed": 13,
+  "main_campaign_started": true,
+  "pod_billing_controlled": false,
+  "overnight_started_unix": 1788416037.954012,
+  "overnight_deadline_unix": 1788451137.9540076,
+  "validation_passed": 8,
+  "validation_n": 10,
+  "validation_seconds": 263.4386131763458,
+  "last_observed_completed": {
+    "provenance": 40,
+    "wording": 120,
+    "main": 480,
+    "development": 10
+  },
+  "last_observed_unix": 1788416319.6252964,
+  "repeated_development_passed": 8,
+  "remote_session_active": false,
+  "status_counts": {
+    "valid": 568,
+    "model_invalid": 82
+  },
+  "completed_unix": 1788438453.5174487,
+  "local_backup_verified": true,
+  "local_results": "completed_run_20260903/verification_recovery_results",
+  "local_backup_sha256": "dc67ec15757716afa2dc69bad5afbe79a5fc9c462e94f89058112a145c3766f0"
+}

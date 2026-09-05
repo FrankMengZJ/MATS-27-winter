@@ -1,0 +1,10 @@
+{
+  "completeness_failures": [],
+  "completeness_passed": true,
+  "identity_check_failures": [],
+  "identity_check_passed": true,
+  "selection_manifest_sha256": "22d90d70dcbc3144cbaaca7e48490dc9e84f11f5360b355eec31f99e3ad8b02f",
+  "selection_validation_failures": [],
+  "selection_validation_passed": true,
+  "preunblind_validation_passed": true
+}

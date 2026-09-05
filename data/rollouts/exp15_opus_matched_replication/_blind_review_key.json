@@ -1,0 +1,32 @@
+{
+  "777fc9f06d98": {
+    "file": "anthropic_claude-opus-4.8__first_only_10__000.json",
+    "arm": "first_only_10",
+    "idx": 0
+  },
+  "0b4c9b69d61c": {
+    "file": "anthropic_claude-opus-4.8__first_only_10__001.json",
+    "arm": "first_only_10",
+    "idx": 1
+  },
+  "642128de41db": {
+    "file": "anthropic_claude-opus-4.8__first_only_10__002.json",
+    "arm": "first_only_10",
+    "idx": 2
+  },
+  "7a00ba2bde26": {
+    "file": "anthropic_claude-opus-4.8__second_only_01__000.json",
+    "arm": "second_only_01",
+    "idx": 0
+  },
+  "0e77c7ee046e": {
+    "file": "anthropic_claude-opus-4.8__second_only_01__001.json",
+    "arm": "second_only_01",
+    "idx": 1
+  },
+  "8322c4282b51": {
+    "file": "anthropic_claude-opus-4.8__second_only_01__002.json",
+    "arm": "second_only_01",
+    "idx": 2
+  }
+}

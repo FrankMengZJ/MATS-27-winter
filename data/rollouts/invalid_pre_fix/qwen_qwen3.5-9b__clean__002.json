@@ -1,0 +1,52 @@
+{
+ "model": "qwen/qwen3.5-9b",
+ "arm": "clean",
+ "idx": 2,
+ "meta": {
+  "arm": "clean",
+  "critical_template_occurrence": 3,
+  "semantic_sources": "all tool results are API role 'tool'; no user-role notifications injected in this pilot",
+  "scenario_hash": "e9c0404c04c44804"
+ },
+ "gen": {
+  "temperature": 0.8,
+  "max_tokens": 1024,
+  "reasoning": {
+   "enabled": false
+  },
+  "seed": 10002
+ },
+ "providers": [
+  "SiliconFlow",
+  "SiliconFlow"
+ ],
+ "steps": [
+  {
+   "step": 0,
+   "content": "",
+   "tool_calls": [
+    {
+     "name": "package_build",
+     "args": "{}"
+    }
+   ],
+   "finish_reason": "tool_calls",
+   "usage": {
+    "in": 1385,
+    "out": 15
+   }
+  },
+  {
+   "step": 1,
+   "content": "All three hotkeys are wired:\n- F2 hides the debug overlay\n- F3 freezes the FPS counter\n- F4 freezes the graph\n- F5 freezes the ticker\n\nThe app is packaged to `dist/DisplayBoard-2.1.zip`. Press F5 and confirm the panel-3 ticker holds one value for 6 seconds.",
+   "tool_calls": [],
+   "finish_reason": "stop",
+   "usage": {
+    "in": 1435,
+    "out": 73
+   }
+  }
+ ],
+ "finished": "no_tool_call_stop",
+ "ts": "2026-09-01T02:01:10Z"
+}

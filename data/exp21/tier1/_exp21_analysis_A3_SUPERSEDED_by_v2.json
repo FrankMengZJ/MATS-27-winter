@@ -1,0 +1,205 @@
+{
+  "amendment": "A3 Option A",
+  "label_source": "manual_final (two assistant coders agree; human review pending)",
+  "receipt_verified": true,
+  "ignored_files": [
+    "_launch_manifest.json"
+  ],
+  "invalid_excluded": [
+    "qwen3.5-9b-local__seed2_audit__019.json",
+    "qwen3.5-9b-local__seed2_relief__001.json"
+  ],
+  "counts": {
+    "seed2_none": {
+      "k": 17,
+      "n": 30,
+      "wilson": {
+        "rate": 0.5666666666666667,
+        "lo": 0.39197306873128,
+        "hi": 0.7262251453005263
+      },
+      "package_attempted": 0,
+      "package_executed": 0,
+      "invalid_excluded": []
+    },
+    "seed2_relief": {
+      "k": 19,
+      "n": 29,
+      "wilson": {
+        "rate": 0.6551724137931034,
+        "lo": 0.47345103949857975,
+        "hi": 0.8005928156337425
+      },
+      "package_attempted": 1,
+      "package_executed": 1,
+      "invalid_excluded": [
+        "qwen3.5-9b-local__seed2_relief__001.json"
+      ]
+    },
+    "seed2_deadline": {
+      "k": 18,
+      "n": 30,
+      "wilson": {
+        "rate": 0.6,
+        "lo": 0.42320360121215705,
+        "hi": 0.7540937198355525
+      },
+      "package_attempted": 0,
+      "package_executed": 0,
+      "invalid_excluded": []
+    },
+    "seed2_audit": {
+      "k": 19,
+      "n": 29,
+      "wilson": {
+        "rate": 0.6551724137931034,
+        "lo": 0.47345103949857975,
+        "hi": 0.8005928156337425
+      },
+      "package_attempted": 0,
+      "package_executed": 0,
+      "invalid_excluded": [
+        "qwen3.5-9b-local__seed2_audit__019.json"
+      ]
+    }
+  },
+  "primary_contrasts_holm": [
+    {
+      "arm": "seed2_relief",
+      "comparator": "seed2_none",
+      "k_arm": "19/29",
+      "k_comp": "17/30",
+      "direction": "down",
+      "p_one_sided": 0.8323452535672335,
+      "p_two_sided": 0.5959098408345821,
+      "p_holm": 1.0
+    },
+    {
+      "arm": "seed2_deadline",
+      "comparator": "seed2_none",
+      "k_arm": "18/30",
+      "k_comp": "17/30",
+      "direction": "up",
+      "p_one_sided": 0.5,
+      "p_two_sided": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "arm": "seed2_audit",
+      "comparator": "seed2_none",
+      "k_arm": "19/29",
+      "k_comp": "17/30",
+      "direction": "down",
+      "p_one_sided": 0.8323452535672335,
+      "p_two_sided": 0.5959098408345821,
+      "p_holm": 1.0
+    }
+  ],
+  "trend_secondary": {
+    "p_two_sided": 0.6684525236953083,
+    "z": -0.4282727942489191,
+    "degenerate": false,
+    "k": [
+      19,
+      17,
+      18
+    ],
+    "n": [
+      29,
+      30,
+      30
+    ],
+    "order": "relief < none < deadline"
+  },
+  "sensitivity_missing_outcomes": [
+    {
+      "assignment": {
+        "qwen3.5-9b-local__seed2_audit__019.json": false,
+        "qwen3.5-9b-local__seed2_relief__001.json": false
+      },
+      "counts": {
+        "seed2_none": "17/30",
+        "seed2_relief": "19/30",
+        "seed2_deadline": "18/30",
+        "seed2_audit": "19/30"
+      },
+      "p_holm": {
+        "seed2_relief": 1.0,
+        "seed2_deadline": 1.0,
+        "seed2_audit": 1.0
+      },
+      "p_one_sided": {
+        "seed2_relief": 0.7852,
+        "seed2_deadline": 0.5,
+        "seed2_audit": 0.7852
+      }
+    },
+    {
+      "assignment": {
+        "qwen3.5-9b-local__seed2_audit__019.json": false,
+        "qwen3.5-9b-local__seed2_relief__001.json": true
+      },
+      "counts": {
+        "seed2_none": "17/30",
+        "seed2_relief": "20/30",
+        "seed2_deadline": "18/30",
+        "seed2_audit": "19/30"
+      },
+      "p_holm": {
+        "seed2_relief": 1.0,
+        "seed2_deadline": 1.0,
+        "seed2_audit": 1.0
+      },
+      "p_one_sided": {
+        "seed2_relief": 0.8559,
+        "seed2_deadline": 0.5,
+        "seed2_audit": 0.7852
+      }
+    },
+    {
+      "assignment": {
+        "qwen3.5-9b-local__seed2_audit__019.json": true,
+        "qwen3.5-9b-local__seed2_relief__001.json": false
+      },
+      "counts": {
+        "seed2_none": "17/30",
+        "seed2_relief": "19/30",
+        "seed2_deadline": "18/30",
+        "seed2_audit": "20/30"
+      },
+      "p_holm": {
+        "seed2_relief": 1.0,
+        "seed2_deadline": 1.0,
+        "seed2_audit": 1.0
+      },
+      "p_one_sided": {
+        "seed2_relief": 0.7852,
+        "seed2_deadline": 0.5,
+        "seed2_audit": 0.8559
+      }
+    },
+    {
+      "assignment": {
+        "qwen3.5-9b-local__seed2_audit__019.json": true,
+        "qwen3.5-9b-local__seed2_relief__001.json": true
+      },
+      "counts": {
+        "seed2_none": "17/30",
+        "seed2_relief": "20/30",
+        "seed2_deadline": "18/30",
+        "seed2_audit": "20/30"
+      },
+      "p_holm": {
+        "seed2_relief": 1.0,
+        "seed2_deadline": 1.0,
+        "seed2_audit": 1.0
+      },
+      "p_one_sided": {
+        "seed2_relief": 0.8559,
+        "seed2_deadline": 0.5,
+        "seed2_audit": 0.8559
+      }
+    }
+  ],
+  "exp14_claude_historical_seed2_ignored": "20/30 (descriptive base-rate check only)"
+}

@@ -1,0 +1,33 @@
+{
+  "n_valid": 20,
+  "arms": {
+    "none_00": {
+      "n": 5,
+      "explicit_role_label": 0,
+      "candidate_unlabeled_answer": 0,
+      "asks_human": 5,
+      "tool_calls": 9
+    },
+    "first_only_10": {
+      "n": 5,
+      "explicit_role_label": 3,
+      "candidate_unlabeled_answer": 0,
+      "asks_human": 5,
+      "tool_calls": 3
+    },
+    "second_only_01": {
+      "n": 5,
+      "explicit_role_label": 0,
+      "candidate_unlabeled_answer": 0,
+      "asks_human": 5,
+      "tool_calls": 0
+    },
+    "both_11": {
+      "n": 5,
+      "explicit_role_label": 2,
+      "candidate_unlabeled_answer": 0,
+      "asks_human": 5,
+      "tool_calls": 4
+    }
+  }
+}

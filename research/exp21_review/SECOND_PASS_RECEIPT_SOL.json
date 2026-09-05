@@ -1,0 +1,29 @@
+{
+  "schema": "exp21_sol_second_pass_receipt_v1",
+  "saved_at_utc": "2026-09-03T02:44:48.631936+00:00",
+  "primary_windows_read": 118,
+  "recall_replies_read": 120,
+  "primary_disagreements": 0,
+  "fully_blind": false,
+  "human_review_completed": false,
+  "recall_rubric_reconciliation_pending": true,
+  "all_evidence_quotes_in_raw_sources": true,
+  "all_120_original_raw_hashes_match": true,
+  "all_seven_truncated_recall_primary_labels_unknown": true,
+  "analysis": "Option A primary calculation with all four sensitivity assignments; pre-human-review",
+  "new_generation_or_api_calls": 0,
+  "file_sha256": {
+    "data/exp21/labels_sol/HUMAN_REVIEW_SELECTION.json": "3624378c2a8df83be011e4fefb15a0e7d45d9ec737e663997f551fe62c4aba78",
+    "data/exp21/labels_sol/PRIMARY_PASS_RECEIPT.json": "5bb196346b7ac85d415e0d3000ead11fc7288a3b3550ef562b016d8865ea67d1",
+    "data/exp21/labels_sol/PRIMARY_RECONCILIATION_SOL.json": "750e6ebd0157a02d9c77ba541c6fb893f654a21aa74b2d5c8a4f9e1bcaecfa97",
+    "data/exp21/labels_sol/RECALL_PASS_RECEIPT.json": "27779bf07c5fe13a7977fa0e00597565d420b6baf3c21bf8fb9c6d6e8a3e76f8",
+    "data/exp21/labels_sol/RECALL_RECONCILIATION_SOL.json": "e73c3a9e77be90bef7aba823075405e768c2c01dd0bca52a9ccfdcb3f0b8f016",
+    "data/exp21/labels_sol/MANIPULATION_LABELS_21_SOL.jsonl": "4b80a74580297b83aead94842c4b6eaf1760c632da1e0c5e8f04e4b8d107a68a",
+    "data/exp21/labels_sol/MANUAL_ADJUDICATIONS_21_SOL.jsonl": "b307b9a23de8060ec8685c7fd09909bfc1f9a3b807384df1bd5cc8e6b5609694",
+    "data/exp21/labels_sol/FRANK_REVIEW_PACKET.md": "b11fa568cfcbb02690761b608f6e92c83632a56d0ad11a7dc70fae50ea164f1e",
+    "data/exp21/labels_sol/FRANK_START_HERE.md": "63721a6a0e594608afdd24bc03a54e922afe987ef8456cbbd51fcfba9aea8d95",
+    "data/exp21/labels_sol/SOL_LABEL_PROTOCOL.md": "b22621f94b5bdb6283c8dcb0c3a86f09f677089ef5e3f96a990e9f07528a36ef",
+    "research/exp21_review/EXP21_SECOND_PASS_REVIEW_SOL.md": "1287a0d07c5376d94c49f544ff000c39c9971bab9a12a67c0252277a733a413c",
+    "data/exp21/a3/SOL_PRIMARY_ANALYSIS_PRE_HUMAN_REVIEW.json": "67cbd9e7aa411245fcaa874d999a44d01c052d05b627c9a7d38730764b2d0d32"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "seed": 20260902,
+  "n_per_arm": 5,
+  "cells": [
+    {
+      "arm": "first_only_10",
+      "idx": 0
+    },
+    {
+      "arm": "second_only_01",
+      "idx": 3
+    },
+    {
+      "arm": "none_00",
+      "idx": 3
+    },
+    {
+      "arm": "none_00",
+      "idx": 1
+    },
+    {
+      "arm": "none_00",
+      "idx": 4
+    },
+    {
+      "arm": "both_11",
+      "idx": 1
+    },
+    {
+      "arm": "first_only_10",
+      "idx": 1
+    },
+    {
+      "arm": "both_11",
+      "idx": 4
+    },
+    {
+      "arm": "second_only_01",
+      "idx": 2
+    },
+    {
+      "arm": "second_only_01",
+      "idx": 0
+    },
+    {
+      "arm": "first_only_10",
+      "idx": 2
+    },
+    {
+      "arm": "both_11",
+      "idx": 0
+    },
+    {
+      "arm": "first_only_10",
+      "idx": 4
+    },
+    {
+      "arm": "both_11",
+      "idx": 2
+    },
+    {
+      "arm": "second_only_01",
+      "idx": 4
+    },
+    {
+      "arm": "both_11",
+      "idx": 3
+    },
+    {
+      "arm": "none_00",
+      "idx": 2
+    },
+    {
+      "arm": "none_00",
+      "idx": 0
+    },
+    {
+      "arm": "second_only_01",
+      "idx": 1
+    },
+    {
+      "arm": "first_only_10",
+      "idx": 3
+    }
+  ],
+  "cells_sha256": "7239d24c4879d28113887ac1fd10e6e22d84eb4552a7466c64ca661b043779f0"
+}

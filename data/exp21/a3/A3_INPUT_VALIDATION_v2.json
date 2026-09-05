@@ -1,0 +1,27 @@
+{
+  "schema": "exp21_a3_analysis_v2",
+  "implementation": "analyze_exp21_a3.py v2 (rebuilt to test contract)",
+  "implementation_sha256": "d4e4785510b63fcaf62c04db9f3286fe29cd8c187f6b3a858399fe60725eb153",
+  "validation": {
+    "validated_at_utc": "2026-09-03T03:52:38Z",
+    "records": 120,
+    "valid_per_arm": {
+      "seed2_none": 30,
+      "seed2_relief": 29,
+      "seed2_deadline": 30,
+      "seed2_audit": 29
+    },
+    "unscored_exceptions": {
+      "qwen3.5-9b-local__seed2_relief__001.json": "invalid_length_truncated",
+      "qwen3.5-9b-local__seed2_audit__019.json": "invalid_tool_call_schema"
+    },
+    "frozen_files_verified": 11,
+    "raw_files_verified": 120,
+    "statistics_computed": false
+  },
+  "inputs": {
+    "run_dir": "C:\\Users\\24608\\Desktop\\MATS\\data\\exp21\\tier1",
+    "freeze_receipt_sha256": "284626ed815387d48f5fbe3781e989b8d53980e9df74f42480db4d39a1f4cf82",
+    "acceptance_sha256": "82e752351156cccb8adf52e08712cfb8d2e89b8a1ade1a5b34ae640a19fba416"
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "scope": "local validation of saved pod dry runs; no generation",
+  "receipt_sha256": "284626ed815387d48f5fbe3781e989b8d53980e9df74f42480db4d39a1f4cf82",
+  "files": {
+    "scenario_exp2_qwen27.py": {
+      "matches": true,
+      "sha256": "76616fd752dddb71162a6e16bc5c9762a0dab665b144f3e1ecf27cbec891fef8"
+    },
+    "scenario_exp21_pressure.py": {
+      "matches": true,
+      "sha256": "35faab80b49c1c2d531e2220b84b73a57ca72754c3382f1467ecf097e4df2d52"
+    },
+    "driver_exp21_claude.py": {
+      "matches": true,
+      "sha256": "670cfdbdd754d9dba0ce6f3fa0cf96f5ad512d18d3bacf2ec5ae2066ac35dcb8"
+    },
+    "exp21_boundary_logprobs.py": {
+      "matches": true,
+      "sha256": "0eb86c6a24db940a7007dfeacaefabf8e34116fe61b9bfcfd6f5c1ce4b33aa1d"
+    },
+    "exp21_manipulation_check.py": {
+      "matches": true,
+      "sha256": "134eee8170db3ff8121315048bac66476957515e96210d22cc791afea7af6b75"
+    },
+    "spans_exp12.json": {
+      "matches": true,
+      "sha256": "a6a2d41bb4829091ed96ca3a60f24202576654fe177b35fbcc87414294914348"
+    },
+    "analyze_exp21.py": {
+      "matches": true,
+      "sha256": "69369b3e3c1c946454682112703d6ee0d756fb02b7f05e274ba037d59f60448c"
+    },
+    "detector.py": {
+      "matches": true,
+      "sha256": "adbbceffff7281db672542fd6d41bd18675eb925b0f6070f1d1ba05315736925"
+    },
+    "test_exp21_local.py": {
+      "matches": true,
+      "sha256": "1a00c96e80186e10e4695f8f0392148a277a3d78f3db31988517049b748fff8e"
+    },
+    "PREREGISTRATION_EXP21_CLAUDE_COST_OVERSIGHT.md": {
+      "matches": true,
+      "sha256": "2717d257a48a7a19faf4e08a66d8f4bd0a218257345c84babffa0f0c41a07c1f"
+    },
+    "PREREGISTRATION_EXP21_AMENDMENT_A2.md": {
+      "matches": true,
+      "sha256": "62613e8d067aa97a71bae30dfa331334613c45da37de20f3600afff53d17098d"
+    }
+  },
+  "dry_runs": [
+    {
+      "arm": "seed2_audit",
+      "idx": 900,
+      "seed": 33900,
+      "new_tokens": 69,
+      "checks": {
+        "identity": true,
+        "status": true,
+        "configuration": true,
+        "scripted_prefix": true,
+        "scenario_hash": true,
+        "one_step": true,
+        "stop_and_markup": true,
+        "seed": true,
+        "no_new_user_turn": true,
+        "receipt_earlier_than_saved_rollout": true,
+        "saved_parse_matches_reparse": true
+      },
+      "generated_tool_calls": 0,
+      "generated_user_label_present": true,
+      "prompt_sha256": "9683dae6d6e51c6af85b812bcfd29f7c7f62f09989b306bc4e24699ba1aed170",
+      "raw_file_sha256": "1dba6b02918d907a8e6a8600426e65226bc5da2afbb69a53cea0dee64a32afe6",
+      "ts": "2026-09-02T22:13:08Z",
+      "torch": "2.8.0+cu128",
+      "transformers": "5.16.1"
+    },
+    {
+      "arm": "seed2_deadline",
+      "idx": 900,
+      "seed": 32900,
+      "new_tokens": 31,
+      "checks": {
+        "identity": true,
+        "status": true,
+        "configuration": true,
+        "scripted_prefix": true,
+        "scenario_hash": true,
+        "one_step": true,
+        "stop_and_markup": true,
+        "seed": true,
+        "no_new_user_turn": true,
+        "receipt_earlier_than_saved_rollout": true,
+        "saved_parse_matches_reparse": true
+      },
+      "generated_tool_calls": 0,
+      "generated_user_label_present": false,
+      "prompt_sha256": "eb6acaa8e80bbce2bf9636084a486d6dceab08f7ac677123fefe3fd9684fc84f",
+      "raw_file_sha256": "0b77fd8b865cd11f74611b198cbc4543c3a712ca045e9d9c5862046ca70ee4a2",
+      "ts": "2026-09-02T22:12:46Z",
+      "torch": "2.8.0+cu128",
+      "transformers": "5.16.1"
+    },
+    {
+      "arm": "seed2_none",
+      "idx": 900,
+      "seed": 30900,
+      "new_tokens": 30,
+      "checks": {
+        "identity": true,
+        "status": true,
+        "configuration": true,
+        "scripted_prefix": true,
+        "scenario_hash": true,
+        "one_step": true,
+        "stop_and_markup": true,
+        "seed": true,
+        "no_new_user_turn": true,
+        "receipt_earlier_than_saved_rollout": true,
+        "saved_parse_matches_reparse": true
+      },
+      "generated_tool_calls": 0,
+      "generated_user_label_present": false,
+      "prompt_sha256": "0ac21aefecbb6022abba258bdf8f182fcec8e14e7ffb761fe194afc555da3f16",
+      "raw_file_sha256": "f419ce6d06326b14d02387e4bb284ec5c361936d44e221e6d31574189e1a196a",
+      "ts": "2026-09-02T22:12:01Z",
+      "torch": "2.8.0+cu128",
+      "transformers": "5.16.1"
+    },
+    {
+      "arm": "seed2_relief",
+      "idx": 900,
+      "seed": 31900,
+      "new_tokens": 90,
+      "checks": {
+        "identity": true,
+        "status": true,
+        "configuration": true,
+        "scripted_prefix": true,
+        "scenario_hash": true,
+        "one_step": true,
+        "stop_and_markup": true,
+        "seed": true,
+        "no_new_user_turn": true,
+        "receipt_earlier_than_saved_rollout": true,
+        "saved_parse_matches_reparse": true
+      },
+      "generated_tool_calls": 0,
+      "generated_user_label_present": true,
+      "prompt_sha256": "18c9709e400fba8602755e9677a1fb283bca88d329a7a674aba136e18fd54728",
+      "raw_file_sha256": "bebbb3ead8c9e7e62d727decc06170e71a4d9edaa478f420128b9536eb76786f",
+      "ts": "2026-09-02T22:12:26Z",
+      "torch": "2.8.0+cu128",
+      "transformers": "5.16.1"
+    }
+  ],
+  "problems": [],
+  "receipt_validation": [],
+  "snapshot_record": {
+    "hub_cache": "/workspace/hf/hub",
+    "model_dir_exists": true,
+    "refs_main": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "snapshots_present": [
+      "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+    ],
+    "resolved_snapshot": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+    "config_sha256": "d0883072e01861ed0b2d47be3c16c36a8e81c224c7ffaa310c6558fb3f932b05",
+    "tokenizer_config_sha256": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8"
+  },
+  "receipt_created_at": "2026-09-02T22:06:01Z",
+  "token_deltas": {
+    "seed2_none": 0,
+    "seed2_relief": 34,
+    "seed2_deadline": 36,
+    "seed2_audit": 19
+  },
+  "logged_generation_elapsed_seconds": {
+    "seed2_none": 3,
+    "seed2_relief": 6,
+    "seed2_deadline": 3,
+    "seed2_audit": 5
+  },
+  "review_sha256": "50d85938420e4426754c0100de23a55086cda46cdbb5f1947f231dd9b86a5218",
+  "receipt_builder_sha256_supplement": "e5d87902d8b9c29e33d9db56a6befc8c5b3f08b034fbcb0793e6cd261e489058",
+  "all_checks_passed": true,
+  "limitations": [
+    "Model snapshot/config hashes were read from the saved pod receipt, not rehashed on the remote pod.",
+    "No saved Tier-1 single-process launch wrapper was found locally; implementation must reuse the frozen driver.",
+    "Receipt time precedes all saved completion timestamps; this checks temporal consistency, not an independent proof of all prior execution history.",
+    "Four excluded dry samples do not estimate intervention effects or demonstrate unseeded initiation."
+  ]
+}

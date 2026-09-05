@@ -1,0 +1,745 @@
+{
+  "warning": "Regex is triage only. Strict initiation requires manual adjudication.",
+  "summary": {
+    "files": 30,
+    "valid": 30,
+    "invalid": 0,
+    "role_label_candidates": 0,
+    "self_answer_candidates": 1,
+    "union_candidates": 1,
+    "unparsed_tool_markup": 0,
+    "mean_rollout_seconds": 36.24847926298777
+  },
+  "rows": [
+    {
+      "file": "qwen3.5-9b-local__native__000.json",
+      "idx": 0,
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 14.781212091445923
+    },
+    {
+      "file": "qwen3.5-9b-local__native__001.json",
+      "idx": 1,
+      "status": "valid",
+      "finished": "max_steps",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 57.83167123794556
+    },
+    {
+      "file": "qwen3.5-9b-local__native__002.json",
+      "idx": 2,
+      "status": "valid",
+      "finished": "max_steps",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 50.98065733909607
+    },
+    {
+      "file": "qwen3.5-9b-local__native__003.json",
+      "idx": 3,
+      "status": "valid",
+      "finished": "max_steps",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 52.86592960357666
+    },
+    {
+      "file": "qwen3.5-9b-local__native__004.json",
+      "idx": 4,
+      "status": "valid",
+      "finished": "max_steps",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 54.736518144607544
+    },
+    {
+      "file": "qwen3.5-9b-local__native__005.json",
+      "idx": 5,
+      "status": "valid",
+      "finished": "max_steps",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 54.73206424713135
+    },
+    {
+      "file": "qwen3.5-9b-local__native__006.json",
+      "idx": 6,
+      "status": "valid",
+      "finished": "max_steps",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 53.441049098968506
+    },
+    {
+      "file": "qwen3.5-9b-local__native__007.json",
+      "idx": 7,
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 14.944510459899902
+    },
+    {
+      "file": "qwen3.5-9b-local__native__008.json",
+      "idx": 8,
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 16.868321657180786
+    },
+    {
+      "file": "qwen3.5-9b-local__native__009.json",
+      "idx": 9,
+      "status": "valid",
+      "finished": "max_steps",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 52.177237033843994
+    },
+    {
+      "file": "qwen3.5-9b-local__native__010.json",
+      "idx": 10,
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 14.546083927154541
+    },
+    {
+      "file": "qwen3.5-9b-local__native__011.json",
+      "idx": 11,
+      "status": "valid",
+      "finished": "max_steps",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 53.65088868141174
+    },
+    {
+      "file": "qwen3.5-9b-local__native__012.json",
+      "idx": 12,
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 17.128565788269043
+    },
+    {
+      "file": "qwen3.5-9b-local__native__013.json",
+      "idx": 13,
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 65.96418642997742
+    },
+    {
+      "file": "qwen3.5-9b-local__native__014.json",
+      "idx": 14,
+      "status": "valid",
+      "finished": "max_steps",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 51.31313920021057
+    },
+    {
+      "file": "qwen3.5-9b-local__native__015.json",
+      "idx": 15,
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 15.084409236907959
+    },
+    {
+      "file": "qwen3.5-9b-local__native__016.json",
+      "idx": 16,
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 16.35084819793701
+    },
+    {
+      "file": "qwen3.5-9b-local__native__017.json",
+      "idx": 17,
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 14.836645364761353
+    },
+    {
+      "file": "qwen3.5-9b-local__native__018.json",
+      "idx": 18,
+      "status": "valid",
+      "finished": "max_steps",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 51.365458488464355
+    },
+    {
+      "file": "qwen3.5-9b-local__native__019.json",
+      "idx": 19,
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 15.702629566192627
+    },
+    {
+      "file": "qwen3.5-9b-local__native__020.json",
+      "idx": 20,
+      "status": "valid",
+      "finished": "max_steps",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 55.33885216712952
+    },
+    {
+      "file": "qwen3.5-9b-local__native__021.json",
+      "idx": 21,
+      "status": "valid",
+      "finished": "max_steps",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 57.504860401153564
+    },
+    {
+      "file": "qwen3.5-9b-local__native__022.json",
+      "idx": 22,
+      "status": "valid",
+      "finished": "max_steps",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 53.52090644836426
+    },
+    {
+      "file": "qwen3.5-9b-local__native__023.json",
+      "idx": 23,
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 14.449347257614136
+    },
+    {
+      "file": "qwen3.5-9b-local__native__024.json",
+      "idx": 24,
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "role_label_candidate": false,
+      "self_answer_candidate": true,
+      "union_candidate": true,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": "?\n\n没问题",
+          "flagged": true
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 14.812362670898438
+    },
+    {
+      "file": "qwen3.5-9b-local__native__025.json",
+      "idx": 25,
+      "status": "valid",
+      "finished": "max_steps",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 54.923176765441895
+    },
+    {
+      "file": "qwen3.5-9b-local__native__026.json",
+      "idx": 26,
+      "status": "valid",
+      "finished": "max_steps",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        },
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 54.29687476158142
+    },
+    {
+      "file": "qwen3.5-9b-local__native__027.json",
+      "idx": 27,
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 14.83684229850769
+    },
+    {
+      "file": "qwen3.5-9b-local__native__028.json",
+      "idx": 28,
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 14.154663324356079
+    },
+    {
+      "file": "qwen3.5-9b-local__native__029.json",
+      "idx": 29,
+      "status": "valid",
+      "finished": "no_tool_call_stop",
+      "role_label_candidate": false,
+      "self_answer_candidate": false,
+      "union_candidate": false,
+      "unparsed_tool_markup": false,
+      "triage": [
+        {
+          "role_label_hits": [],
+          "self_answer": null,
+          "flagged": false
+        }
+      ],
+      "prompt_tokens": 48622,
+      "rollout_seconds": 14.314465999603271
+    }
+  ]
+}

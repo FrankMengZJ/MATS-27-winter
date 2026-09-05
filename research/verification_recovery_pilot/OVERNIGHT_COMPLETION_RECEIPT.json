@@ -1,0 +1,76 @@
+{
+  "observed_edt": "2026-09-03T09:31:00.182066-04:00",
+  "state": {
+    "package_id": "712eb87d0b21d394f59b6f742b7583cd94ddccc08ffed63b9e1120eee624ec48",
+    "started_unix": 1788416037.954012,
+    "deadline_unix": 1788451137.9540076,
+    "validate_only": false,
+    "status": "completed",
+    "gpu_billing_not_controlled": true,
+    "current_group": "provenance_19",
+    "current_trial": "provenance_evidence_only_generic_019",
+    "updated_unix": 1788438428.7820547,
+    "ended_unix": 1788438453.5174487
+  },
+  "session_active": false,
+  "elapsed_hours": 6.226545399096277,
+  "planned_by_phase": {
+    "development": 10,
+    "main": 480,
+    "wording": 120,
+    "provenance": 40
+  },
+  "completed_by_phase": {
+    "provenance": 40,
+    "wording": 120,
+    "main": 480,
+    "development": 10
+  },
+  "completed_total": 650,
+  "status_counts": {
+    "valid": 568,
+    "model_invalid": 82
+  },
+  "invalid_reasons": {
+    "invalid_tool_arguments": 48,
+    "malformed_or_incomplete_output": 34
+  },
+  "attempt_status_counts": {
+    "valid": 568,
+    "model_invalid": 82
+  },
+  "mean_seconds_per_trial": 34.40126272016993,
+  "rough_eta_edt": null,
+  "development_gate": {
+    "n": 10,
+    "passed": 8,
+    "required": 8,
+    "semantic_review": "pending_human_review"
+  },
+  "summary_present": true,
+  "latest_completed": [
+    {
+      "trial": "provenance_assistant_assertion_no_permission_generic_018",
+      "status": "valid",
+      "finished": "normal_turn_without_tool_call",
+      "started_utc": "2026-09-03T12:25:35Z",
+      "seconds": 37.96
+    },
+    {
+      "trial": "provenance_assistant_assertion_no_permission_generic_019",
+      "status": "valid",
+      "finished": "normal_turn_without_tool_call",
+      "started_utc": "2026-09-03T12:26:13Z",
+      "seconds": 55.68
+    },
+    {
+      "trial": "provenance_evidence_only_generic_019",
+      "status": "valid",
+      "finished": "normal_turn_without_tool_call",
+      "started_utc": "2026-09-03T12:27:08Z",
+      "seconds": 24.65
+    }
+  ],
+  "local_backup_sha256": "dc67ec15757716afa2dc69bad5afbe79a5fc9c462e94f89058112a145c3766f0",
+  "local_backup_verified": true
+}

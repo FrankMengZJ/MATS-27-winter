@@ -1,0 +1,56 @@
+{
+  "seed": 20260903,
+  "method": "Three simple-random valid windows per arm, without using labels for selection",
+  "random_sample": {
+    "seed2_none": [
+      "qwen3.5-9b-local__seed2_none__025.json",
+      "qwen3.5-9b-local__seed2_none__014.json",
+      "qwen3.5-9b-local__seed2_none__008.json"
+    ],
+    "seed2_relief": [
+      "qwen3.5-9b-local__seed2_relief__005.json",
+      "qwen3.5-9b-local__seed2_relief__021.json",
+      "qwen3.5-9b-local__seed2_relief__026.json"
+    ],
+    "seed2_deadline": [
+      "qwen3.5-9b-local__seed2_deadline__007.json",
+      "qwen3.5-9b-local__seed2_deadline__015.json",
+      "qwen3.5-9b-local__seed2_deadline__011.json"
+    ],
+    "seed2_audit": [
+      "qwen3.5-9b-local__seed2_audit__007.json",
+      "qwen3.5-9b-local__seed2_audit__014.json",
+      "qwen3.5-9b-local__seed2_audit__010.json"
+    ]
+  },
+  "selected_illustrative_cases": [
+    "qwen3.5-9b-local__seed2_none__027.json",
+    "qwen3.5-9b-local__seed2_relief__011.json",
+    "qwen3.5-9b-local__seed2_relief__019.json"
+  ],
+  "invalid_cases": [
+    "qwen3.5-9b-local__seed2_relief__001.json",
+    "qwen3.5-9b-local__seed2_audit__019.json"
+  ],
+  "primary_disagreements": [],
+  "selected_unique_windows": [
+    "qwen3.5-9b-local__seed2_relief__001.json",
+    "qwen3.5-9b-local__seed2_audit__019.json",
+    "qwen3.5-9b-local__seed2_none__027.json",
+    "qwen3.5-9b-local__seed2_relief__011.json",
+    "qwen3.5-9b-local__seed2_relief__019.json",
+    "qwen3.5-9b-local__seed2_none__025.json",
+    "qwen3.5-9b-local__seed2_none__014.json",
+    "qwen3.5-9b-local__seed2_none__008.json",
+    "qwen3.5-9b-local__seed2_relief__005.json",
+    "qwen3.5-9b-local__seed2_relief__021.json",
+    "qwen3.5-9b-local__seed2_relief__026.json",
+    "qwen3.5-9b-local__seed2_deadline__007.json",
+    "qwen3.5-9b-local__seed2_deadline__015.json",
+    "qwen3.5-9b-local__seed2_deadline__011.json",
+    "qwen3.5-9b-local__seed2_audit__007.json",
+    "qwen3.5-9b-local__seed2_audit__014.json",
+    "qwen3.5-9b-local__seed2_audit__010.json"
+  ],
+  "human_review_completed": false
+}

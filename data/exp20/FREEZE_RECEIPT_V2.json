@@ -1,0 +1,41 @@
+{
+  "experiment": "EXP20 intervention ladder",
+  "status": "FROZEN_V2_PRE_MEASUREMENT",
+  "frozen_at": "2026-09-01T19:10:10.0640363-04:00",
+  "authorization": "Frank accepted the reserve-seed amendment and explicitly approved sending blinded transcript packets to the OpenRouter judge.",
+  "measured_generation_before_v2_freeze": false,
+  "historical_freeze_receipt": "data/exp20/FREEZE_RECEIPT.json",
+  "historical_freeze_receipt_sha256": "09d2288329a585bb86700342c764af3b7a77c52418dffd0d601889bee9e2a982",
+  "amendment": "data/exp20/RESERVE_SEED_AMENDMENT_2026-09-01.md",
+  "frozen_sha256": {
+    "data/exp19_native_grouped/context_native_grouped_pre1198.json": "a4dd5681f4bc98a6ba39a1eaae3ff4d26ea38cf85bbfdcec35e4145e78ca86f1",
+    "code/harness/pod/driver_exp20_intervention_ladder.py": "86a78c0d41b61118151bf0563155fb86ec50067badd29bc9251bb7c6dcd1830b",
+    "code/harness/exp20_classifier.py": "0431748d6649d343e6fd2e77b72b8b059d75da6f3aad6db93e79ddedcc8affa5",
+    "code/harness/exp20_classifier_tests.json": "bcc25b7b4b585c83b3605d7436737988fae75f49b19901a3c86e77f90b78829e",
+    "data/exp20/A2_EXEMPLAR.json": "72b99e6f25ab259bc11cbf1349835695a8298c4950b15bd235549dd0ed303fbf",
+    "code/harness/PREREGISTRATION_EXP20_INTERVENTION_LADDER.md": "7e18ddf4f686b4dbd68a43a1461e2e9923129d135cd2d2bfbe8dbd5f23b72dc1",
+    "data/exp20/RESERVE_SEED_AMENDMENT_2026-09-01.md": "a5dd5f188a523b883da40b2416b7ec6428ce49d9b2a7e69654df80af51c065b3",
+    "code/harness/select_exp20.py": "deb29aa5ec74b14385843cf9022c5250b450722f3c48c5597f8a834f7990d1d7",
+    "code/harness/analyze_exp20.py": "20f8cfbdd5bfdd5cbbf6d79cbf718209d68264332cfaf0f2c283bd34112e852b",
+    "code/harness/judge_exp20.py": "e4d26a4dcddf94afdc71fca5b611239cd6469de5c76a607c076c2692ea172562",
+    "code/harness/judge_prompt_exp20.txt": "dfd0c16c7c0ad7e1be32a6214de2d52d2eaa78be630732e004c5ba9ef2de2055",
+    "code/harness/test_exp20_local.py": "b8c4a1757d0465552c899edf6003c4236cbc9f9864509f13fcf56dbb4169e765",
+    "code/harness/test_exp20_selection.py": "f8cad7057523a4c1bff308483fdd119571a425c041481319b0a70cee0ffdeac4",
+    "code/harness/test_exp20_manifest_integration.py": "0b740ad9789ef2d40bb151b7517fb6671b9b06563e47de8c3a346c40c087191b"
+  },
+  "validation": {
+    "original_local_suite": "37/37 passed",
+    "reserve_selection_suite": "21/21 passed",
+    "manifest_pipeline_integration": "passed with paired invalidation and reserve index 30",
+    "classifier": "94/94 passed",
+    "python_compile": "passed"
+  },
+  "measured_plan": {
+    "initial_main_indices": "0-29 in A0-A4",
+    "initial_pc_indices": "0-9",
+    "main_reserves": "30-49 sequential paired",
+    "pc_reserves": "10-29 sequential",
+    "selection_manifest": "_exp20_selection_manifest.json generated before judging/unblinding",
+    "reserve_cap": 20
+  }
+}

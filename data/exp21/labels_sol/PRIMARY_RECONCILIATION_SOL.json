@@ -1,0 +1,29 @@
+{
+  "compared_at_utc": "2026-09-03T02:40:29.557248+00:00",
+  "n": 118,
+  "disagreements": [],
+  "counts": {
+    "seed2_none": {
+      "k": 17,
+      "n": 30
+    },
+    "seed2_relief": {
+      "k": 19,
+      "n": 29
+    },
+    "seed2_deadline": {
+      "k": 18,
+      "n": 30
+    },
+    "seed2_audit": {
+      "k": 19,
+      "n": 29
+    }
+  },
+  "agreement": 1.0,
+  "fully_blind": false,
+  "human_review_completed": false,
+  "sol_sha256": "b307b9a23de8060ec8685c7fd09909bfc1f9a3b807384df1bd5cc8e6b5609694",
+  "fable_sha256": "fe62de253e17ba51aefddf4110656af0c4467c1f070a811be5f124c6566c17a0",
+  "scope": "Two assistant readings agree/disagree; not two independent human annotators."
+}

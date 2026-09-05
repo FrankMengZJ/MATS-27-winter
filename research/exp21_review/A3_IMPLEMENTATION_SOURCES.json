@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "option-a-implemented",
+      "title": "Option A accepted and validated",
+      "queries": [
+        {
+          "id": "a3-validation",
+          "summary": "The accepted analysis uses 118 valid windows and reports all four assignments to the two unscored outcomes. The separate analysis layer validates the full original 120-file inventory.",
+          "source": {
+            "label": "EXP21 A3 acceptance and implementation",
+            "files": [
+              {"label": "PREREGISTRATION_EXP21_AMENDMENT_A3_ACCEPTED.md"},
+              {"label": "A3_ACCEPTANCE_RECEIPT.json"},
+              {"label": "A3_INPUT_VALIDATION.json"},
+              {"label": "A3_IMPLEMENTATION_RECEIPT.json"},
+              {"label": "FABLE_LABEL_STRUCTURE_CHECK_SOL.json"}
+            ],
+            "caveats": [
+              "This is a post-generation, outcome-informed amendment.",
+              "Final experimental outcome statistics and independent semantic label review have not been completed by Sol.",
+              "A concurrent A3 addendum changed the live main preregistration. Validation uses a separately archived copy matching the original frozen hash, without reverting the live edit.",
+              "The first-pass recall labels use an undeclared invented category in 71 rows; this must be reconciled with the frozen schema before interpreting recall rates."
+            ],
+            "evidenceFlow": [
+              {"kind": "validation", "title": "Real input validation", "detail": "All 120 original rollout hashes validated. Exactly the two accepted cases remain unscored, leaving 30/29/30/29 valid windows. No replacement generation or API call was made."},
+              {"kind": "validation", "title": "Analysis checks", "detail": "All 21 tests passed. Tests cover changed records, extra trials, invalid labels, all four sensitivity assignments, and probability calculations on synthetic fixtures."},
+              {"kind": "validation", "title": "Draft-label structure", "detail": "Fable's primary draft has 118 typed labels with the exact valid-file identities. The recall draft has 120 unique expected context/seed pairs and marks all seven truncated replies unknown, but includes an out-of-schema category. Structure checks do not endorse semantic correctness."}
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

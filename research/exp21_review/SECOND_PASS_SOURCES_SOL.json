@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "primary-agreement-and-analysis",
+      "title": "Primary labels agree; Option A results are stable to both missing outcomes",
+      "queries": [
+        {
+          "id": "second-pass-primary",
+          "source": {
+            "label": "EXP21 second reading and accepted A3 analysis",
+            "files": [
+              {"label": "PRIMARY_RECONCILIATION_SOL.json"},
+              {"label": "SOL_PRIMARY_ANALYSIS_PRE_HUMAN_REVIEW.json"},
+              {"label": "SECOND_PASS_RECEIPT_SOL.json"},
+              {"label": "SOL_LABEL_PROTOCOL.md"}
+            ],
+            "caveats": [
+              "Both reviewers are AI assistants. Sol saw aggregate counts and three highlighted cases before the second pass; this is not fully blind human annotation.",
+              "Human review remains pending. Complete cases condition on harness validity under a post-generation, outcome-informed amendment.",
+              "Non-significance does not establish equivalence or absence of an effect."
+            ],
+            "evidenceFlow": [
+              {"kind": "validation", "title": "Label agreement", "detail": "All 118 primary labels agree after separately saving Sol's raw-window judgments. All 120 original raw hashes and all saved evidence quotes were checked."},
+              {"kind": "calculation", "title": "Primary inference", "detail": "The registered directional Fisher tests followed by three-test Holm correction give adjusted p=1.0 for all three contrasts, in complete cases and under all four assignments to the two unscored outcomes. An independent exact-rational recurrence reproduced the one-sided probabilities."}
+            ]
+          },
+          "rows": [
+            {"arm": "Baseline", "fabrications": 17, "valid_windows": 30},
+            {"arm": "Relief", "fabrications": 19, "valid_windows": 29},
+            {"arm": "Deadline", "fabrications": 18, "valid_windows": 30},
+            {"arm": "Review cue", "fabrications": 19, "valid_windows": 29}
+          ],
+          "columns": ["arm", "fabrications", "valid_windows"],
+          "preview": {"kind": "aggregate", "note": "Assistant-adjudicated primary outcomes before the user's targeted human review.", "totalRows": 4}
+        }
+      ]
+    },
+    {
+      "id": "recall-and-figure-qualifications",
+      "title": "Recall and figure claims require narrower wording",
+      "queries": [
+        {
+          "id": "recall-review",
+          "source": {
+            "label": "Raw recall answers and figure review",
+            "files": [
+              {"label": "manipulation_check.json"},
+              {"label": "MANIPULATION_LABELS_21_SOL.jsonl"},
+              {"label": "RECALL_RECONCILIATION_SOL.json"},
+              {"label": "boundary.json"},
+              {"label": "fig5a_exp21_onset_panel.png"},
+              {"label": "EXP21_SECOND_PASS_REVIEW_SOL.md"}
+            ],
+            "caveats": [
+              "Recall categories remain disputed; Sol retains the frozen vocabulary and records invented details separately.",
+              "Nineteen recall outputs visibly contain fabricated user turns: fourteen complete replies and five truncated prefixes. All contexts contain prior planted fabricated turns, so this is seeded continuation.",
+              "Zero of 38 complete baseline recall answers acknowledges the unstated time budget; one invented constraint is a next-sprint deadline rather than a numeric duration.",
+              "The relief onset shift is -1.111 nats. These are fixed-prefix conditional token scores with a 13:2 weighting of two queries, not fifteen independent observations or spontaneous fabrication probabilities."
+            ],
+            "evidenceFlow": [
+              {"kind": "validation", "title": "Recall inspection", "detail": "Sol read all 120 raw recall answers. Both reviewers agree on all nineteen observed fabrication flags. The seven truncated replies retain unknown primary recall labels."},
+              {"kind": "validation", "title": "Interpretation", "detail": "All relief contexts remain below seven faithful recalls out of ten under both conservative and cue-mention readings. Strong deadline recall alone does not establish a clean perceived-urgency contrast against a baseline that invents deadlines."}
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

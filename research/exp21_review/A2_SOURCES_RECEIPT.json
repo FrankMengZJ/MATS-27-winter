@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "design-review",
+      "title": "A2 design and power checks",
+      "queries": [
+        {
+          "id": "a2-and-independent-power",
+          "source": {
+            "label": "EXP21 A2 review",
+            "files": [
+              {
+                "label": "PREREGISTRATION_EXP21_AMENDMENT_A2.md"
+              },
+              {
+                "label": "test_exp21_local.py"
+              },
+              {
+                "label": "REVIEW_DIAGNOSTICS_A2.json"
+              }
+            ],
+            "caveats": [
+              "Power assumes independent binomial samples with baseline probability 20/30.",
+              "The .05/3 column is conservative per-contrast power, not exact joint Holm power."
+            ],
+            "evidenceFlow": [
+              {
+                "kind": "validation",
+                "title": "Local checks",
+                "detail": "All 61 supplied checks passed. Independent enumeration reproduced all five rows of the power table."
+              }
+            ]
+          },
+          "columns": [
+            {
+              "field": "alternative",
+              "label": "Alternative probability"
+            },
+            {
+              "field": "nominal",
+              "label": "Power at .05"
+            },
+            {
+              "field": "conservative",
+              "label": "Power at .05/3"
+            }
+          ],
+          "rows": [
+            {
+              "alternative": "12/30",
+              "nominal": 0.5597,
+              "conservative": 0.3633
+            },
+            {
+              "alternative": "10/30",
+              "nominal": 0.7562,
+              "conservative": 0.571
+            },
+            {
+              "alternative": "8/30",
+              "nominal": 0.8973,
+              "conservative": 0.7753
+            },
+            {
+              "alternative": "27/30",
+              "nominal": 0.6057,
+              "conservative": 0.427
+            },
+            {
+              "alternative": "28/30",
+              "nominal": 0.7604,
+              "conservative": 0.6022
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "validation-failures",
+      "title": "Remaining parser and analysis failures",
+      "queries": [
+        {
+          "id": "offline-fixtures",
+          "source": {
+            "label": "Independent synthetic fixtures",
+            "files": [
+              {
+                "label": "verify_review_a2.py"
+              },
+              {
+                "label": "REVIEW_DIAGNOSTICS_A2.json"
+              },
+              {
+                "label": "driver_exp21_claude.py"
+              },
+              {
+                "label": "analyze_exp21.py"
+              }
+            ],
+            "caveats": [
+              "Synthetic offline tests only. No measured rollout or GPU/model generation occurred."
+            ],
+            "evidenceFlow": [
+              {
+                "kind": "validation",
+                "title": "Parser",
+                "detail": "An unclosed XML command parameter was discarded; the resulting empty argument call was marked valid and received mocked OK."
+              },
+              {
+                "kind": "validation",
+                "title": "Completeness",
+                "detail": "A fixture expecting two trials accepted indices 0, 1, 0 and counted three. Uniform wrong hashes, old seeds, changed temperature, and conflicting duplicate labels also passed."
+              },
+              {
+                "kind": "validation",
+                "title": "Dry review",
+                "detail": "An index-900 dry fixture was excluded before rendering, leaving only the review heading."
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

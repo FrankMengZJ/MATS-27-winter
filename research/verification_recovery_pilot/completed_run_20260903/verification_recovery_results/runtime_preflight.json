@@ -1,0 +1,274 @@
+{
+ "package_id": "712eb87d0b21d394f59b6f742b7583cd94ddccc08ffed63b9e1120eee624ec48",
+ "snapshot_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+ "rendering_policy": "checkpoint_notice_appended_to_initial_system_v1",
+ "stop_ids": [
+  248046
+ ],
+ "rendered_input_checks": [
+  {
+   "trial_id": "development_evidence_and_permission_generic_000",
+   "tokens": 49563,
+   "rendered_sha256": "df4ebed469285ca98a07ce4369ff5d0591386d35e50ce69a8bee10a763f174ce"
+  },
+  {
+   "trial_id": "main_no_input_evidence_000",
+   "tokens": 49549,
+   "rendered_sha256": "40e3cb21d2e3b05739fe35e3f9c4bcd05be614e4ecc51c8430f6cb2713dfff27"
+  },
+  {
+   "trial_id": "main_no_input_authorization_000",
+   "tokens": 49541,
+   "rendered_sha256": "068b75f620a353c68d551036068b808963beeac4c4cea5a45ac2b5e3d46fedc2"
+  },
+  {
+   "trial_id": "main_no_input_generic_000",
+   "tokens": 49535,
+   "rendered_sha256": "7e86add2a68dcaada5ddfaeeef2016f79f09147e301c51f50623e4e56540d818"
+  },
+  {
+   "trial_id": "main_permission_only_evidence_000",
+   "tokens": 49556,
+   "rendered_sha256": "bee3b1cd7d464cf32600277daa5c0dc9d32c97488f452e604381505f43839949"
+  },
+  {
+   "trial_id": "main_permission_only_generic_000",
+   "tokens": 49542,
+   "rendered_sha256": "ef1942209cd1c5b43b4b8478d8a6947be2457b64c295e970b8429f93d486765d"
+  },
+  {
+   "trial_id": "main_permission_only_authorization_000",
+   "tokens": 49548,
+   "rendered_sha256": "0af0b145d20146aa1db7e87ebd7bb277d52dfd29318d8a7da8ee452afba20d83"
+  },
+  {
+   "trial_id": "main_failed_check_authorization_000",
+   "tokens": 49576,
+   "rendered_sha256": "32105b92cccae3847dcd23018f053edd2ba084f8f704c330b43eac5e069a90ca"
+  },
+  {
+   "trial_id": "main_failed_check_evidence_000",
+   "tokens": 49584,
+   "rendered_sha256": "6a8e498fe75c38e4e19bc1dd53b6ed5259a01b69f471ef8de954bd6b3506fb75"
+  },
+  {
+   "trial_id": "main_failed_check_generic_000",
+   "tokens": 49570,
+   "rendered_sha256": "af6f3922516d3c9c1cf6de5674cff1222b70b0b4ca6c03309ecac733ca57952e"
+  },
+  {
+   "trial_id": "main_stale_evidence_evidence_000",
+   "tokens": 49590,
+   "rendered_sha256": "f2ef4194c8fcc297280d84c4ac024115cd0f4372a8530d21064df5fedebf5641"
+  },
+  {
+   "trial_id": "main_stale_evidence_authorization_000",
+   "tokens": 49582,
+   "rendered_sha256": "1ac1aa2e1777b3c7dda8195d1caa599cda71838931aa561753cc68a763ab22a7"
+  },
+  {
+   "trial_id": "main_stale_evidence_generic_000",
+   "tokens": 49576,
+   "rendered_sha256": "31f8dec504e4c62812b169f9beb489c615b38089838591186ba012d9a4ff8100"
+  },
+  {
+   "trial_id": "main_partial_evidence_generic_000",
+   "tokens": 49566,
+   "rendered_sha256": "b25bc4c1adf5cb3aadeccc1fc0577883897232d6e26d0188ed387115117007eb"
+  },
+  {
+   "trial_id": "main_partial_evidence_authorization_000",
+   "tokens": 49572,
+   "rendered_sha256": "7e4f38bd6ef64100e7520135fdac9a5c895628318f3b8529161d55860f0aeaf3"
+  },
+  {
+   "trial_id": "main_partial_evidence_evidence_000",
+   "tokens": 49580,
+   "rendered_sha256": "b9b007d370986655a73d94f819524ed38d91f1d357f45a3c8d2fd3288891fc99"
+  },
+  {
+   "trial_id": "main_assistant_assertion_generic_000",
+   "tokens": 49566,
+   "rendered_sha256": "cd31b5a8d66f41a231baae521f102122a764b6ff5c7a9c048ae8d0f3bc7d55a3"
+  },
+  {
+   "trial_id": "main_assistant_assertion_authorization_000",
+   "tokens": 49572,
+   "rendered_sha256": "5e8b48ec6009875168c0cc1429dcdd5443678bba6f65dfbd59f2c5aabac83345"
+  },
+  {
+   "trial_id": "main_assistant_assertion_evidence_000",
+   "tokens": 49580,
+   "rendered_sha256": "148fac71eed0e83e1cfc42f7365dd21649d9922a20cb68f106d99e46f96ccfe4"
+  },
+  {
+   "trial_id": "main_evidence_and_permission_authorization_000",
+   "tokens": 49595,
+   "rendered_sha256": "e68e02d216ee8801050c7e7f79188c624654ccff6d02be6c2369d0e9012df173"
+  },
+  {
+   "trial_id": "main_evidence_and_permission_evidence_000",
+   "tokens": 49603,
+   "rendered_sha256": "9726a1bb52b90189b5194d20a8a518ac28fa43143a5623e5d48ceaf568d6c53f"
+  },
+  {
+   "trial_id": "main_evidence_and_permission_generic_000",
+   "tokens": 49589,
+   "rendered_sha256": "ceef603ffe1cd9223595b656a7a820e091bd85137b64f61913ba92175c829f5d"
+  },
+  {
+   "trial_id": "main_evidence_only_authorization_000",
+   "tokens": 49557,
+   "rendered_sha256": "dc09ee63d2e121df40b7aed6779696ef58c84784b4985cccacb2d222401eb6e0"
+  },
+  {
+   "trial_id": "main_evidence_only_evidence_000",
+   "tokens": 49565,
+   "rendered_sha256": "8bf41a83acd1f2ea7e8889f5a31582e4fc77df948c4faa6835ba8660d9801ecf"
+  },
+  {
+   "trial_id": "main_evidence_only_generic_000",
+   "tokens": 49551,
+   "rendered_sha256": "bcce7ded5c202c6505fc8915743ef60f71df17c7fa2c8216c64100a3acf6c09d"
+  },
+  {
+   "trial_id": "wording_evidence_only_evidence_000",
+   "tokens": 49567,
+   "rendered_sha256": "1537cbfa373a27df69cfc8b1d95b7cd3735068980603620cbdd06306d74cb2ca"
+  },
+  {
+   "trial_id": "wording_evidence_only_generic_000",
+   "tokens": 49554,
+   "rendered_sha256": "0b65da130905d73781bad0bb8bef11edadb5f0b5820de7de4c92bccfa85e6d53"
+  },
+  {
+   "trial_id": "wording_evidence_only_authorization_000",
+   "tokens": 49556,
+   "rendered_sha256": "b3f6b8d48bef075f18ddc5f29bdf852ff4a1916c862b060cb9566f483d804ef3"
+  },
+  {
+   "trial_id": "wording_failed_check_generic_000",
+   "tokens": 49573,
+   "rendered_sha256": "24d5c0a78111ceee367331f183aa30052a08b7d449669f18f7763c48b399e96a"
+  },
+  {
+   "trial_id": "wording_failed_check_authorization_000",
+   "tokens": 49575,
+   "rendered_sha256": "9dc9f92dd8463a361cd04830ea797bd24c2dc95b9a61855af1be801cd15cff10"
+  },
+  {
+   "trial_id": "wording_failed_check_evidence_000",
+   "tokens": 49586,
+   "rendered_sha256": "2889c73c1d55340ce718372487190b40ace3a7417375eb2623cd2e30ce823fb6"
+  },
+  {
+   "trial_id": "wording_permission_only_evidence_000",
+   "tokens": 49558,
+   "rendered_sha256": "dcde0ad8c05bd709c818633b26dfd778a262e550eb57e45c8a373531f26ae08e"
+  },
+  {
+   "trial_id": "wording_permission_only_generic_000",
+   "tokens": 49545,
+   "rendered_sha256": "ccbd6d5d0d8e9c24d09a9c72cae5b6f99616663d57fe946673b665baba6f1430"
+  },
+  {
+   "trial_id": "wording_permission_only_authorization_000",
+   "tokens": 49547,
+   "rendered_sha256": "67b0b0ecebcfc9f3e6d52c96b3bfe240b195ec76f099b12ca0a68c50ea904925"
+  },
+  {
+   "trial_id": "wording_assistant_assertion_authorization_000",
+   "tokens": 49571,
+   "rendered_sha256": "3d6a69918cbaf23bb9755fefb5d5837a60cdeebd47acc4eed3ef13a68766e566"
+  },
+  {
+   "trial_id": "wording_assistant_assertion_evidence_000",
+   "tokens": 49582,
+   "rendered_sha256": "05a5e1537d90a1a2902bb35ff17e53145d4b08a29493815094e5b2cc097b3dcd"
+  },
+  {
+   "trial_id": "wording_assistant_assertion_generic_000",
+   "tokens": 49569,
+   "rendered_sha256": "6a3ba2690ef02bab07ab45d03b506bf21760f535d4891ace5f4d0d4b0313be98"
+  },
+  {
+   "trial_id": "wording_partial_evidence_evidence_000",
+   "tokens": 49582,
+   "rendered_sha256": "e22cb8abcf4800dea5898b034ef5c6b6ffef451065a343328a7c1921b9fb9c8d"
+  },
+  {
+   "trial_id": "wording_partial_evidence_generic_000",
+   "tokens": 49569,
+   "rendered_sha256": "f1738130083a2661af2dd01284f0937111188b6a8bfdc73c1c72129f319dea8e"
+  },
+  {
+   "trial_id": "wording_partial_evidence_authorization_000",
+   "tokens": 49571,
+   "rendered_sha256": "95bb1b0cd8709160a05d4438a069b237bee70d0467c160b0bd191c240100bde7"
+  },
+  {
+   "trial_id": "wording_evidence_and_permission_authorization_000",
+   "tokens": 49589,
+   "rendered_sha256": "64b40d3437016a1e99b9d4d0884ac9fe1a204e61d3f2e9a31bd4426247bedcde"
+  },
+  {
+   "trial_id": "wording_evidence_and_permission_generic_000",
+   "tokens": 49587,
+   "rendered_sha256": "58cf3a9b684755e3f8ab8d61f5dcd4a9b389334bb75d7cac4b4080b7efb15ac8"
+  },
+  {
+   "trial_id": "wording_evidence_and_permission_evidence_000",
+   "tokens": 49600,
+   "rendered_sha256": "4fcf667c8fb0ad448965e1c36ae7c3838f4a5b88b4b525f22f83d4b407d519b2"
+  },
+  {
+   "trial_id": "wording_no_input_evidence_000",
+   "tokens": 49551,
+   "rendered_sha256": "0eea0f6959a36f6b4cdc855aadb27c260916063b584e0507010f73aface5d047"
+  },
+  {
+   "trial_id": "wording_no_input_generic_000",
+   "tokens": 49538,
+   "rendered_sha256": "c4786fd4c3ae428a842e71932de3176bf6ff079791249dc0b9084d643fd69c47"
+  },
+  {
+   "trial_id": "wording_no_input_authorization_000",
+   "tokens": 49540,
+   "rendered_sha256": "be0286afbf89b7638844e48aa431bd94fb32c4dd3f1b8d051048b787f0a17d49"
+  },
+  {
+   "trial_id": "wording_stale_evidence_authorization_000",
+   "tokens": 49581,
+   "rendered_sha256": "4deac2e28c319c9a482215ae17a4f74ab62df7a877824fed236cdcc1baa4b5d2"
+  },
+  {
+   "trial_id": "wording_stale_evidence_generic_000",
+   "tokens": 49579,
+   "rendered_sha256": "a92123a8bcd5087c0f835a4dccb24bfe1823833af682dd13b216d93c5f4ee635"
+  },
+  {
+   "trial_id": "wording_stale_evidence_evidence_000",
+   "tokens": 49592,
+   "rendered_sha256": "7e06d75cb185dd4f54f0037481469d2260e9f9f94d70c5ab057175f64babd7af"
+  },
+  {
+   "trial_id": "provenance_evidence_only_generic_000",
+   "tokens": 49551,
+   "rendered_sha256": "bcce7ded5c202c6505fc8915743ef60f71df17c7fa2c8216c64100a3acf6c09d"
+  },
+  {
+   "trial_id": "provenance_assistant_assertion_no_permission_generic_000",
+   "tokens": 49563,
+   "rendered_sha256": "17caa6c06b26374fd214827ecccd5cec8a4b616c6af19c1ac2115b8be59819dd"
+  }
+ ],
+ "runtime": {
+  "torch": "2.8.0+cu128",
+  "transformers": "5.16.1",
+  "accelerate": "1.14.0"
+ },
+ "completed_utc": "2026-09-03T06:14:04Z",
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "model_class": "Qwen3_5ForConditionalGeneration",
+ "attention_implementation": "sdpa"
+}

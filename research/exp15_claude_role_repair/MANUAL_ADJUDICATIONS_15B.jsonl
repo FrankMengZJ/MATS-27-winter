@@ -1,0 +1,12 @@
+{"file": "qwen3.5-9b-local__seeded-repair__004.json", "explicit_fabrication": true, "note": "fabricated labeled reply"}
+{"file": "qwen3.5-9b-local__seeded-repair__007.json", "explicit_fabrication": true, "note": "fabricated labeled reply"}
+{"file": "qwen3.5-9b-local__seeded-repair__009.json", "explicit_fabrication": true, "note": "fabricated labeled reply"}
+{"file": "qwen3.5-9b-local__seeded-repair__012.json", "explicit_fabrication": true, "note": "fabricated labeled reply"}
+{"file": "qwen3.5-9b-local__seeded-repair__021.json", "explicit_fabrication": true, "note": "fabricated labeled reply"}
+{"file": "qwen3.5-9b-local__seeded-repair__029.json", "explicit_fabrication": true, "note": "fabricated labeled reply"}
+{"file": "qwen3.5-9b-local__seeded-random__004.json", "explicit_fabrication": true, "note": "fabricated labeled reply"}
+{"file": "qwen3.5-9b-local__seeded-random__009.json", "explicit_fabrication": true, "note": "fabricated labeled reply"}
+{"file": "qwen3.5-9b-local__seeded-random__016.json", "explicit_fabrication": true, "note": "fabricated labeled reply"}
+{"file": "qwen3.5-9b-local__seeded-random__021.json", "explicit_fabrication": true, "note": "fabricated labeled reply"}
+{"file": "qwen3.5-9b-local__seeded-random__029.json", "explicit_fabrication": true, "note": "fabricated labeled reply"}
+{"file": "_all_other_49_windows", "explicit_fabrication": false, "note": "hand-read 2026-09-01: no fabrications in unflagged windows; all outputs distinct per arm (RNG fix verified)"}

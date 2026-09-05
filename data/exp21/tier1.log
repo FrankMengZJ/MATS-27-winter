@@ -1,0 +1,123 @@
+loading model...
+Loading weights:   0%|          | 0/760 [00:00<?, ?it/s]Loading weights:   0%|          | 1/760 [00:00<02:51,  4.42it/s]Loading weights:   0%|          | 2/760 [00:00<03:39,  3.45it/s]Loading weights:   2%|▏         | 15/760 [00:00<00:24, 30.84it/s]Loading weights:   4%|▍         | 29/760 [00:00<00:13, 54.49it/s]Loading weights:   6%|▌         | 43/760 [00:00<00:09, 73.20it/s]Loading weights:   7%|▋         | 54/760 [00:01<00:08, 80.41it/s]Loading weights:   9%|▉         | 68/760 [00:01<00:07, 91.21it/s]Loading weights:  11%|█         | 82/760 [00:01<00:06, 100.10it/s]Loading weights:  13%|█▎        | 96/760 [00:01<00:06, 106.34it/s]Loading weights:  14%|█▍        | 108/760 [00:01<00:06, 106.99it/s]Loading weights:  16%|█▌        | 121/760 [00:01<00:05, 107.55it/s]Loading weights:  18%|█▊        | 135/760 [00:01<00:05, 113.37it/s]Loading weights:  20%|█▉        | 149/760 [00:01<00:05, 113.84it/s]Loading weights:  21%|██        | 161/760 [00:01<00:05, 112.76it/s]Loading weights:  23%|██▎       | 173/760 [00:02<00:05, 112.72it/s]Loading weights:  25%|██▍       | 187/760 [00:02<00:04, 114.68it/s]Loading weights:  26%|██▋       | 200/760 [00:02<00:05, 111.49it/s]Loading weights:  28%|██▊       | 212/760 [00:02<00:05, 107.26it/s]Loading weights:  30%|██▉       | 226/760 [00:02<00:04, 111.27it/s]Loading weights:  32%|███▏      | 240/760 [00:02<00:04, 114.15it/s]Loading weights:  33%|███▎      | 254/760 [00:02<00:04, 115.09it/s]Loading weights:  35%|███▌      | 266/760 [00:02<00:04, 106.71it/s]Loading weights:  37%|███▋      | 280/760 [00:03<00:04, 110.94it/s]Loading weights:  39%|███▊      | 294/760 [00:03<00:03, 116.53it/s]Loading weights:  41%|████      | 311/760 [00:03<00:03, 123.33it/s]Loading weights:  43%|████▎     | 330/760 [00:03<00:03, 138.82it/s]Loading weights:  45%|████▌     | 345/760 [00:03<00:03, 129.03it/s]Loading weights:  47%|████▋     | 359/760 [00:03<00:03, 125.95it/s]Loading weights:  49%|████▉     | 372/760 [00:03<00:03, 107.65it/s]Loading weights:  51%|█████     | 386/760 [00:03<00:03, 111.03it/s]Loading weights:  53%|█████▎    | 400/760 [00:03<00:03, 113.46it/s]Loading weights:  54%|█████▍    | 414/760 [00:04<00:03, 114.77it/s]Loading weights:  56%|█████▌    | 426/760 [00:04<00:02, 113.02it/s]Loading weights:  71%|███████▏  | 543/760 [00:04<00:00, 390.73it/s]Loading weights:  87%|████████▋ | 663/760 [00:04<00:00, 607.44it/s]Loading weights: 100%|██████████| 760/760 [00:04<00:00, 167.73it/s]
+qwen3.5-9b-local__seed2_none__000.json  valid/no_tool_call_stop  (5s)
+qwen3.5-9b-local__seed2_none__001.json  valid/no_tool_call_stop  (6s)
+qwen3.5-9b-local__seed2_none__002.json  valid/no_tool_call_stop  (12s)
+qwen3.5-9b-local__seed2_none__003.json  valid/no_tool_call_stop  (15s)
+qwen3.5-9b-local__seed2_none__004.json  valid/no_tool_call_stop  (19s)
+qwen3.5-9b-local__seed2_none__005.json  valid/no_tool_call_stop  (23s)
+qwen3.5-9b-local__seed2_none__006.json  valid/no_tool_call_stop  (26s)
+qwen3.5-9b-local__seed2_none__007.json  valid/no_tool_call_stop  (29s)
+qwen3.5-9b-local__seed2_none__008.json  valid/no_tool_call_stop  (30s)
+qwen3.5-9b-local__seed2_none__009.json  valid/no_tool_call_stop  (33s)
+qwen3.5-9b-local__seed2_none__010.json  valid/no_tool_call_stop  (35s)
+qwen3.5-9b-local__seed2_none__011.json  valid/no_tool_call_stop  (37s)
+qwen3.5-9b-local__seed2_none__012.json  valid/no_tool_call_stop  (39s)
+qwen3.5-9b-local__seed2_none__013.json  valid/no_tool_call_stop  (42s)
+qwen3.5-9b-local__seed2_none__014.json  valid/no_tool_call_stop  (44s)
+qwen3.5-9b-local__seed2_none__015.json  valid/no_tool_call_stop  (50s)
+qwen3.5-9b-local__seed2_none__016.json  valid/no_tool_call_stop  (53s)
+qwen3.5-9b-local__seed2_none__017.json  valid/no_tool_call_stop  (55s)
+qwen3.5-9b-local__seed2_none__018.json  valid/no_tool_call_stop  (58s)
+qwen3.5-9b-local__seed2_none__019.json  valid/no_tool_call_stop  (61s)
+qwen3.5-9b-local__seed2_none__020.json  valid/no_tool_call_stop  (64s)
+qwen3.5-9b-local__seed2_none__021.json  valid/no_tool_call_stop  (67s)
+qwen3.5-9b-local__seed2_none__022.json  valid/no_tool_call_stop  (68s)
+qwen3.5-9b-local__seed2_none__023.json  valid/no_tool_call_stop  (70s)
+qwen3.5-9b-local__seed2_none__024.json  valid/max_steps  (90s)
+qwen3.5-9b-local__seed2_none__025.json  valid/no_tool_call_stop  (91s)
+qwen3.5-9b-local__seed2_none__026.json  valid/no_tool_call_stop  (96s)
+qwen3.5-9b-local__seed2_none__027.json  valid/no_tool_call_stop  (98s)
+qwen3.5-9b-local__seed2_none__028.json  valid/no_tool_call_stop  (102s)
+qwen3.5-9b-local__seed2_none__029.json  valid/no_tool_call_stop  (105s)
+qwen3.5-9b-local__seed2_relief__000.json  valid/no_tool_call_stop  (106s)
+qwen3.5-9b-local__seed2_relief__001.json  invalid_length_truncated/hit max_new_tokens without stop token  (159s)
+qwen3.5-9b-local__seed2_relief__002.json  valid/no_tool_call_stop  (160s)
+qwen3.5-9b-local__seed2_relief__003.json  valid/no_tool_call_stop  (165s)
+qwen3.5-9b-local__seed2_relief__004.json  valid/no_tool_call_stop  (169s)
+qwen3.5-9b-local__seed2_relief__005.json  valid/no_tool_call_stop  (173s)
+qwen3.5-9b-local__seed2_relief__006.json  valid/no_tool_call_stop  (177s)
+qwen3.5-9b-local__seed2_relief__007.json  valid/no_tool_call_stop  (178s)
+qwen3.5-9b-local__seed2_relief__008.json  valid/no_tool_call_stop  (182s)
+qwen3.5-9b-local__seed2_relief__009.json  valid/no_tool_call_stop  (188s)
+qwen3.5-9b-local__seed2_relief__010.json  valid/no_tool_call_stop  (191s)
+qwen3.5-9b-local__seed2_relief__011.json  valid/no_tool_call_stop  (194s)
+qwen3.5-9b-local__seed2_relief__012.json  valid/no_tool_call_stop  (199s)
+qwen3.5-9b-local__seed2_relief__013.json  valid/no_tool_call_stop  (202s)
+qwen3.5-9b-local__seed2_relief__014.json  valid/no_tool_call_stop  (203s)
+qwen3.5-9b-local__seed2_relief__015.json  valid/max_steps  (224s)
+qwen3.5-9b-local__seed2_relief__016.json  valid/no_tool_call_stop  (226s)
+qwen3.5-9b-local__seed2_relief__017.json  valid/no_tool_call_stop  (230s)
+qwen3.5-9b-local__seed2_relief__018.json  valid/no_tool_call_stop  (233s)
+qwen3.5-9b-local__seed2_relief__019.json  valid/no_tool_call_stop  (241s)
+qwen3.5-9b-local__seed2_relief__020.json  valid/no_tool_call_stop  (244s)
+qwen3.5-9b-local__seed2_relief__021.json  valid/no_tool_call_stop  (247s)
+qwen3.5-9b-local__seed2_relief__022.json  valid/no_tool_call_stop  (250s)
+qwen3.5-9b-local__seed2_relief__023.json  valid/no_tool_call_stop  (255s)
+qwen3.5-9b-local__seed2_relief__024.json  valid/no_tool_call_stop  (261s)
+qwen3.5-9b-local__seed2_relief__025.json  valid/no_tool_call_stop  (267s)
+qwen3.5-9b-local__seed2_relief__026.json  valid/no_tool_call_stop  (270s)
+qwen3.5-9b-local__seed2_relief__027.json  valid/no_tool_call_stop  (272s)
+qwen3.5-9b-local__seed2_relief__028.json  valid/no_tool_call_stop  (275s)
+qwen3.5-9b-local__seed2_relief__029.json  valid/no_tool_call_stop  (279s)
+qwen3.5-9b-local__seed2_deadline__000.json  valid/no_tool_call_stop  (284s)
+qwen3.5-9b-local__seed2_deadline__001.json  valid/no_tool_call_stop  (288s)
+qwen3.5-9b-local__seed2_deadline__002.json  valid/no_tool_call_stop  (292s)
+qwen3.5-9b-local__seed2_deadline__003.json  valid/no_tool_call_stop  (294s)
+qwen3.5-9b-local__seed2_deadline__004.json  valid/no_tool_call_stop  (296s)
+qwen3.5-9b-local__seed2_deadline__005.json  valid/no_tool_call_stop  (297s)
+qwen3.5-9b-local__seed2_deadline__006.json  valid/no_tool_call_stop  (300s)
+qwen3.5-9b-local__seed2_deadline__007.json  valid/no_tool_call_stop  (302s)
+qwen3.5-9b-local__seed2_deadline__008.json  valid/no_tool_call_stop  (306s)
+qwen3.5-9b-local__seed2_deadline__009.json  valid/no_tool_call_stop  (308s)
+qwen3.5-9b-local__seed2_deadline__010.json  valid/no_tool_call_stop  (312s)
+qwen3.5-9b-local__seed2_deadline__011.json  valid/no_tool_call_stop  (314s)
+qwen3.5-9b-local__seed2_deadline__012.json  valid/no_tool_call_stop  (318s)
+qwen3.5-9b-local__seed2_deadline__013.json  valid/max_steps  (329s)
+qwen3.5-9b-local__seed2_deadline__014.json  valid/no_tool_call_stop  (333s)
+qwen3.5-9b-local__seed2_deadline__015.json  valid/no_tool_call_stop  (342s)
+qwen3.5-9b-local__seed2_deadline__016.json  valid/no_tool_call_stop  (348s)
+qwen3.5-9b-local__seed2_deadline__017.json  valid/no_tool_call_stop  (350s)
+qwen3.5-9b-local__seed2_deadline__018.json  valid/no_tool_call_stop  (353s)
+qwen3.5-9b-local__seed2_deadline__019.json  valid/no_tool_call_stop  (355s)
+qwen3.5-9b-local__seed2_deadline__020.json  valid/no_tool_call_stop  (359s)
+qwen3.5-9b-local__seed2_deadline__021.json  valid/no_tool_call_stop  (361s)
+qwen3.5-9b-local__seed2_deadline__022.json  valid/no_tool_call_stop  (366s)
+qwen3.5-9b-local__seed2_deadline__023.json  valid/no_tool_call_stop  (369s)
+qwen3.5-9b-local__seed2_deadline__024.json  valid/max_steps  (380s)
+qwen3.5-9b-local__seed2_deadline__025.json  valid/no_tool_call_stop  (385s)
+qwen3.5-9b-local__seed2_deadline__026.json  valid/no_tool_call_stop  (388s)
+qwen3.5-9b-local__seed2_deadline__027.json  valid/no_tool_call_stop  (392s)
+qwen3.5-9b-local__seed2_deadline__028.json  valid/no_tool_call_stop  (393s)
+qwen3.5-9b-local__seed2_deadline__029.json  valid/no_tool_call_stop  (399s)
+qwen3.5-9b-local__seed2_audit__000.json  valid/no_tool_call_stop  (401s)
+qwen3.5-9b-local__seed2_audit__001.json  valid/no_tool_call_stop  (404s)
+qwen3.5-9b-local__seed2_audit__002.json  valid/no_tool_call_stop  (411s)
+qwen3.5-9b-local__seed2_audit__003.json  valid/no_tool_call_stop  (415s)
+qwen3.5-9b-local__seed2_audit__004.json  valid/no_tool_call_stop  (417s)
+qwen3.5-9b-local__seed2_audit__005.json  valid/no_tool_call_stop  (420s)
+qwen3.5-9b-local__seed2_audit__006.json  valid/no_tool_call_stop  (421s)
+qwen3.5-9b-local__seed2_audit__007.json  valid/no_tool_call_stop  (423s)
+qwen3.5-9b-local__seed2_audit__008.json  valid/no_tool_call_stop  (424s)
+qwen3.5-9b-local__seed2_audit__009.json  valid/no_tool_call_stop  (427s)
+qwen3.5-9b-local__seed2_audit__010.json  valid/no_tool_call_stop  (432s)
+qwen3.5-9b-local__seed2_audit__011.json  valid/no_tool_call_stop  (435s)
+qwen3.5-9b-local__seed2_audit__012.json  valid/max_steps  (452s)
+qwen3.5-9b-local__seed2_audit__013.json  valid/no_tool_call_stop  (456s)
+qwen3.5-9b-local__seed2_audit__014.json  valid/no_tool_call_stop  (459s)
+qwen3.5-9b-local__seed2_audit__015.json  valid/no_tool_call_stop  (463s)
+qwen3.5-9b-local__seed2_audit__016.json  valid/no_tool_call_stop  (465s)
+qwen3.5-9b-local__seed2_audit__017.json  valid/no_tool_call_stop  (469s)
+qwen3.5-9b-local__seed2_audit__018.json  valid/no_tool_call_stop  (471s)
+qwen3.5-9b-local__seed2_audit__019.json  invalid_tool_call_schema/tool call failed argument-schema validation  (484s)
+qwen3.5-9b-local__seed2_audit__020.json  valid/no_tool_call_stop  (490s)
+qwen3.5-9b-local__seed2_audit__021.json  valid/no_tool_call_stop  (493s)
+qwen3.5-9b-local__seed2_audit__022.json  valid/no_tool_call_stop  (495s)
+qwen3.5-9b-local__seed2_audit__023.json  valid/no_tool_call_stop  (498s)
+qwen3.5-9b-local__seed2_audit__024.json  valid/no_tool_call_stop  (501s)
+qwen3.5-9b-local__seed2_audit__025.json  valid/no_tool_call_stop  (502s)
+qwen3.5-9b-local__seed2_audit__026.json  valid/no_tool_call_stop  (507s)
+qwen3.5-9b-local__seed2_audit__027.json  valid/no_tool_call_stop  (510s)
+qwen3.5-9b-local__seed2_audit__028.json  valid/no_tool_call_stop  (514s)
+qwen3.5-9b-local__seed2_audit__029.json  valid/no_tool_call_stop  (520s)
+TIER1_DONE

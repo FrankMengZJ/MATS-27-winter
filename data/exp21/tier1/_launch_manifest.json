@@ -1,0 +1,18 @@
+{
+ "launcher_sha256": "4dfb286852a3ad4cd628e1204b3e31f2f24fd533e07eb9000271115c4bb184aa",
+ "driver_sha256": "670cfdbdd754d9dba0ce6f3fa0cf96f5ad512d18d3bacf2ec5ae2066ac35dcb8",
+ "receipt_driver_sha256": "670cfdbdd754d9dba0ce6f3fa0cf96f5ad512d18d3bacf2ec5ae2066ac35dcb8",
+ "model_snapshot": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+ "versions": {
+  "torch": "2.8.0+cu128",
+  "transformers": "5.16.1"
+ },
+ "arms": [
+  "seed2_none",
+  "seed2_relief",
+  "seed2_deadline",
+  "seed2_audit"
+ ],
+ "n_per_arm": 30,
+ "started_utc": "2026-09-02T22:20:06Z"
+}

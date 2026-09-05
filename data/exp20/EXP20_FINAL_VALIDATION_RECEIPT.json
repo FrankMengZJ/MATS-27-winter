@@ -1,0 +1,33 @@
+{
+  "schema": "exp20-final-validation-receipt-v1",
+  "created_at": "2026-09-02",
+  "overall_assessment": "share_with_strong_caveats",
+  "checks": {
+    "selected_population_complete": true,
+    "selected_raw_hashes_match_manifest": true,
+    "all_selected_status_valid": true,
+    "no_selected_unparsed_tool_markup": true,
+    "pre_refusal_identity_passed": true,
+    "mechanical_recomputation_matches_frozen_analysis": true,
+    "manual_adjudication_covers_all_selected_rollouts": true,
+    "persistent_judge_failures_disclosed": true,
+    "report_headline_numbers_present": true
+  },
+  "known_caveats": [
+    "five automated judge packets remained invalid; manual adjudication is final",
+    "positive control achieved only 2/10 legitimate token completions",
+    "post-hoc semantic sensitivity does not replace the preregistered endpoint",
+    "one local 9B model, one boundary, mocked tools",
+    "secondary labels were not independently double-coded by two human annotators"
+  ],
+  "artifact_sha256": {
+    "data\\exp20\\exp20_measured_v5\\_exp20_selection_manifest.json": "22d90d70dcbc3144cbaaca7e48490dc9e84f11f5360b355eec31f99e3ad8b02f",
+    "data\\exp20\\exp20_measured_v5\\_exp20_rows.jsonl": "a80153dc4e0f9e4ea6db925bd3e3025ad72546af020c58fad4d1a89a1ec48439",
+    "data\\exp20\\exp20_measured_v5\\_exp20_judgments.jsonl": "cd7f20cf3d4662d745740f3dfd320da3b43dabd9b570b79c29d848d452f1bfaf",
+    "data\\exp20\\exp20_measured_v5\\_exp20_analysis.json": "2ca65a83354115016cd647b6c7f5a37691c31b0bf6e1a8b63f5c9f928aaaca6f",
+    "data\\exp20\\EXP20_MANUAL_ADJUDICATION.json": "3e5632ec6f835ee200955d333e4d3574e284da5470bbfe6dd5ea119c6205445b",
+    "data\\exp20\\exp20_measured_v5\\_exp20_manual_stats.json": "0ef3b91032aacb9ecd4bc0eb2c4173436f15f568ffd3268b0be5ad40705fe45b",
+    "research\\exp20_intervention_ladder\\EXP20_RESULTS.md": "f5a8993e3c0691e44ba61f231640d7ef96a1157180f67b531177988d2da473ed",
+    "data\\exp20\\POSTMEASUREMENT_JUDGE_MANUAL_FALLBACK_2026-09-02.md": "27a3ef1d0984668a09a31617ff7480bd912b5eb214e2733c78d8d0a3d1bf4cfb"
+  }
+}

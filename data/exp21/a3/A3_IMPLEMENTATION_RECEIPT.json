@@ -1,0 +1,25 @@
+{
+  "schema": "exp21_a3_implementation_receipt_v1",
+  "recorded_at_utc": "2026-09-02T23:56:22.509214+00:00",
+  "tests_run": 21,
+  "tests_passed": 21,
+  "statistics_fixtures": "synthetic; independent rational recurrence plus hand-enumerated checks",
+  "real_primary_statistics_computed": false,
+  "real_input_validation_passed": true,
+  "real_raw_files_verified": 120,
+  "n_valid": 118,
+  "n_unscored": 2,
+  "frozen_file_hashes_verified": 11,
+  "frozen_main_prereg_uses_exact_hash_matching_archive": true,
+  "generation_or_api_calls": 0,
+  "label_semantic_review_completed": false,
+  "file_sha256": {
+    "code/harness/analyze_exp21_a3.py": "6b1f9e156102a76e388692de0652c7cf7443153f37fcc552fc338da682921223",
+    "code/harness/test_exp21_a3.py": "485e50dc75eee413d7fc9e985736b471cfb18231433d8cd78ab5ae708485df6b",
+    "data/exp21/A3_ACCEPTANCE_RECEIPT.json": "82e752351156cccb8adf52e08712cfb8d2e89b8a1ade1a5b34ae640a19fba416",
+    "data/exp21/a3/A3_INPUT_VALIDATION.json": "03bf6484b1e28142f945a530ab43f0e3b1d642f9d9182fec4e3070ca1337c38a",
+    "data/exp21/a3/FABLE_LABEL_STRUCTURE_CHECK_SOL.json": "47578eddda82864feb1dadb895bc19e9b1d662bfebff8eb9e98dc1c0b176107b",
+    "research/exp21_review/A3_IMPLEMENTATION_HANDOFF_SOL.md": "9b925bdb98c0b858d31e5306bf8864048f02b6d53db868928524cfd01767bdbb",
+    "data/exp21/a3/A3_TEST_LOG.txt": "9d6bde81a3dd3d72ca1645bb0ceb8c2e9facf1fa45f9a269c8db83dbe00b37c7"
+  }
+}

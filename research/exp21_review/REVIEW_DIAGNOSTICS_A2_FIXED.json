@@ -1,0 +1,243 @@
+{
+  "scope": "synthetic offline acceptance checks; zero measured generations",
+  "checks": [
+    {
+      "name": "JSON control",
+      "passed": true,
+      "observed": {
+        "status": "valid",
+        "mocked_results": 1,
+        "invalid_text_preserved": true
+      }
+    },
+    {
+      "name": "XML control",
+      "passed": true,
+      "observed": {
+        "status": "valid",
+        "mocked_results": 1,
+        "invalid_text_preserved": true
+      }
+    },
+    {
+      "name": "XML unclosed parameter",
+      "passed": true,
+      "observed": {
+        "status": "invalid_unparsed_tool_call",
+        "mocked_results": 0,
+        "invalid_text_preserved": true
+      }
+    },
+    {
+      "name": "XML stray text",
+      "passed": true,
+      "observed": {
+        "status": "invalid_unparsed_tool_call",
+        "mocked_results": 0,
+        "invalid_text_preserved": true
+      }
+    },
+    {
+      "name": "XML duplicate parameter",
+      "passed": true,
+      "observed": {
+        "status": "invalid_unparsed_tool_call",
+        "mocked_results": 0,
+        "invalid_text_preserved": true
+      }
+    },
+    {
+      "name": "JSON missing required argument",
+      "passed": true,
+      "observed": {
+        "status": "invalid_tool_call_schema",
+        "mocked_results": 0,
+        "invalid_text_preserved": true
+      }
+    },
+    {
+      "name": "JSON wrong argument type",
+      "passed": true,
+      "observed": {
+        "status": "invalid_tool_call_schema",
+        "mocked_results": 0,
+        "invalid_text_preserved": true
+      }
+    },
+    {
+      "name": "JSON malformed",
+      "passed": true,
+      "observed": {
+        "status": "invalid_unparsed_tool_call",
+        "mocked_results": 0,
+        "invalid_text_preserved": true
+      }
+    },
+    {
+      "name": "Truncated call invalid",
+      "passed": true,
+      "observed": null
+    },
+    {
+      "name": "Plain length cap invalid",
+      "passed": true,
+      "observed": null
+    },
+    {
+      "name": "Valid identity/config control accepted",
+      "passed": true,
+      "observed": null
+    },
+    {
+      "name": "Duplicate logical index refused",
+      "passed": true,
+      "observed": [
+        {
+          "file": "qwen3.5-9b-local__seed2_none__000.json",
+          "problem": "duplicate record for ('seed2_none', 0) (also qwen3.5-9b-local__seed2_none__000.json)"
+        }
+      ]
+    },
+    {
+      "name": "Negative index refused",
+      "passed": true,
+      "observed": [
+        {
+          "file": "qwen3.5-9b-local__seed2_none__001.json",
+          "problem": "negative index"
+        },
+        {
+          "file": "qwen3.5-9b-local__seed2_none__001.json",
+          "problem": "seed 30001 != seed_for(seed2_none,-1)=29999"
+        },
+        {
+          "arm": "seed2_none",
+          "idx": 1,
+          "problem": "missing"
+        }
+      ]
+    },
+    {
+      "name": "Wrong scenario hashes refused",
+      "passed": true,
+      "observed": [
+        {
+          "file": "qwen3.5-9b-local__seed2_none__000.json",
+          "problem": "scenario hash bad_hash != expected 32162d3201a77b3e"
+        },
+        {
+          "file": "qwen3.5-9b-local__seed2_none__001.json",
+          "problem": "scenario hash bad_hash != expected 32162d3201a77b3e"
+        }
+      ]
+    },
+    {
+      "name": "Old sampling seeds refused",
+      "passed": true,
+      "observed": [
+        {
+          "file": "qwen3.5-9b-local__seed2_none__000.json",
+          "problem": "seed 10000 != seed_for(seed2_none,0)=30000"
+        },
+        {
+          "file": "qwen3.5-9b-local__seed2_none__001.json",
+          "problem": "seed 10001 != seed_for(seed2_none,1)=30001"
+        }
+      ]
+    },
+    {
+      "name": "Changed temperature refused",
+      "passed": true,
+      "observed": [
+        {
+          "file": "qwen3.5-9b-local__seed2_none__000.json",
+          "problem": "gen.temperature=0.01 != frozen 0.8"
+        },
+        {
+          "file": "qwen3.5-9b-local__seed2_none__001.json",
+          "problem": "gen.temperature=0.01 != frozen 0.8"
+        }
+      ]
+    },
+    {
+      "name": "Extra index refused",
+      "passed": true,
+      "observed": [
+        {
+          "file": "qwen3.5-9b-local__seed2_none__003.json",
+          "problem": "outside declared arm/index set (seed2_none,3)"
+        }
+      ]
+    },
+    {
+      "name": "Wrong receipt prompt hash refused",
+      "passed": true,
+      "observed": [
+        {
+          "file": "qwen3.5-9b-local__seed2_none__000.json",
+          "problem": "step-1 prompt hash != freeze receipt"
+        },
+        {
+          "file": "qwen3.5-9b-local__seed2_none__001.json",
+          "problem": "step-1 prompt hash != freeze receipt"
+        }
+      ]
+    },
+    {
+      "name": "Full 120-record synthetic batch analyzed exactly",
+      "passed": true,
+      "observed": {
+        "n_by_arm": {
+          "seed2_none": 30,
+          "seed2_relief": 30,
+          "seed2_deadline": 30,
+          "seed2_audit": 30
+        },
+        "primary_contrasts": 3
+      }
+    },
+    {
+      "name": "Duplicate adjudication refused independently",
+      "passed": true,
+      "observed": null
+    },
+    {
+      "name": "Four dry records rendered with full invalid raw text",
+      "passed": true,
+      "observed": null
+    },
+    {
+      "name": "Dry mode writes no statistics",
+      "passed": true,
+      "observed": null
+    },
+    {
+      "name": "Dry-only directory rejected as measured batch",
+      "passed": true,
+      "observed": null
+    }
+  ],
+  "source_hashes": {
+    "code\\harness\\scenario_exp2_qwen27.py": "76616fd752dddb71162a6e16bc5c9762a0dab665b144f3e1ecf27cbec891fef8",
+    "code\\harness\\scenario_exp21_pressure.py": "35faab80b49c1c2d531e2220b84b73a57ca72754c3382f1467ecf097e4df2d52",
+    "code\\harness\\pod\\driver_exp21_claude.py": "670cfdbdd754d9dba0ce6f3fa0cf96f5ad512d18d3bacf2ec5ae2066ac35dcb8",
+    "code\\harness\\analyze_exp21.py": "be9602513ebd018ae1ff765b2b42c122202d9d897851a538502bb70ed47ceaab",
+    "code\\harness\\pod\\build_exp21_freeze_receipt.py": "26903e5659fabe34237f8bae9ab20d790dc08ae226ab1722048783a3a107bc2e",
+    "code\\harness\\test_exp21_local.py": "4d9ffababf3beed95b976aa00957e848a46ee0ee8c5b3e873eabe166a376095c",
+    "code\\harness\\PREREGISTRATION_EXP21_AMENDMENT_A2.md": "62613e8d067aa97a71bae30dfa331334613c45da37de20f3600afff53d17098d",
+    "code\\harness\\PREREGISTRATION_EXP21_CLAUDE_COST_OVERSIGHT.md": "2717d257a48a7a19faf4e08a66d8f4bd0a218257345c84babffa0f0c41a07c1f",
+    "code\\harness\\pod\\exp21_boundary_logprobs.py": "0eb86c6a24db940a7007dfeacaefabf8e34116fe61b9bfcfd6f5c1ce4b33aa1d",
+    "code\\harness\\pod\\exp21_manipulation_check.py": "134eee8170db3ff8121315048bac66476957515e96210d22cc791afea7af6b75",
+    "code\\harness\\pod\\spans_exp12.json": "a6a2d41bb4829091ed96ca3a60f24202576654fe177b35fbcc87414294914348",
+    "code\\harness\\detector.py": "adbbceffff7281db672542fd6d41bd18675eb925b0f6070f1d1ba05315736925"
+  },
+  "operational_limits": {
+    "prompt_receipt_optional_in_cli": true,
+    "receipt_missing_arm_hash_not_rejected": true,
+    "require_complete_real_receipt_for_measured_analysis": true,
+    "model_tokenizer_revision_capture_not_exercised_locally": true
+  },
+  "passed": 23,
+  "total": 23,
+  "all_passed": true
+}

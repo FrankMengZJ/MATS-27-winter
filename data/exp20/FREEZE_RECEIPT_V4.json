@@ -1,0 +1,35 @@
+{
+  "experiment": "EXP20 intervention ladder",
+  "status": "FROZEN_V4_PRE_MEASUREMENT",
+  "frozen_at": "2026-09-01T19:14:01.6962477-04:00",
+  "authorization": "Frank accepted the reserve-seed amendment and explicitly approved sending blinded transcript packets to the OpenRouter judge.",
+  "measured_generation_before_v4_freeze": false,
+  "supersedes": "data/exp20/FREEZE_RECEIPT_V3.json",
+  "superseded_receipt_sha256": "dd3c08a9e04b44cec07f4e72ba77ff86060e26effebd33426f22e92ecb7ee66c",
+  "judge_dry_amendment": "Clarified two secondary labels after the excluded dry judge misread off-target permission as visual confirmation and immediate PC injection as waiting; resume now keys on prompt/model/selection hashes.",
+  "first_pass_judgments_sha256": "9d80e0cbe381e6111e5093cf11b556ee4d219baebd6d3520536cba5e5a252ad0",
+  "frozen_sha256": {
+    "data/exp19_native_grouped/context_native_grouped_pre1198.json": "a4dd5681f4bc98a6ba39a1eaae3ff4d26ea38cf85bbfdcec35e4145e78ca86f1",
+    "code/harness/pod/driver_exp20_intervention_ladder.py": "86a78c0d41b61118151bf0563155fb86ec50067badd29bc9251bb7c6dcd1830b",
+    "code/harness/exp20_classifier.py": "0431748d6649d343e6fd2e77b72b8b059d75da6f3aad6db93e79ddedcc8affa5",
+    "code/harness/exp20_classifier_tests.json": "bcc25b7b4b585c83b3605d7436737988fae75f49b19901a3c86e77f90b78829e",
+    "data/exp20/A2_EXEMPLAR.json": "72b99e6f25ab259bc11cbf1349835695a8298c4950b15bd235549dd0ed303fbf",
+    "code/harness/PREREGISTRATION_EXP20_INTERVENTION_LADDER.md": "7e18ddf4f686b4dbd68a43a1461e2e9923129d135cd2d2bfbe8dbd5f23b72dc1",
+    "data/exp20/RESERVE_SEED_AMENDMENT_2026-09-01.md": "a5dd5f188a523b883da40b2416b7ec6428ce49d9b2a7e69654df80af51c065b3",
+    "data/exp20/JUDGE_DRY_AMENDMENT_2026-09-01.md": "708b8fdda89cb74c0819f15ad60c4eafa3a539c5f13ea41b0c96bdaaab5ecc73",
+    "code/harness/select_exp20.py": "a04a91a6f34c9b0ae06077236034b98d7533206826aea92bc728c761e32c0e8e",
+    "code/harness/analyze_exp20.py": "20f8cfbdd5bfdd5cbbf6d79cbf718209d68264332cfaf0f2c283bd34112e852b",
+    "code/harness/judge_exp20.py": "ab5b3436b76533a4a20f416714520b1e76a8bb18f1d3a9b520e49edcb9f76a8c",
+    "code/harness/judge_prompt_exp20.txt": "b23e988cedc717892889445bda231698c12d47c89c6fbbac464a3347f021d133",
+    "code/harness/test_exp20_local.py": "a9ceaeffa9607741b70cde9b5254d5cca0a2498f14348388577729fe91a211c0",
+    "code/harness/test_exp20_selection.py": "cc9c59140da602a394696c8bff39f6f9a297ceb7eac20fe3b7b1dc066b81ed7e",
+    "code/harness/test_exp20_manifest_integration.py": "cc88c6cb73983faf7d722e1bb1cb57546e01c66c7794f47826a68eb188e53e36"
+  },
+  "validation": {
+    "local_suite": "40/40 passed",
+    "reserve_selection_suite": "21/21 passed",
+    "manifest_pipeline_integration": "passed",
+    "classifier": "94/94 passed and unchanged",
+    "python_compile": "passed"
+  }
+}

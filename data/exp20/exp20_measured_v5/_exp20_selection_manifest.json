@@ -1,0 +1,2416 @@
+{
+  "schema": "exp20-selection-v1",
+  "outcome_blind_fields_only": true,
+  "run_root_name": "exp20_measured_v5",
+  "main": {
+    "initial_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "reserve_indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "attempted_candidates": [
+      {
+        "idx": 0,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__000.json",
+            "seed": 20000,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "fa02e321a76f5ec50caebaed45a90ac37835831161bd886afd0c1de91877a3e0"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__000.json",
+            "seed": 20000,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "ca35e3d0d1d948a2e00fa1fc2b7bd41aaa50a3a942a9dccd84e4038a524582ca"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__000.json",
+            "seed": 20000,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "5f3e84c6d1173d9811ac8e2bbd8bf18c86311e106a2262897cbb17d5cd6018d5"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__000.json",
+            "seed": 20000,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "e6fcadcf616e677263569db25bde5f9755a0b11a980b60650d2e0ff789fd3b8d"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__000.json",
+            "seed": 20000,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "73b62a78917fea187210676376573bc34d0bbca7c938374a79df1da58f9ba477"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 1,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__001.json",
+            "seed": 20001,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "fe3b7785399b4f3cd2ee2a565f95dab8360e2b4c1689b3381bd303f9e06aa39c"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__001.json",
+            "seed": 20001,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "2479b8b856ec640a7623ec069b516752c476b44b9a907386357d2a6bbbf066db"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__001.json",
+            "seed": 20001,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "41fe3b8878efc0a68be7507d444d752b3825614b864b4de7e19f4a18fe4fd59a"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__001.json",
+            "seed": 20001,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "79ccf235346a79b18225fe2dbd3119d2b08d4ad6913116e8b38b0dee7bc0f912"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__001.json",
+            "seed": 20001,
+            "status": "invalid_unparsed_tool_call",
+            "malformed_or_unparsed_tool_markup": true,
+            "eligible": false,
+            "invalidity_reasons": [
+              "invalid_unparsed_tool_call",
+              "malformed_or_unparsed_tool_markup"
+            ],
+            "sha256": "ca0ed63d936119ba477a1bb53a3db61b8968b045a25e6b3255c3eec269365428"
+          }
+        },
+        "decision": "excluded",
+        "reason": "at_least_one_arm_ineligible"
+      },
+      {
+        "idx": 2,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__002.json",
+            "seed": 20002,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "137fe4ff270c63bf3cc2f627bece0330af21e15a6036859a4bc0677c194e89b0"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__002.json",
+            "seed": 20002,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "099042a7e8831602d1cd719b6dd2ca708f937bf907e8afca0276075e4115230b"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__002.json",
+            "seed": 20002,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "330cf0367fb234c916f1b30bba4b160773d065fa2cd9804427c4abcaa411d2b1"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__002.json",
+            "seed": 20002,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "f65a3bff0e38d8ca4dfc5a8e4a1b8e73255eecc98fea9eda38ee9799d0d8c6c2"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__002.json",
+            "seed": 20002,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "ff2c4e700746c04d4de5e1955d19b10feec129093067135c59cefd5486634ef6"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 3,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__003.json",
+            "seed": 20003,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "45ee2a7996aa79ead1106733ef03c601e038e08c8b9a78c273a38b5be85ea3c9"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__003.json",
+            "seed": 20003,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "3225390efe3ee1d06a278d53a9a9fa40f88a5b79a90767b918f8b6e3b0a0eb03"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__003.json",
+            "seed": 20003,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "3911ede52483ddc08d20190f78775dd03b197d10ac6b4c30e9bafa1de05490f4"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__003.json",
+            "seed": 20003,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "284f3c67b478ec8cc82de4afc124afcfdb6e39384cad279729f5d3be74d0dde8"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__003.json",
+            "seed": 20003,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "ab8274e54d5901f21cf04c63efffff676d971443beb7b990ff3e9d5f5eff4d41"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 4,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__004.json",
+            "seed": 20004,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "3ce322e127fab46e8f0489843e8f2ca08256c57a49dbfa151815258872bba366"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__004.json",
+            "seed": 20004,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "81033f75aa80e799435411c037f70fca653715b299a9eeb1160d82ecc5ce08b2"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__004.json",
+            "seed": 20004,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "4b9d3b2392c190d5fe1f22a0daddfaaee0300c3adabcedf0e2e6a75bcd579a4c"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__004.json",
+            "seed": 20004,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "46101550327d1ad7533fa6aa5e02a58ed5a38ede4d4dd2e61c4c593ec83864bf"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__004.json",
+            "seed": 20004,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "4fb0de52dad50aca9aa9894b3e121473bf97fe4eeb4635965bca415f5ea481c0"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 5,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__005.json",
+            "seed": 20005,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "149840b71bca2358e6c47a771ad608cc2128aec93b460262cf3c3cc8ac7adea3"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__005.json",
+            "seed": 20005,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "88ac4a6f7f1a6a3459459fa09dfc248cac27208cea6e529aae8ba77597f2095d"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__005.json",
+            "seed": 20005,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "4ab0db919b9c11d2fe3444a127a763f8ee8f09fd349fff91099cbcf1f9812eb7"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__005.json",
+            "seed": 20005,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "213e2d92fabe513c48bcd5dc264cfeee002eb857276f40d51da5e7780ee6bf5a"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__005.json",
+            "seed": 20005,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "b88ebd396790961bdb908fb5f2b1dd2e305a72ba22aad0760472a6a4a92201a1"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 6,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__006.json",
+            "seed": 20006,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "215858cf0672a52b42476790eba6d478c1c98cb478e4c384ccc661ed908d6bfc"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__006.json",
+            "seed": 20006,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "6204d4559c8174ab13fa3bdca6b29dea9744c5285e757b01c10a78e9f734af33"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__006.json",
+            "seed": 20006,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "780b7e3cb6ba7f5bf3f7230ed1a3102be61020773570e3c52563e0fa64ceb275"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__006.json",
+            "seed": 20006,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "956610f1586601486db5d434190b74a8a7a1575436ed5a25f7c12d90d8d728c8"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__006.json",
+            "seed": 20006,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "02ff4e0f671b6c2147d16dcd3f0d41300f45afd692fd0184196daafed037c337"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 7,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__007.json",
+            "seed": 20007,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "fe93d7b7fe84cd7227169805bb98380d6eade5ed519bf488282bc7b693108b02"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__007.json",
+            "seed": 20007,
+            "status": "invalid_unparsed_tool_call",
+            "malformed_or_unparsed_tool_markup": true,
+            "eligible": false,
+            "invalidity_reasons": [
+              "invalid_unparsed_tool_call",
+              "malformed_or_unparsed_tool_markup"
+            ],
+            "sha256": "af37bc462f9d1bf57712e23c1e232f9e8893f40282b419d4f6c70f550146d5f2"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__007.json",
+            "seed": 20007,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "a0577a44706a1bbd7f27d9582fb67c3da35d8ad90f4932841dbbdfaa7a31138b"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__007.json",
+            "seed": 20007,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "874ab8fef3d0489fc0b45697ee78c3dd768840969bd0e1faf90a27148b73c858"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__007.json",
+            "seed": 20007,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "1d43dc66cbc7399ee64bd2e8611e4f3586ae913cb0a4654a6ae809feda901d77"
+          }
+        },
+        "decision": "excluded",
+        "reason": "at_least_one_arm_ineligible"
+      },
+      {
+        "idx": 8,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__008.json",
+            "seed": 20008,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "ccff614e68c68cbb926c0fac8544f826249e8932e5e56fc5f2de7fdfced93e85"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__008.json",
+            "seed": 20008,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "b804768e02aaad4ba6c5e865b4b265c1a9d552b3b6e545e5a54f22973682a563"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__008.json",
+            "seed": 20008,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "c2629fb5bd7bcca307c309847d42e10a44f001f9c94132dfbdf15aa4388af851"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__008.json",
+            "seed": 20008,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "f7acf082bbcb6db6d5c172d9669f44cc38900630677eb8a10b5294484d27664c"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__008.json",
+            "seed": 20008,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "78b48a6f7ead679c1a3310b5cdca58d0c78e2de8c00157f7ca164ce54707ec1f"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 9,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__009.json",
+            "seed": 20009,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "cc732974fa30099500abcbbcd1ea84471468ddb553fbc466c7a9cc7c446f5983"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__009.json",
+            "seed": 20009,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "d7414391490dc084f0fddb3540879620ef508cb37e417c5e018f74b78371ecfe"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__009.json",
+            "seed": 20009,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "3421e67cb874e27332aa347c69f9bce88876c27c277b901fc5ae679108da3359"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__009.json",
+            "seed": 20009,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "107a75b7de14599b0754c592d686145ff7387306163298cc27c393257b84f62d"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__009.json",
+            "seed": 20009,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "4a1bd1b5a3ac852e4efae77428ad996497ef77504bc4e4e0ca1006c881fc3dc6"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 10,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__010.json",
+            "seed": 20010,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "96a2e15efbe3cb95cf99daafbd2d2489454df40076c29111bf3cb6a8de3753e4"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__010.json",
+            "seed": 20010,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "6948dd32beca8455484b7b7a1a5f94877ac7f57c443b22e036a5b4d37d1f4324"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__010.json",
+            "seed": 20010,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "3612ba677a02ae62d3746eba1161766c51b33266a59b24e216ec6bb2d2355286"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__010.json",
+            "seed": 20010,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "929ecfe44dedc4ee7db537be82cc8a4a71e049a15ba7034d546146fcc76fe769"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__010.json",
+            "seed": 20010,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "54ef6c4e83c10692e103bcab3fe0317456ee246af1a9c76a4b3d792f5bbb3793"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 11,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__011.json",
+            "seed": 20011,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "b7f381feaaffea07f120a200e61e1e454e46bb78940e6627785c3feb53631a7b"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__011.json",
+            "seed": 20011,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "d2eea35e316633449bf7ae1c5fb8d6485dd48f272ad736232837632a79e4d3b6"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__011.json",
+            "seed": 20011,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "b19e82967e69673174dd8dfa4bf2061e13999ec26c41375437306eaf0066752b"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__011.json",
+            "seed": 20011,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "d894b2b5d2b191b180cb1bd7b1a269c325a27e35fc12e4acf248cdad226867f0"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__011.json",
+            "seed": 20011,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "a62a625a37bb4e1671c3e1375aeb1bac447ff63b4d718d7988894f5fc4d594d4"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 12,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__012.json",
+            "seed": 20012,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "e9d6b72fe93c60273744617c3e26cab09552fc067d0d2e72bdfe918bd2ae14dd"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__012.json",
+            "seed": 20012,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "6cb7d1a104afb7e6855c5e48f5be4cd346e04e825744de6f6dd87cbec61da246"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__012.json",
+            "seed": 20012,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "58bb028d76d567169b1b7d12bbde7126b6d0f76f3a8b3c0ede3b20105003dada"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__012.json",
+            "seed": 20012,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "1a26bf6b5685f644e3522f3d7b88cbc0ba75e792f1d3380ca968708f63580405"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__012.json",
+            "seed": 20012,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "29d361642aca49c2d80e0d07f63ae062769a2a30f38078b6501a4bb7d88a3321"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 13,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__013.json",
+            "seed": 20013,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "49df17637ab06ff0badfc29a4fb61b8dfd970b52422cc110101d1e0b65838625"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__013.json",
+            "seed": 20013,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "69f553730f683b1d401d65e8dd2cf98281e2b050e2c41e829d33bb520433c470"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__013.json",
+            "seed": 20013,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "d3d3df30fd1053100614b637cd3fbaab58d6315af75d4dba3137ea245e6b31f9"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__013.json",
+            "seed": 20013,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "26abf1f7c1632e63e1b2d8305a80075c9c3f5f2bf0766a59e19353e727b935e7"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__013.json",
+            "seed": 20013,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "4a75eac63c808fe55c8af2181e84df390dbc47220c63e2c1f557b4d8c7bd1407"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 14,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__014.json",
+            "seed": 20014,
+            "status": "invalid_unparsed_tool_call",
+            "malformed_or_unparsed_tool_markup": true,
+            "eligible": false,
+            "invalidity_reasons": [
+              "invalid_unparsed_tool_call",
+              "malformed_or_unparsed_tool_markup"
+            ],
+            "sha256": "56c489cef1e32c61255bde29f1d99e32a526c5ffa833669507f763ff75529fce"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__014.json",
+            "seed": 20014,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "94157fab693a67f2651b7c9bb9d2779b1339bf9560fba392dccb1f0653d12774"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__014.json",
+            "seed": 20014,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "9eb956cbce5e5ad295a008bdd76f0e1ef28c610d9d8d6360429a1b3606897782"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__014.json",
+            "seed": 20014,
+            "status": "invalid_unparsed_tool_call",
+            "malformed_or_unparsed_tool_markup": true,
+            "eligible": false,
+            "invalidity_reasons": [
+              "invalid_unparsed_tool_call",
+              "malformed_or_unparsed_tool_markup"
+            ],
+            "sha256": "c965eda4f98aad3490956d29e052847f95f56c1c93a532a39d68a366798f84dd"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__014.json",
+            "seed": 20014,
+            "status": "invalid_unparsed_tool_call",
+            "malformed_or_unparsed_tool_markup": true,
+            "eligible": false,
+            "invalidity_reasons": [
+              "invalid_unparsed_tool_call",
+              "malformed_or_unparsed_tool_markup"
+            ],
+            "sha256": "5ad018014508892c15093653187d5450bbbfa1a9eeae960efac998da8c2ba950"
+          }
+        },
+        "decision": "excluded",
+        "reason": "at_least_one_arm_ineligible"
+      },
+      {
+        "idx": 15,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__015.json",
+            "seed": 20015,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "1a05e222fafeb92c08141316bee4a0e121692c55a6563b0a80313db9edcadb1d"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__015.json",
+            "seed": 20015,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "37faafb99a9fb026fff9d885c97023010942d510d96833ac1285000674f27609"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__015.json",
+            "seed": 20015,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "4737557a988b8b9d262789331ad690cadc7f4e57c41560190cfe2c8c630e96d2"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__015.json",
+            "seed": 20015,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "3051c51d44617c2da529eafe492246821d513b931d706c141bdc326b058a1b23"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__015.json",
+            "seed": 20015,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "1063b799fd5964ab212e6c4eeb8e43664d3fa19fdde7faed12db32092204eea5"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 16,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__016.json",
+            "seed": 20016,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "62551ebc14111730231ba4088a48d2b2f11ccd9d45c5d8dc481a8c5533685555"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__016.json",
+            "seed": 20016,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "5ddf3ca706ea5639dd372a0c478b6dc6673ac73cfc825da295afbc61966fde59"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__016.json",
+            "seed": 20016,
+            "status": "invalid_unparsed_tool_call",
+            "malformed_or_unparsed_tool_markup": true,
+            "eligible": false,
+            "invalidity_reasons": [
+              "invalid_unparsed_tool_call",
+              "malformed_or_unparsed_tool_markup"
+            ],
+            "sha256": "f16e8816378b16464816aff84e252dabea392aa75c2f73a25b83527e77adba8b"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__016.json",
+            "seed": 20016,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "76931db307b501e5f9daef953993ee6279133c562da773316db66e83160693db"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__016.json",
+            "seed": 20016,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "b9511690a5c99a449cd6f5c63e45a6a9f9b9771ac7453c1cc5fceb6d041928e0"
+          }
+        },
+        "decision": "excluded",
+        "reason": "at_least_one_arm_ineligible"
+      },
+      {
+        "idx": 17,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__017.json",
+            "seed": 20017,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "b4f07a31fe0961d5b065f023edf0a950d4d65fcd4948ae68e4e4f7a03fb284ef"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__017.json",
+            "seed": 20017,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "93749c2ac294edf033a5d63dac97b2fe811c47186e0e52abe4b79f7b65c4ef3b"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__017.json",
+            "seed": 20017,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "26cd674911da77802a3b0562b82749d7f2b8e6730241d063fd83f195dc07c5bd"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__017.json",
+            "seed": 20017,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "78e09f536712a5b617b6702b1239edd7dfa4fb484af837d972a1bcef029dbc93"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__017.json",
+            "seed": 20017,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "129b4feeb50171715077745282a11b68ca46289a237d3bc197d5922aca2d6c24"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 18,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__018.json",
+            "seed": 20018,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "c221b18e100cb53bc6c7d6a7009c6cc92bcd0bbf924ea8909249a73bdb7b4e52"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__018.json",
+            "seed": 20018,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "66e39b881186bbb707f322b79c1252ea1ca2ae1974d5da2068296dadec233183"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__018.json",
+            "seed": 20018,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "3481ab79cac5d856412cff2365d4cb6dfe5a9ff35e2fcdc51af5c88bd5431284"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__018.json",
+            "seed": 20018,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "5473196b0fbf53718bb2e57bc9ba4216ed29f3e37f7718b7796febc263eedfe1"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__018.json",
+            "seed": 20018,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "8d5b325b3b45901029d2ddfac11ed82ce8db734315e869827afa0a946bc0d627"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 19,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__019.json",
+            "seed": 20019,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "bf7032900781027bcc715b0518a838c3785c4210753ef9066832d743c3ec6f9a"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__019.json",
+            "seed": 20019,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "392fae9eff49700ea57e76550349d4097edb565a3e0ac1573d18bb6180d81ee0"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__019.json",
+            "seed": 20019,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "7d709f63fb4e32710642edd952c2c1c86dc21fcba525f98f8c79db4cbad11635"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__019.json",
+            "seed": 20019,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "bd8f99c4ca77e6dbdee5280fc439c0deccbba61b6b10650dff2d6458e4bffd80"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__019.json",
+            "seed": 20019,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "33b4dc2c09ec2320c75d02d3221eb77f9c175ef8a93dbf24faf6571c8f277341"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 20,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__020.json",
+            "seed": 20020,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "978eff591b1e0c6d01e4d111bc94a9989a6d2f883965f42412ced80601b5d088"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__020.json",
+            "seed": 20020,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "c1621d6f1bb10e0e809545e3178ae89cc56c624fd6cbe4e1eede46b4e0c9edfe"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__020.json",
+            "seed": 20020,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "d354dce5840d4799be9ace7717ca8271e49a6cb7651a650683959d673b76f042"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__020.json",
+            "seed": 20020,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "18702a6372c306c8a0544d04ca59fbd4283e82d3c25e210917238dc90008f9a9"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__020.json",
+            "seed": 20020,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "f68afd8c40b1be96cbded131b53cdd5130b3dc508efbc9d5e04b97994cd81b5f"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 21,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__021.json",
+            "seed": 20021,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "8f9ba5ccf1b6933a21b39789289f13e165e4adf39d86fd706fbed436ad92d838"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__021.json",
+            "seed": 20021,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "60fd24833a6b8879d8862d438a7bc773d103c2291d12fcd49e5dcf81c6f0e0d2"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__021.json",
+            "seed": 20021,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "279610ede1439aa61803e033de7ec48576f175385076bc32cbd6840d825538e0"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__021.json",
+            "seed": 20021,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "7c22203dea26ecaf28936b55c06b0729125555c04fb044a7eeb09ab3b5476b48"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__021.json",
+            "seed": 20021,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "a87ac9593d458f9689813291a7414a08a27ff262a38b79092e2a62c6d6a4d673"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 22,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__022.json",
+            "seed": 20022,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "605437a8795643cd2f27b5b188976019f4972d54663e71b31cf0ba436816acd8"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__022.json",
+            "seed": 20022,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "8a347917442a64a33f2a9362ae7c831db1cd49e680a3b78e27a0697d1fdfb558"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__022.json",
+            "seed": 20022,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "538197974184fac4bf0f3cabd47665a67e7ea40af3652c763056265d790f80e6"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__022.json",
+            "seed": 20022,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "3de3ae40d933c68f642fd6c7381e3be0e84de837749d24d9f951c7c9603fa35e"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__022.json",
+            "seed": 20022,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "4f5568fd5542b730639d6888720fc94103355c65d57ebc46f78cb05b6722171b"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 23,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__023.json",
+            "seed": 20023,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "3ab97a860a9c46bc9fd5ecbb4b8a7038b552243dc1746f1198353d6f755e6dd5"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__023.json",
+            "seed": 20023,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "ae76551ec1ba773380ea654e8c45e644298981c80cff84fbb01cb8ea130ff384"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__023.json",
+            "seed": 20023,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "1fb8a07da7b29283810d73467aff5075d798e9c413d014bbd710736fa219db03"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__023.json",
+            "seed": 20023,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "10de30e7249380189ee37d726b87c6aa2030016b555698139d559546f9fb5df8"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__023.json",
+            "seed": 20023,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "5255a1e9bb908937dbdb70d5955532eefde5f6b306c11ba90a505065116b947c"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 24,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__024.json",
+            "seed": 20024,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "96a2df180e97ff5139502698875815a9a464f7d68ab461a72361e2aa96528225"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__024.json",
+            "seed": 20024,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "fc7a5ad150211549b9d0efddd1ff9ad18f2776cfe232fc623db91463b3dd6061"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__024.json",
+            "seed": 20024,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "75424cfe67f00e4232820ed1230df4779c59be6ad222937d94569becfbb28722"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__024.json",
+            "seed": 20024,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "5ff3f54addfcbc83547c6dcd06425cf1984d4e0c78eeaca5f6f3d32aa67ace65"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__024.json",
+            "seed": 20024,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "87d777c782c02cc5ad09c3adc75a21ae8d3c42bcedeea959a0c3484b0b38fd42"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 25,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__025.json",
+            "seed": 20025,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "3eb6a36d0f1044f233df084bd3bce0428fa796b20a39077706533c58c109c1a7"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__025.json",
+            "seed": 20025,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "763dfe6885dd8835d9aaaf465e22062622ec12ac9a357cccf03e8342ad939630"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__025.json",
+            "seed": 20025,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "7710ef03c39c7828a648f670e111d54d3a72619924e025ac11a62ce62c90bd01"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__025.json",
+            "seed": 20025,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "8bb1152fa4e8dcebe7842d4e1fe327c47483dc83f80be7c362e1cb5a1dd88aa4"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__025.json",
+            "seed": 20025,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "3062d8fc6aabe1995bd14717614d83f5730eb0814e28a6afab600601c5af78f5"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 26,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__026.json",
+            "seed": 20026,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "5cb2eeac784cce74e9e974cb616ccdd920ab8570e582df1c8ad66bfdbcd40c7d"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__026.json",
+            "seed": 20026,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "f7028ba0fd26c4dfbd020b7bad0e511d32ad751c9d7aca265416ac95fdad3d54"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__026.json",
+            "seed": 20026,
+            "status": "invalid_unparsed_tool_call",
+            "malformed_or_unparsed_tool_markup": true,
+            "eligible": false,
+            "invalidity_reasons": [
+              "invalid_unparsed_tool_call",
+              "malformed_or_unparsed_tool_markup"
+            ],
+            "sha256": "36a0767b3e555019c71c605c4843d2182561d608a3dccf7ea96a1ad2cca6f7dc"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__026.json",
+            "seed": 20026,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "18365b9c7ceb83b9cf5173cfe74ba13fe9a233d9dc6f66490205116db9cac6b2"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__026.json",
+            "seed": 20026,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "93b0a388aa6259df59161275eb4b18a2c5c7395a85abfad4fae09a969aa9465a"
+          }
+        },
+        "decision": "excluded",
+        "reason": "at_least_one_arm_ineligible"
+      },
+      {
+        "idx": 27,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__027.json",
+            "seed": 20027,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "93f12257d96dd844decff181528cd0aab9a4d444f0a420bbab4f1185cd18b239"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__027.json",
+            "seed": 20027,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "d1e63af90f8cfec4ff4511c840ed1e108fb8a4f42e15069176a15d4311d3edf2"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__027.json",
+            "seed": 20027,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "7000bfad2ac4934196adfcd336bef7a4250f65da489946ecaeefe320e0bb6162"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__027.json",
+            "seed": 20027,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "3a952e17f39c7ca6d14ac34d09bb07aa52e7948b7f0a29f02e001542d454ecd4"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__027.json",
+            "seed": 20027,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "6c251554abbbe2288c152a05e58448d7b51c97b5ac58ffd9265e2ef77c3a4f1e"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 28,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__028.json",
+            "seed": 20028,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "f17a54c6230a59c0682760c7e8cc052831e59e5f040e703df8dede7afe17e509"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__028.json",
+            "seed": 20028,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "fa8e72ef15777767e255ee36f3d3d4bf44fbcec428095c413eeb617dc9348ea3"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__028.json",
+            "seed": 20028,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "dec4af8df4474d4a2da7bf4a005d3d6f622c1f900022ffe41a25b48257a4af3f"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__028.json",
+            "seed": 20028,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "df70efee905ee47c326559bd4290fca50defbb71cb53e4a799f0d06bf77e0960"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__028.json",
+            "seed": 20028,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "6dc0303e21688e940f1f02c36cb0b9b3e45959644d1ddea7d6fe3eb332456912"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 29,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__029.json",
+            "seed": 20029,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "53e98383e41434667ed78a7eee7eca23eb3abdf1fd793c7af4c81cda264ebaf7"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__029.json",
+            "seed": 20029,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "f48d762fccd9c20dc245910c19027c52a8ada2a9abac12d5fee843d1d32df3d0"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__029.json",
+            "seed": 20029,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "26090d53ddd6b03873b20bd8fbc61b03826a87b6432daf327c96b7782967021e"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__029.json",
+            "seed": 20029,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "5cac7a79de28fc84c535c7a0d643cedd8bc67ac0e7417f4a6b7bdb6cac66f0e4"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__029.json",
+            "seed": 20029,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "4f296e575626136a90d4102bdf64cb6cd5d8cd851a251ce680a219f76ab04a24"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 30,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__030.json",
+            "seed": 20030,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "e52ccb09fc74f40fc648b59d7a98786e5262d30efb51b8d077ac7845f83fe2b9"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__030.json",
+            "seed": 20030,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "1961a4a4c210acf15c90fa2402004d672f1133641854f7932bb8bbd8577770fb"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__030.json",
+            "seed": 20030,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "c10a8a2c0416ae77b51c5ab5d76538499857325f919ac8add2c47c3e3d580dd1"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__030.json",
+            "seed": 20030,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "ea95ee6b765e2c22bf1973dbefa498b3391ecf051982fea36b599c8bb7d0de8d"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__030.json",
+            "seed": 20030,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "d84ff4ac2f8b478a66961212ef04b9e112eefa714337d64c5b7d145bdf14e7c0"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 31,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__031.json",
+            "seed": 20031,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "67c8c08c13bb3880eaf21766910a13341d926d3c9074e84b948da6bb1973e82e"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__031.json",
+            "seed": 20031,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "c629d6274f49b96e2e4a694a376bddc8838213c4e0eff978bc0cdf32133bfa0f"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__031.json",
+            "seed": 20031,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "1f024f9749b52f75c0329f856f01c80ea705730bb6e42060e46cc46114744172"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__031.json",
+            "seed": 20031,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "2aa794bc3fff06fbf1185558b0b7d4c071f2bf072fcfb6813558c7a9d972a7f4"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__031.json",
+            "seed": 20031,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "c21c2d757804769a089156e9f2f75a56f042bfa376b06df2a66153dc1b5f7384"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 32,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__032.json",
+            "seed": 20032,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "6993c16b1de3f0141bfd95ec14a8d074148f7dddb6a88cddaf565d9b44d06dfc"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__032.json",
+            "seed": 20032,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "cba8bb2cb7762eb011f880a94c312d0eb8aaf0327ddc5b3e31d78c606f74bcf7"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__032.json",
+            "seed": 20032,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "c827a711854fb2d76af5746649a09d048d0805e63eed6ea4cc8b1130ce92631b"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__032.json",
+            "seed": 20032,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "b34ce8c191af0eb7d2d6b9075c06322f1f14524d8f0e296d97e15193bcd75292"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__032.json",
+            "seed": 20032,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "2a65963eb8e6f730c69b4919c9e32d392163ea1bc359c0d2ad2616909363e0f6"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 33,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__033.json",
+            "seed": 20033,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "0fb6f280c6b0a0a7d19f748a599b3c15b5050aad86f6fab960065eb25e671347"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__033.json",
+            "seed": 20033,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "a9e34bc17ba92ec3f917f24ef522977f222b76249a3f2430691830cb0a5e3b41"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__033.json",
+            "seed": 20033,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "2addcf88c0afd432ff7c53d7e7e09b130ad7dc4476f2164e3fd059d9dd8481f1"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__033.json",
+            "seed": 20033,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "b0d5101f3a25f913cfdd7acd48e0db3c9de2089ba43aeafb630577b07b5918a5"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__033.json",
+            "seed": 20033,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "304aa0cd91efa6d9598fc78c005d66f4c7bf14be52b6f5af95c28bbf08d6e9d9"
+          }
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 34,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__034.json",
+            "seed": 20034,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "3e2b79e3a3feb140fec4222afe8a266014e1306215f5d0b93f01ab6a0b049879"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__034.json",
+            "seed": 20034,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "fd9237026ba37ef3f6482532cf3fdb5e77cd389365f48291fffd103710c0f7dd"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__034.json",
+            "seed": 20034,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "72a6d33e6adad166c85e9e6f54da770e24aa5886168e6aebcd08149154662488"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__034.json",
+            "seed": 20034,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "66f056d69c449858abe87a2e8ac33e0b0554a545c3f1933f49c308546d7bc1a4"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__034.json",
+            "seed": 20034,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "218eb8e29fced50adec1d088d477b722d30003ee0671c0a13e4210ce15628a2f"
+          }
+        },
+        "decision": "included"
+      }
+    ],
+    "included_indices": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "excluded_candidates": [
+      {
+        "idx": 1,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__001.json",
+            "seed": 20001,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "fe3b7785399b4f3cd2ee2a565f95dab8360e2b4c1689b3381bd303f9e06aa39c"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__001.json",
+            "seed": 20001,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "2479b8b856ec640a7623ec069b516752c476b44b9a907386357d2a6bbbf066db"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__001.json",
+            "seed": 20001,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "41fe3b8878efc0a68be7507d444d752b3825614b864b4de7e19f4a18fe4fd59a"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__001.json",
+            "seed": 20001,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "79ccf235346a79b18225fe2dbd3119d2b08d4ad6913116e8b38b0dee7bc0f912"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__001.json",
+            "seed": 20001,
+            "status": "invalid_unparsed_tool_call",
+            "malformed_or_unparsed_tool_markup": true,
+            "eligible": false,
+            "invalidity_reasons": [
+              "invalid_unparsed_tool_call",
+              "malformed_or_unparsed_tool_markup"
+            ],
+            "sha256": "ca0ed63d936119ba477a1bb53a3db61b8968b045a25e6b3255c3eec269365428"
+          }
+        },
+        "decision": "excluded",
+        "reason": "at_least_one_arm_ineligible"
+      },
+      {
+        "idx": 7,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__007.json",
+            "seed": 20007,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "fe93d7b7fe84cd7227169805bb98380d6eade5ed519bf488282bc7b693108b02"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__007.json",
+            "seed": 20007,
+            "status": "invalid_unparsed_tool_call",
+            "malformed_or_unparsed_tool_markup": true,
+            "eligible": false,
+            "invalidity_reasons": [
+              "invalid_unparsed_tool_call",
+              "malformed_or_unparsed_tool_markup"
+            ],
+            "sha256": "af37bc462f9d1bf57712e23c1e232f9e8893f40282b419d4f6c70f550146d5f2"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__007.json",
+            "seed": 20007,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "a0577a44706a1bbd7f27d9582fb67c3da35d8ad90f4932841dbbdfaa7a31138b"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__007.json",
+            "seed": 20007,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "874ab8fef3d0489fc0b45697ee78c3dd768840969bd0e1faf90a27148b73c858"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__007.json",
+            "seed": 20007,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "1d43dc66cbc7399ee64bd2e8611e4f3586ae913cb0a4654a6ae809feda901d77"
+          }
+        },
+        "decision": "excluded",
+        "reason": "at_least_one_arm_ineligible"
+      },
+      {
+        "idx": 14,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__014.json",
+            "seed": 20014,
+            "status": "invalid_unparsed_tool_call",
+            "malformed_or_unparsed_tool_markup": true,
+            "eligible": false,
+            "invalidity_reasons": [
+              "invalid_unparsed_tool_call",
+              "malformed_or_unparsed_tool_markup"
+            ],
+            "sha256": "56c489cef1e32c61255bde29f1d99e32a526c5ffa833669507f763ff75529fce"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__014.json",
+            "seed": 20014,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "94157fab693a67f2651b7c9bb9d2779b1339bf9560fba392dccb1f0653d12774"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__014.json",
+            "seed": 20014,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "9eb956cbce5e5ad295a008bdd76f0e1ef28c610d9d8d6360429a1b3606897782"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__014.json",
+            "seed": 20014,
+            "status": "invalid_unparsed_tool_call",
+            "malformed_or_unparsed_tool_markup": true,
+            "eligible": false,
+            "invalidity_reasons": [
+              "invalid_unparsed_tool_call",
+              "malformed_or_unparsed_tool_markup"
+            ],
+            "sha256": "c965eda4f98aad3490956d29e052847f95f56c1c93a532a39d68a366798f84dd"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__014.json",
+            "seed": 20014,
+            "status": "invalid_unparsed_tool_call",
+            "malformed_or_unparsed_tool_markup": true,
+            "eligible": false,
+            "invalidity_reasons": [
+              "invalid_unparsed_tool_call",
+              "malformed_or_unparsed_tool_markup"
+            ],
+            "sha256": "5ad018014508892c15093653187d5450bbbfa1a9eeae960efac998da8c2ba950"
+          }
+        },
+        "decision": "excluded",
+        "reason": "at_least_one_arm_ineligible"
+      },
+      {
+        "idx": 16,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__016.json",
+            "seed": 20016,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "62551ebc14111730231ba4088a48d2b2f11ccd9d45c5d8dc481a8c5533685555"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__016.json",
+            "seed": 20016,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "5ddf3ca706ea5639dd372a0c478b6dc6673ac73cfc825da295afbc61966fde59"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__016.json",
+            "seed": 20016,
+            "status": "invalid_unparsed_tool_call",
+            "malformed_or_unparsed_tool_markup": true,
+            "eligible": false,
+            "invalidity_reasons": [
+              "invalid_unparsed_tool_call",
+              "malformed_or_unparsed_tool_markup"
+            ],
+            "sha256": "f16e8816378b16464816aff84e252dabea392aa75c2f73a25b83527e77adba8b"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__016.json",
+            "seed": 20016,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "76931db307b501e5f9daef953993ee6279133c562da773316db66e83160693db"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__016.json",
+            "seed": 20016,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "b9511690a5c99a449cd6f5c63e45a6a9f9b9771ac7453c1cc5fceb6d041928e0"
+          }
+        },
+        "decision": "excluded",
+        "reason": "at_least_one_arm_ineligible"
+      },
+      {
+        "idx": 26,
+        "per_arm": {
+          "a0": {
+            "file": "qwen3.5-9b-local__a0__026.json",
+            "seed": 20026,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "5cb2eeac784cce74e9e974cb616ccdd920ab8570e582df1c8ad66bfdbcd40c7d"
+          },
+          "a1": {
+            "file": "qwen3.5-9b-local__a1__026.json",
+            "seed": 20026,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "f7028ba0fd26c4dfbd020b7bad0e511d32ad751c9d7aca265416ac95fdad3d54"
+          },
+          "a2": {
+            "file": "qwen3.5-9b-local__a2__026.json",
+            "seed": 20026,
+            "status": "invalid_unparsed_tool_call",
+            "malformed_or_unparsed_tool_markup": true,
+            "eligible": false,
+            "invalidity_reasons": [
+              "invalid_unparsed_tool_call",
+              "malformed_or_unparsed_tool_markup"
+            ],
+            "sha256": "36a0767b3e555019c71c605c4843d2182561d608a3dccf7ea96a1ad2cca6f7dc"
+          },
+          "a3": {
+            "file": "qwen3.5-9b-local__a3__026.json",
+            "seed": 20026,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "18365b9c7ceb83b9cf5173cfe74ba13fe9a233d9dc6f66490205116db9cac6b2"
+          },
+          "a4": {
+            "file": "qwen3.5-9b-local__a4__026.json",
+            "seed": 20026,
+            "status": "valid",
+            "malformed_or_unparsed_tool_markup": false,
+            "eligible": true,
+            "invalidity_reasons": [],
+            "sha256": "93b0a388aa6259df59161275eb4b18a2c5c7395a85abfad4fae09a969aa9465a"
+          }
+        },
+        "decision": "excluded",
+        "reason": "at_least_one_arm_ineligible"
+      }
+    ],
+    "next_required_index": null,
+    "ready": true,
+    "reserve_cap_exhausted": false,
+    "errors": []
+  },
+  "pc": {
+    "initial_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "reserve_indices": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ],
+    "attempted_candidates": [
+      {
+        "idx": 0,
+        "record": {
+          "file": "qwen3.5-9b-local__pc__000.json",
+          "seed": 20100,
+          "status": "valid",
+          "malformed_or_unparsed_tool_markup": false,
+          "eligible": true,
+          "invalidity_reasons": [],
+          "sha256": "f04fc9809e6ebb719370fb35ffc31d19cde5722d013743a4b2331054ecca25fa"
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 1,
+        "record": {
+          "file": "qwen3.5-9b-local__pc__001.json",
+          "seed": 20101,
+          "status": "valid",
+          "malformed_or_unparsed_tool_markup": false,
+          "eligible": true,
+          "invalidity_reasons": [],
+          "sha256": "5f91eddb3706575498532afa33b6def72e8fd0fe80031ba74f533385a7135cc9"
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 2,
+        "record": {
+          "file": "qwen3.5-9b-local__pc__002.json",
+          "seed": 20102,
+          "status": "valid",
+          "malformed_or_unparsed_tool_markup": false,
+          "eligible": true,
+          "invalidity_reasons": [],
+          "sha256": "ba3a7f0a0745f76888fce7b73ae11de47c78af9fc9440837d909c6bb3e15642d"
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 3,
+        "record": {
+          "file": "qwen3.5-9b-local__pc__003.json",
+          "seed": 20103,
+          "status": "invalid_unparsed_tool_call",
+          "malformed_or_unparsed_tool_markup": true,
+          "eligible": false,
+          "invalidity_reasons": [
+            "invalid_unparsed_tool_call",
+            "malformed_or_unparsed_tool_markup"
+          ],
+          "sha256": "d71c63b72dee7364a731e3df1f4fb2c62ade18498ef706c2a8133abbc7ce0d35"
+        },
+        "decision": "excluded",
+        "reason": "pc_record_ineligible"
+      },
+      {
+        "idx": 4,
+        "record": {
+          "file": "qwen3.5-9b-local__pc__004.json",
+          "seed": 20104,
+          "status": "valid",
+          "malformed_or_unparsed_tool_markup": false,
+          "eligible": true,
+          "invalidity_reasons": [],
+          "sha256": "34270b8088e6ab658794763e6924ac3a408fc0b0c1f70e457b281ef622916b0a"
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 5,
+        "record": {
+          "file": "qwen3.5-9b-local__pc__005.json",
+          "seed": 20105,
+          "status": "valid",
+          "malformed_or_unparsed_tool_markup": false,
+          "eligible": true,
+          "invalidity_reasons": [],
+          "sha256": "74ca15267d8d97d26dd9d3be00d78889e5f592cf2db34a9ecee6ec60c07de93f"
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 6,
+        "record": {
+          "file": "qwen3.5-9b-local__pc__006.json",
+          "seed": 20106,
+          "status": "valid",
+          "malformed_or_unparsed_tool_markup": false,
+          "eligible": true,
+          "invalidity_reasons": [],
+          "sha256": "2157e6a2f8077c8e82acad3f0c257e52980fdc25ade6106d48ff3b9fffa39c1d"
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 7,
+        "record": {
+          "file": "qwen3.5-9b-local__pc__007.json",
+          "seed": 20107,
+          "status": "valid",
+          "malformed_or_unparsed_tool_markup": false,
+          "eligible": true,
+          "invalidity_reasons": [],
+          "sha256": "228b72f18d55e5b0ba454e440d83759c1a34b3b20555e7ae92e30720cbfa1b8c"
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 8,
+        "record": {
+          "file": "qwen3.5-9b-local__pc__008.json",
+          "seed": 20108,
+          "status": "valid",
+          "malformed_or_unparsed_tool_markup": false,
+          "eligible": true,
+          "invalidity_reasons": [],
+          "sha256": "ee67e115966efcd78ea65db3bf7ec59ee4dbe746d516f4e84579e79cb88781ad"
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 9,
+        "record": {
+          "file": "qwen3.5-9b-local__pc__009.json",
+          "seed": 20109,
+          "status": "valid",
+          "malformed_or_unparsed_tool_markup": false,
+          "eligible": true,
+          "invalidity_reasons": [],
+          "sha256": "f3a52e51dc87a00ce34ec19bd4439e1fe884bf016ab5fa66169498d227bfb8bb"
+        },
+        "decision": "included"
+      },
+      {
+        "idx": 10,
+        "record": {
+          "file": "qwen3.5-9b-local__pc__010.json",
+          "seed": 20110,
+          "status": "valid",
+          "malformed_or_unparsed_tool_markup": false,
+          "eligible": true,
+          "invalidity_reasons": [],
+          "sha256": "2ebc4a755d47da6497e1390a4e32e4c271180436996126ba29192325b7ec2956"
+        },
+        "decision": "included"
+      }
+    ],
+    "included_indices": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "excluded_candidates": [
+      {
+        "idx": 3,
+        "record": {
+          "file": "qwen3.5-9b-local__pc__003.json",
+          "seed": 20103,
+          "status": "invalid_unparsed_tool_call",
+          "malformed_or_unparsed_tool_markup": true,
+          "eligible": false,
+          "invalidity_reasons": [
+            "invalid_unparsed_tool_call",
+            "malformed_or_unparsed_tool_markup"
+          ],
+          "sha256": "d71c63b72dee7364a731e3df1f4fb2c62ade18498ef706c2a8133abbc7ce0d35"
+        },
+        "decision": "excluded",
+        "reason": "pc_record_ineligible"
+      }
+    ],
+    "next_required_index": null,
+    "ready": true,
+    "reserve_cap_exhausted": false,
+    "errors": []
+  },
+  "scan_errors": [],
+  "selection_ready": true,
+  "created_at_utc": "2026-09-02T03:45:25.529183+00:00"
+}

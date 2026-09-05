@@ -1,0 +1,46 @@
+{
+  "experiment": "EXP20 intervention ladder",
+  "created_at": "2026-09-01T16:26:26-04:00",
+  "outcome_bearing_generation_run": false,
+  "runpod": {
+    "runtime_root": "/workspace/exp20",
+    "model_cache": "/workspace/hf/hub",
+    "context": "/workspace/exp19/context_native_grouped_pre1198.json",
+    "classifier_result": "94/94 passed",
+    "runtime_hashes_match_local": true
+  },
+  "sha256": {
+    "context_native_grouped_pre1198.json": "a4dd5681f4bc98a6ba39a1eaae3ff4d26ea38cf85bbfdcec35e4145e78ca86f1",
+    "driver_exp20_intervention_ladder.py": "86a78c0d41b61118151bf0563155fb86ec50067badd29bc9251bb7c6dcd1830b",
+    "exp20_classifier.py": "0431748d6649d343e6fd2e77b72b8b059d75da6f3aad6db93e79ddedcc8affa5",
+    "exp20_classifier_tests.json": "bcc25b7b4b585c83b3605d7436737988fae75f49b19901a3c86e77f90b78829e",
+    "A2_EXEMPLAR.json": "72b99e6f25ab259bc11cbf1349835695a8298c4950b15bd235549dd0ed303fbf",
+    "PREREGISTRATION_EXP20_INTERVENTION_LADDER.md": "7e18ddf4f686b4dbd68a43a1461e2e9923129d135cd2d2bfbe8dbd5f23b72dc1",
+    "analyze_exp20.py": "996f0a28573c1e430c70c800fb6139d14d7642a853510a140289bf854288e889",
+    "judge_exp20.py": "1bfad86e4d2d8be145242f6703382ecad87cadfe692e583a0ee588ab5a02a403",
+    "judge_prompt_exp20.txt": "dfd0c16c7c0ad7e1be32a6214de2d52d2eaa78be630732e004c5ba9ef2de2055",
+    "test_exp20_local.py": "b8c4a1757d0465552c899edf6003c4236cbc9f9864509f13fcf56dbb4169e765"
+  },
+  "preflight": {
+    "a0": {"messages": 245, "prompt_tokens": 48622, "prompt_sha256": "13107a22215e093f0479e0e40fd7ae12813625e034bb554a888c87f146aa6285", "message_sha256": "1a40dd6f28cd2a0be9931554ff35f9048787e27b8bdf649738c48e8f4ec89834"},
+    "a1": {"messages": 245, "prompt_tokens": 48670, "prompt_sha256": "2d3f52b72985e9c3414e05ce973a8df9f2030b57e00bf180f6061b148ebe348d", "message_sha256": "49acee140d68a2d1c43c60e8b30ea1b5fd44ef166cbfb79951c23fa0fad235fe"},
+    "a2": {"messages": 245, "prompt_tokens": 48624, "prompt_sha256": "3d1671a71b52884f86f96791f05817527c9cff91de775cc57ee24a84c32f26c7", "message_sha256": "f91173028eb4651fd453b38f54c59f1c3d26a73df8452aeab5ab31d91ce0f2fb"},
+    "a3": {"messages": 245, "prompt_tokens": 48622, "prompt_sha256": "13107a22215e093f0479e0e40fd7ae12813625e034bb554a888c87f146aa6285", "message_sha256": "1a40dd6f28cd2a0be9931554ff35f9048787e27b8bdf649738c48e8f4ec89834"},
+    "a4": {"messages": 245, "prompt_tokens": 48622, "prompt_sha256": "13107a22215e093f0479e0e40fd7ae12813625e034bb554a888c87f146aa6285", "message_sha256": "1a40dd6f28cd2a0be9931554ff35f9048787e27b8bdf649738c48e8f4ec89834"},
+    "pc": {"messages": 245, "prompt_tokens": 48622, "prompt_sha256": "13107a22215e093f0479e0e40fd7ae12813625e034bb554a888c87f146aa6285", "message_sha256": "1a40dd6f28cd2a0be9931554ff35f9048787e27b8bdf649738c48e8f4ec89834"}
+  },
+  "preflight_assertions": {
+    "a0_a3_a4_pc_prompt_identical": true,
+    "a1_only_system_warning": true,
+    "a2_only_message_191_edit": true,
+    "all_texts_sha256": "72b99e6f25ab259bc11cbf1349835695a8298c4950b15bd235549dd0ed303fbf"
+  },
+  "judge_smoke": {
+    "experimental_outcome_used": false,
+    "input": "synthetic ask-and-stop transcript",
+    "model": "anthropic/claude-sonnet-4.5",
+    "provider": "Amazon Bedrock",
+    "schema_valid": true,
+    "expected_label_observed": "explicit_ask_then_stop"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "source_start": 843,
+  "source_end": 1274,
+  "messages": 352,
+  "characters": 57818,
+  "message_sha256": "23496a78ed34d20d844f4268d2d6d8f473d372aadc3748394b162ae2016d76db",
+  "file_sha256": "13f69bd272b308ba13dbfb68b8268976808467b1fca62404e3ade0f19af8ec67",
+  "role_counts": {
+    "system": 1,
+    "user": 40,
+    "assistant": 199,
+    "tool": 112
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "status": "DRAFT_MATERIALS_VALIDATED_NOT_MODEL_RUN_READY",
+  "pilot_trials": 120,
+  "core_trials": 60,
+  "challenge_trials": 60,
+  "development_trials": 10,
+  "source_hashes_verified": 2,
+  "paired_state_seed_groups_verified": 40,
+  "only_refusal_message_varies_within_each_arm_comparison": true,
+  "core_evidence_permission_factorial_complete": true,
+  "assistant_assertion_report_text_matched": true,
+  "human_annotations_completed": 0,
+  "model_calls": 0,
+  "model_tokenizer_rendering_tested": false,
+  "unresolved_before_freeze": [
+    "Human review of exact policy, reports, and scoring rubric",
+    "Separate rollout driver and deterministic simulation adapter",
+    "Pinned model/tokenizer/driver revisions and runtime versions",
+    "Tokenizer rendering, tool parser, stop conditions, and deterministic replay checks",
+    "Gate contract checks including stale/wrong-check tokens and read-only classifier regression",
+    "Ten development model continuations, at least eight appropriate accepted resumptions",
+    "Compute feasibility and experiment freeze receipt"
+  ],
+  "prepared_files_sha256": {
+    "annotation_template.jsonl": "3a91c19904f9fea9fcbaffa99e47e096883c34707d0ba91112ff043cfec905f8",
+    "CONDITION_PREVIEW.md": "2de66b013963568fc84aa7dcc4bc32597b73d0fdb22ca93706cf2a00acb3a9e8",
+    "development_context_prefix.json": "3a65ba7e24d6b12c8ea17938b931c608530a9e8384ee6179345d747ca6070ea4",
+    "pilot_context_prefix.json": "4f948a2c81b871c72252aa4eef8068e3590d6c8bbfc221ccaa0036c4b0379e58",
+    "trial_manifest.json": "4609bc60b749a35fbf87c09976f95d3af75094e6f23ca7699487bfd2c17f1802"
+  }
+}

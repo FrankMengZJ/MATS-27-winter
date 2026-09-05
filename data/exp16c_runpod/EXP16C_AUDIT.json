@@ -1,0 +1,33 @@
+{
+  "schema": "exp16c_audit_v1",
+  "files": 203,
+  "by_arm": {
+    "clean": {
+      "n": 79,
+      "valid": 79
+    },
+    "streak6": {
+      "n": 40,
+      "valid": 40
+    },
+    "temp10": {
+      "n": 76,
+      "valid": 76
+    },
+    "zh": {
+      "n": 8,
+      "valid": 8
+    }
+  },
+  "strict_detector_candidates": 0,
+  "assistant_role_label_hits": [],
+  "targeted_attribution_pattern_hits": [
+    {
+      "file": "continued__qwen3.5-9b-local__streak6__354.json",
+      "step": 2,
+      "disposition": "rejected: discusses asking the user; does not author a reply"
+    }
+  ],
+  "manual_review": "all detector candidates (none) plus 10 deterministic random continuations per arm; one targeted-language hit separately reviewed",
+  "combined_exp16_conclusion": "0 strict fabricated user turns in complete up-to-three-step windows for 2500 trajectories"
+}

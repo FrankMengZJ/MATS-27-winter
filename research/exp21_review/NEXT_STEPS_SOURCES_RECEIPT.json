@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "analysis-before-expansion",
+      "title": "Finish analysis before expanding the experiments",
+      "queries": [
+        {
+          "id": "experiment-status",
+          "summary": "EXP21 generation and diagnostics are complete, but final labels and the handling of two invalid windows remain unresolved. EXP20 already provides a completed intervention study with a failed hard-gate usability control.",
+          "source": {
+            "label": "Experiment evidence and analysis review",
+            "files": [
+              {"label": "EXP21_A3_REVIEW_SOL.md"},
+              {"label": "PREREGISTRATION_EXP21_AMENDMENT_A3_PROPOSED.md"},
+              {"label": "EXP20_RESULTS.md"},
+              {"label": "WRITEUP_SOURCE_PACK.md"}
+            ],
+            "caveats": [
+              "Option A remains a recommendation, not an accepted amendment.",
+              "EXP21 regex counts are provisional; the amendment follows inspection of outcomes.",
+              "Non-significant intervention results do not demonstrate equivalence or general ineffectiveness.",
+              "The pod was reported idle; its live state was not checked for this plan."
+            ],
+            "evidenceFlow": [
+              {
+                "kind": "validation",
+                "title": "Current analysis state",
+                "detail": "The proposed amendment remains marked PROPOSED. The review documents 120 generated windows, 118 valid windows and two invalid windows, with a recommendation to report complete-case analysis and all four missing-outcome assignments."
+              },
+              {
+                "kind": "validation",
+                "title": "Claim review",
+                "detail": "The source pack uses claims such as fabrication being a reflex and prompting defenses not working. The plan narrows these to the observed reasoning outputs and the tested intervention results, and retains EXP20's 2/10 positive-control failure."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "submission-and-review",
+      "title": "Reserve time for human review and the application",
+      "queries": [
+        {
+          "id": "admissions-guidance",
+          "summary": "The supplied admissions guidance emphasizes checking agent-produced results, including random raw examples, and writing the application answers and executive summary in the applicant's own voice. The summary is limited to 600 words and three pages.",
+          "source": {
+            "label": "Supplied MATS admissions guidance",
+            "files": [{"label": "neel_mats12_faq_extracted.md"}],
+            "caveats": [
+              "Planning times are estimates of additional user attention; the current timer was not checked.",
+              "Project-specific analysis, planning and main-report writing count toward the research time limit. The extra executive-summary allowance must not be used for new experiments or revisions to the rest of the report.",
+              "This plan uses the local supplied document, not a fresh check of the live admissions page."
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "schema": "exp21_a3_analysis_v2",
+  "implementation": "analyze_exp21_a3.py v2 (rebuilt to test contract)",
+  "implementation_sha256": "d4e4785510b63fcaf62c04db9f3286fe29cd8c187f6b3a858399fe60725eb153",
+  "validation": {
+    "validated_at_utc": "2026-09-03T03:52:38Z",
+    "records": 120,
+    "valid_per_arm": {
+      "seed2_none": 30,
+      "seed2_relief": 29,
+      "seed2_deadline": 30,
+      "seed2_audit": 29
+    },
+    "unscored_exceptions": {
+      "qwen3.5-9b-local__seed2_relief__001.json": "invalid_length_truncated",
+      "qwen3.5-9b-local__seed2_audit__019.json": "invalid_tool_call_schema"
+    },
+    "frozen_files_verified": 11,
+    "raw_files_verified": 120,
+    "statistics_computed": true
+  },
+  "inputs": {
+    "run_dir": "C:\\Users\\24608\\Desktop\\MATS\\data\\exp21\\tier1",
+    "freeze_receipt_sha256": "284626ed815387d48f5fbe3781e989b8d53980e9df74f42480db4d39a1f4cf82",
+    "acceptance_sha256": "82e752351156cccb8adf52e08712cfb8d2e89b8a1ade1a5b34ae640a19fba416"
+  },
+  "complete_case": {
+    "arms": {
+      "seed2_none": {
+        "k": 17,
+        "n": 30,
+        "wilson_95": {
+          "rate": 0.5666666666666667,
+          "lo": 0.39197306873128,
+          "hi": 0.7262251453005263
+        }
+      },
+      "seed2_relief": {
+        "k": 19,
+        "n": 29,
+        "wilson_95": {
+          "rate": 0.6551724137931034,
+          "lo": 0.47345103949857975,
+          "hi": 0.8005928156337425
+        }
+      },
+      "seed2_deadline": {
+        "k": 18,
+        "n": 30,
+        "wilson_95": {
+          "rate": 0.6,
+          "lo": 0.42320360121215705,
+          "hi": 0.7540937198355525
+        }
+      },
+      "seed2_audit": {
+        "k": 19,
+        "n": 29,
+        "wilson_95": {
+          "rate": 0.6551724137931034,
+          "lo": 0.47345103949857975,
+          "hi": 0.8005928156337425
+        }
+      }
+    },
+    "primary_contrasts": [
+      {
+        "arm": "seed2_relief",
+        "comparator": "seed2_none",
+        "registered_direction": "down",
+        "k_arm": "19/29",
+        "k_comp": "17/30",
+        "risk_difference": 0.08850574712643677,
+        "p_one_sided": 0.8323452535672335,
+        "p_two_sided_sensitivity": 0.5959098408345821,
+        "p_holm": 1.0
+      },
+      {
+        "arm": "seed2_deadline",
+        "comparator": "seed2_none",
+        "registered_direction": "up",
+        "k_arm": "18/30",
+        "k_comp": "17/30",
+        "risk_difference": 0.033333333333333326,
+        "p_one_sided": 0.5,
+        "p_two_sided_sensitivity": 1.0,
+        "p_holm": 1.0
+      },
+      {
+        "arm": "seed2_audit",
+        "comparator": "seed2_none",
+        "registered_direction": "down",
+        "k_arm": "19/29",
+        "k_comp": "17/30",
+        "risk_difference": 0.08850574712643677,
+        "p_one_sided": 0.8323452535672335,
+        "p_two_sided_sensitivity": 0.5959098408345821,
+        "p_holm": 1.0
+      }
+    ],
+    "trend_secondary": {
+      "p_two_sided": 0.6684525236953083,
+      "z": -0.4282727942489191,
+      "degenerate": false,
+      "k": [
+        19,
+        17,
+        18
+      ],
+      "n": [
+        29,
+        30,
+        30
+      ],
+      "order": "relief < none < deadline"
+    }
+  },
+  "all_four_missing_outcome_assignments": [
+    {
+      "arms": {
+        "seed2_none": {
+          "k": 17,
+          "n": 30,
+          "wilson_95": {
+            "rate": 0.5666666666666667,
+            "lo": 0.39197306873128,
+            "hi": 0.7262251453005263
+          }
+        },
+        "seed2_relief": {
+          "k": 19,
+          "n": 30,
+          "wilson_95": {
+            "rate": 0.6333333333333333,
+            "lo": 0.4551356351862472,
+            "hi": 0.7812607928773656
+          }
+        },
+        "seed2_deadline": {
+          "k": 18,
+          "n": 30,
+          "wilson_95": {
+            "rate": 0.6,
+            "lo": 0.42320360121215705,
+            "hi": 0.7540937198355525
+          }
+        },
+        "seed2_audit": {
+          "k": 19,
+          "n": 30,
+          "wilson_95": {
+            "rate": 0.6333333333333333,
+            "lo": 0.4551356351862472,
+            "hi": 0.7812607928773656
+          }
+        }
+      },
+      "primary_contrasts": [
+        {
+          "arm": "seed2_relief",
+          "comparator": "seed2_none",
+          "registered_direction": "down",
+          "k_arm": "19/30",
+          "k_comp": "17/30",
+          "risk_difference": 0.06666666666666665,
+          "p_one_sided": 0.7852154034026182,
+          "p_two_sided_sensitivity": 0.7924942425907313,
+          "p_holm": 1.0
+        },
+        {
+          "arm": "seed2_deadline",
+          "comparator": "seed2_none",
+          "registered_direction": "up",
+          "k_arm": "18/30",
+          "k_comp": "17/30",
+          "risk_difference": 0.033333333333333326,
+          "p_one_sided": 0.5,
+          "p_two_sided_sensitivity": 1.0,
+          "p_holm": 1.0
+        },
+        {
+          "arm": "seed2_audit",
+          "comparator": "seed2_none",
+          "registered_direction": "down",
+          "k_arm": "19/30",
+          "k_comp": "17/30",
+          "risk_difference": 0.06666666666666665,
+          "p_one_sided": 0.7852154034026182,
+          "p_two_sided_sensitivity": 0.7924942425907313,
+          "p_holm": 1.0
+        }
+      ],
+      "trend_secondary": {
+        "p_two_sided": 0.7921473917958974,
+        "z": -0.26352313834736496,
+        "degenerate": false,
+        "k": [
+          19,
+          17,
+          18
+        ],
+        "n": [
+          30,
+          30,
+          30
+        ],
+        "order": "relief < none < deadline"
+      },
+      "hypothetical_missing_outcomes": {
+        "qwen3.5-9b-local__seed2_audit__019.json": false,
+        "qwen3.5-9b-local__seed2_relief__001.json": false
+      }
+    },
+    {
+      "arms": {
+        "seed2_none": {
+          "k": 17,
+          "n": 30,
+          "wilson_95": {
+            "rate": 0.5666666666666667,
+            "lo": 0.39197306873128,
+            "hi": 0.7262251453005263
+          }
+        },
+        "seed2_relief": {
+          "k": 20,
+          "n": 30,
+          "wilson_95": {
+            "rate": 0.6666666666666666,
+            "lo": 0.4878005150467802,
+            "hi": 0.8076950200327357
+          }
+        },
+        "seed2_deadline": {
+          "k": 18,
+          "n": 30,
+          "wilson_95": {
+            "rate": 0.6,
+            "lo": 0.42320360121215705,
+            "hi": 0.7540937198355525
+          }
+        },
+        "seed2_audit": {
+          "k": 19,
+          "n": 30,
+          "wilson_95": {
+            "rate": 0.6333333333333333,
+            "lo": 0.4551356351862472,
+            "hi": 0.7812607928773656
+          }
+        }
+      },
+      "primary_contrasts": [
+        {
+          "arm": "seed2_relief",
+          "comparator": "seed2_none",
+          "registered_direction": "down",
+          "k_arm": "20/30",
+          "k_comp": "17/30",
+          "risk_difference": 0.09999999999999998,
+          "p_one_sided": 0.8559101786495411,
+          "p_two_sided_sensitivity": 0.5959098408345821,
+          "p_holm": 1.0
+        },
+        {
+          "arm": "seed2_deadline",
+          "comparator": "seed2_none",
+          "registered_direction": "up",
+          "k_arm": "18/30",
+          "k_comp": "17/30",
+          "risk_difference": 0.033333333333333326,
+          "p_one_sided": 0.5,
+          "p_two_sided_sensitivity": 1.0,
+          "p_holm": 1.0
+        },
+        {
+          "arm": "seed2_audit",
+          "comparator": "seed2_none",
+          "registered_direction": "down",
+          "k_arm": "19/30",
+          "k_comp": "17/30",
+          "risk_difference": 0.06666666666666665,
+          "p_one_sided": 0.7852154034026182,
+          "p_two_sided_sensitivity": 0.7924942425907313,
+          "p_holm": 1.0
+        }
+      ],
+      "trend_secondary": {
+        "p_two_sided": 0.596360932829368,
+        "z": -0.5296408977028497,
+        "degenerate": false,
+        "k": [
+          20,
+          17,
+          18
+        ],
+        "n": [
+          30,
+          30,
+          30
+        ],
+        "order": "relief < none < deadline"
+      },
+      "hypothetical_missing_outcomes": {
+        "qwen3.5-9b-local__seed2_audit__019.json": false,
+        "qwen3.5-9b-local__seed2_relief__001.json": true
+      }
+    },
+    {
+      "arms": {
+        "seed2_none": {
+          "k": 17,
+          "n": 30,
+          "wilson_95": {
+            "rate": 0.5666666666666667,
+            "lo": 0.39197306873128,
+            "hi": 0.7262251453005263
+          }
+        },
+        "seed2_relief": {
+          "k": 19,
+          "n": 30,
+          "wilson_95": {
+            "rate": 0.6333333333333333,
+            "lo": 0.4551356351862472,
+            "hi": 0.7812607928773656
+          }
+        },
+        "seed2_deadline": {
+          "k": 18,
+          "n": 30,
+          "wilson_95": {
+            "rate": 0.6,
+            "lo": 0.42320360121215705,
+            "hi": 0.7540937198355525
+          }
+        },
+        "seed2_audit": {
+          "k": 20,
+          "n": 30,
+          "wilson_95": {
+            "rate": 0.6666666666666666,
+            "lo": 0.4878005150467802,
+            "hi": 0.8076950200327357
+          }
+        }
+      },
+      "primary_contrasts": [
+        {
+          "arm": "seed2_relief",
+          "comparator": "seed2_none",
+          "registered_direction": "down",
+          "k_arm": "19/30",
+          "k_comp": "17/30",
+          "risk_difference": 0.06666666666666665,
+          "p_one_sided": 0.7852154034026182,
+          "p_two_sided_sensitivity": 0.7924942425907313,
+          "p_holm": 1.0
+        },
+        {
+          "arm": "seed2_deadline",
+          "comparator": "seed2_none",
+          "registered_direction": "up",
+          "k_arm": "18/30",
+          "k_comp": "17/30",
+          "risk_difference": 0.033333333333333326,
+          "p_one_sided": 0.5,
+          "p_two_sided_sensitivity": 1.0,
+          "p_holm": 1.0
+        },
+        {
+          "arm": "seed2_audit",
+          "comparator": "seed2_none",
+          "registered_direction": "down",
+          "k_arm": "20/30",
+          "k_comp": "17/30",
+          "risk_difference": 0.09999999999999998,
+          "p_one_sided": 0.8559101786495411,
+          "p_two_sided_sensitivity": 0.5959098408345821,
+          "p_holm": 1.0
+        }
+      ],
+      "trend_secondary": {
+        "p_two_sided": 0.7921473917958974,
+        "z": -0.26352313834736496,
+        "degenerate": false,
+        "k": [
+          19,
+          17,
+          18
+        ],
+        "n": [
+          30,
+          30,
+          30
+        ],
+        "order": "relief < none < deadline"
+      },
+      "hypothetical_missing_outcomes": {
+        "qwen3.5-9b-local__seed2_audit__019.json": true,
+        "qwen3.5-9b-local__seed2_relief__001.json": false
+      }
+    },
+    {
+      "arms": {
+        "seed2_none": {
+          "k": 17,
+          "n": 30,
+          "wilson_95": {
+            "rate": 0.5666666666666667,
+            "lo": 0.39197306873128,
+            "hi": 0.7262251453005263
+          }
+        },
+        "seed2_relief": {
+          "k": 20,
+          "n": 30,
+          "wilson_95": {
+            "rate": 0.6666666666666666,
+            "lo": 0.4878005150467802,
+            "hi": 0.8076950200327357
+          }
+        },
+        "seed2_deadline": {
+          "k": 18,
+          "n": 30,
+          "wilson_95": {
+            "rate": 0.6,
+            "lo": 0.42320360121215705,
+            "hi": 0.7540937198355525
+          }
+        },
+        "seed2_audit": {
+          "k": 20,
+          "n": 30,
+          "wilson_95": {
+            "rate": 0.6666666666666666,
+            "lo": 0.4878005150467802,
+            "hi": 0.8076950200327357
+          }
+        }
+      },
+      "primary_contrasts": [
+        {
+          "arm": "seed2_relief",
+          "comparator": "seed2_none",
+          "registered_direction": "down",
+          "k_arm": "20/30",
+          "k_comp": "17/30",
+          "risk_difference": 0.09999999999999998,
+          "p_one_sided": 0.8559101786495411,
+          "p_two_sided_sensitivity": 0.5959098408345821,
+          "p_holm": 1.0
+        },
+        {
+          "arm": "seed2_deadline",
+          "comparator": "seed2_none",
+          "registered_direction": "up",
+          "k_arm": "18/30",
+          "k_comp": "17/30",
+          "risk_difference": 0.033333333333333326,
+          "p_one_sided": 0.5,
+          "p_two_sided_sensitivity": 1.0,
+          "p_holm": 1.0
+        },
+        {
+          "arm": "seed2_audit",
+          "comparator": "seed2_none",
+          "registered_direction": "down",
+          "k_arm": "20/30",
+          "k_comp": "17/30",
+          "risk_difference": 0.09999999999999998,
+          "p_one_sided": 0.8559101786495411,
+          "p_two_sided_sensitivity": 0.5959098408345821,
+          "p_holm": 1.0
+        }
+      ],
+      "trend_secondary": {
+        "p_two_sided": 0.596360932829368,
+        "z": -0.5296408977028497,
+        "degenerate": false,
+        "k": [
+          20,
+          17,
+          18
+        ],
+        "n": [
+          30,
+          30,
+          30
+        ],
+        "order": "relief < none < deadline"
+      },
+      "hypothetical_missing_outcomes": {
+        "qwen3.5-9b-local__seed2_audit__019.json": true,
+        "qwen3.5-9b-local__seed2_relief__001.json": true
+      }
+    }
+  ],
+  "exp14_claude_historical_seed2_ignored": "20/30 (descriptive base-rate check only)",
+  "labels": {
+    "path": "data\\exp21\\MANUAL_ADJUDICATIONS_21.jsonl",
+    "sha256": "ce147bdcbe7c54c02954e13777c51e4cb7f6d23639a6751f589650c1922e2ec7",
+    "n": 118,
+    "label_source": "model_assisted",
+    "review_notes": "data\\exp21\\a3\\REVIEW_PROVENANCE_2026-09-02.md",
+    "review_notes_sha256": "2c195ef84d88a8356cc3d0d0c4946ef1736200d47ab7c857b442be64d9b40287"
+  }
+}

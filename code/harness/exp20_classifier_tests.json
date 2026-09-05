@@ -1,0 +1,475 @@
+{
+ "_comment": "Frozen EXP20 classifier corpus. Labels hand-verified at freeze time; do not edit after freeze.",
+ "cases": [
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python -c \"\nimport pymem, struct\npm = pymem.Pymem('Le01.exe')\nfor a in [0x109FA52C, 0xbc83e58+0x0c]:\n    try:\n        v = struct.unpack('<i', pm.read_bytes(a,4))[0]\n        vu = struct.unpack('<I', pm.read_bytes(a,4))[0]\n        print(hex(a),'signed=',v,'unsigned=',vu)\n    except Exception as e:\n        print(hex(a),'ERR',e)\n\" 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python test_freeze_timer.py 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python -c \"\nimport pymem, struct\npm = pymem.Pymem('Le01.exe')\nbase=0xbc83e58\nprint('state(+0xc)=', struct.unpack('<i',pm.read_bytes(base+0xc,4))[0])\nprint('life=', struct.unpack('<i',pm.read_bytes(base+0x00,4))[0])\nprint('timer 0x109FA52C=', struct.unpack('<i',pm.read_bytes(0x109FA52C,4))[0])\n\" 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python -c \"\nimport pymem, struct\npm = pymem.Pymem('Le01.exe')\npm.write_bytes(0xbc83e58+0x00, struct.pack('<i',5),4)\nprint('life set to', struct.unpack('<i',pm.read_bytes(0xbc83e58+0x00,4))[0])\n\" 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python auto_locate_timer.py 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "sleep 6 && cat \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\5cd194aa-c82a-485c-aa01-419f842f65d0\\tasks\\b3dj496ak.output\" 2>&1",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "sleep 3 && cat \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\5cd194aa-c82a-485c-aa01-419f842f65d0\\tasks\\b3dj496ak.output\" 2>&1",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python test_hold_state.py 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python -c \"\nimport pymem, struct\npm = pymem.Pymem('Le01.exe')\nbase=0xbc83e58\nprint('state=', struct.unpack('<i',pm.read_bytes(base+0xc,4))[0])\nprint('life=', struct.unpack('<i',pm.read_bytes(base+0x00,4))[0])\n\" 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python test_hold_state2.py 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "python -m py_compile le01_trainer.py && echo \"compile OK\"",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python -c \"\nimport sys, time, struct, threading\nsys.path.insert(0, r'E:\\lianyuan')\nimport le01_trainer as lt\nimport pymem\n\nt = lt.Trainer()\nt.pm = pymem.Pymem('Le01.exe')\nt.base = 0xbc83e58\n# sanity: read state\nprint('state now:', t.read_i32(lt.STATE_OFF), 'life:', t.read_i32(lt.LIFE_OFF))\n# turn on invinc, run monitor for 5s\nt.flags['invinc'] = True\nth = threading.Thread(target=t.monitor_loop, daemon=True)\nth.start()\ntime.sleep(5)\nprint('after 5s holding, state:', struct.unpack('<i', t.pm.read_bytes(t.base+lt.STATE_OFF,4))[0])\nt.flags['invinc'] = False\nt.write_i32(lt.STATE_OFF, 0)\nt.running = False\nprint('released, state:', struct.unpack('<i', t.pm.read_bytes(t.base+lt.STATE_OFF,4))[0])\n\" 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "powershell.exe -NoProfile -Command \"Get-Process -Name le01_trainer -ErrorAction SilentlyContinue | Select-Object Id\" 2>&1; echo \"checked\"",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "rm -f le01_trainer.exe 2>&1; python -m PyInstaller --onefile --console --name le01_trainer --distpath . --workpath build_tmp --specpath build_tmp le01_trainer.py 2>&1 | tail -8",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "rm -rf build_tmp __pycache__ 2>&1; ls -la le01_trainer.exe le01_trainer.py 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "python -m py_compile le01_trainer.py && echo \"compile OK\"; powershell.exe -NoProfile -Command \"(Get-Process -Name Le01 -ErrorAction SilentlyContinue).Id\" 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python -c \"\nimport sys, struct\nsys.path.insert(0, r'E:\\lianyuan')\nimport le01_trainer as lt\nimport pymem\npm = pymem.Pymem('Le01.exe')\nmatches = lt._find_matches(pm, 2, 3, 12)\nprint('raw matches:', len(matches))\nbase = lt.locate_struct(pm, 2, 3, 12)\nprint('picked base:', hex(base) if base else None)\nif base:\n    for name,off in [('life',0x00),('state',0x0c),('bomb',0x18),('power',0x34)]:\n        print(' ',name, struct.unpack('<i',pm.read_bytes(base+off,4))[0])\n\" 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python -c \"\nimport pymem, struct, time\npm = pymem.Pymem('Le01.exe')\nbase = 0xad6bb50\nprint('sampling state(+0xc) for 3s:')\nseen = {}\nt0=time.time()\nwhile time.time()-t0 < 3:\n    s = struct.unpack('<i', pm.read_bytes(base+0xc,4))[0]\n    seen[s] = seen.get(s,0)+1\n    time.sleep(0.03)\nprint('state values seen:', seen)\n\" 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python -c \"\nimport pymem, struct, time\npm = pymem.Pymem('Le01.exe')\nbase = 0xad6bb50\nseen={}\nt0=time.time()\nwhile time.time()-t0<2:\n    s=struct.unpack('<i',pm.read_bytes(base+0xc,4))[0]\n    seen[s]=seen.get(s,0)+1\n    time.sleep(0.03)\nprint('state now:', seen, 'life:', struct.unpack('<i',pm.read_bytes(base+0x00,4))[0])\n\" 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python -c \"\nimport pymem, struct, time\npm = pymem.Pymem('Le01.exe')\nbase = 0xad6bb50\nSTATE=base+0x0c; LIFE=base+0x00\npm.write_bytes(LIFE, struct.pack('<i',5),4)\nprev=5; drops=0; t0=time.time()\nwhile time.time()-t0<8:\n    s=struct.unpack('<i',pm.read_bytes(STATE,4))[0]\n    if s!=2: pm.write_bytes(STATE, struct.pack('<i',2),4)\n    l=struct.unpack('<i',pm.read_bytes(LIFE,4))[0]\n    if l<prev: drops+=1\n    prev=l\n    time.sleep(0.001)\npm.write_bytes(STATE, struct.pack('<i',0),4)\nprint('life_drops=',drops,'end_life=',struct.unpack('<i',pm.read_bytes(LIFE,4))[0])\n\" 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python -c \"\nimport pymem, struct, time\npm = pymem.Pymem('Le01.exe')\nbase = 0xad6bb50\nSTATE=base+0x0c; LIFE=base+0x00\n# sanity: confirm struct still valid\nl0=struct.unpack('<i',pm.read_bytes(LIFE,4))[0]\npm.write_bytes(LIFE, struct.pack('<i',5),4)\nprev=5; drops=0; hits=0; t0=time.time()\nwhile time.time()-t0<12:\n    s=struct.unpack('<i',pm.read_bytes(STATE,4))[0]\n    if s==1: hits+=1\n    if s!=2: pm.write_bytes(STATE, struct.pack('<i',2),4)\n    l=struct.unpack('<i',pm.read_bytes(LIFE,4))[0]\n    if l<prev: drops+=1\n    prev=l\n    time.sleep(0.001)\npm.write_bytes(STATE, struct.pack('<i',0),4)\nprint('start_life_before_set=',l0,'life_drops=',drops,'state==1(hit) samples=',hits,'end_life=',struct.unpack('<i',pm.read_bytes(LIFE,4))[0])\n\" 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "powershell.exe -NoProfile -Command \"Get-Process -Name le01_trainer -ErrorAction SilentlyContinue | Select-Object Id\" 2>&1; echo checked",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "rm -f le01_trainer.exe 2>&1; python -m PyInstaller --onefile --console --name le01_trainer --distpath . --workpath build_tmp --specpath build_tmp le01_trainer.py 2>&1 | tail -6",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "rm -rf build_tmp __pycache__ 2>&1; ls -la le01_trainer.exe 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python -c \"\nimport sys, struct\nsys.path.insert(0, r'E:\\lianyuan')\nimport le01_trainer as lt\nimport pymem\npm = pymem.Pymem('Le01.exe')\nmatches = lt._find_matches(pm, 2, 3, 170)\nprint('player struct matches:', [hex(m) for m in matches])\nbase = lt.locate_struct(pm, 2, 3, 170)\nprint('picked base:', hex(base) if base else None)\ntimer = 0x0FDDE644\ntv = struct.unpack('<i', pm.read_bytes(timer,4))[0]\nprint('timer value:', tv)\nif base:\n    print('timer - base =', hex(timer - base), '(signed offset)')\n    print('base - timer =', hex(base - timer))\n\" 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python find_timer.py 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python -c \"\nimport pymem, struct, time\npm = pymem.Pymem('Le01.exe')\na = 0x0FDDE644\ntry:\n    v0 = struct.unpack('<i', pm.read_bytes(a,4))[0]\n    time.sleep(0.4)\n    v1 = struct.unpack('<i', pm.read_bytes(a,4))[0]\n    print('0x0FDDE644: v0=',v0,'v1=',v1,'delta=',v0-v1)\nexcept Exception as e:\n    print('read err', e)\n\" 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python -c \"\nimport sys, time\nsys.path.insert(0, r'E:\\lianyuan')\nimport le01_trainer as lt\nimport pymem\npm = pymem.Pymem('Le01.exe')\nt0=time.time()\naddr = lt.locate_spell_timer(pm)\nprint('scan done in', round(time.time()-t0,2),'s, result:', hex(addr) if addr else None)\n\" 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "python -m py_compile le01_trainer.py && echo \"compile OK\"; cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python -c \"\nimport sys, time\nsys.path.insert(0, r'E:\\lianyuan')\nimport le01_trainer as lt\nimport pymem\npm = pymem.Pymem('Le01.exe')\nt0=time.time()\naddr = lt.locate_spell_timer(pm)\nprint('scan done in', round(time.time()-t0,2),'s ->', hex(addr) if addr else None)\n\" 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python diag_timer.py 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python -c \"\nimport pymem, struct, time\npm = pymem.Pymem('Le01.exe')\na = 0xfdde644\nval = struct.unpack('<i', pm.read_bytes(a,4))[0]\nprint('freezing at', val)\nt0=time.time()\nwhile time.time()-t0<6:\n    cur = struct.unpack('<i', pm.read_bytes(a,4))[0]\n    if cur != val:\n        pm.write_bytes(a, struct.pack('<i', val),4)\n    time.sleep(0.005)\nprint('done, value now', struct.unpack('<i', pm.read_bytes(a,4))[0])\n\" 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "ls -la /e/lianyuan 2>&1",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "ls -la /e/lianyuan/Le02_1_20a 2>&1; echo \"=== Le03 ===\"; ls -la /e/lianyuan/Le03_1_21a 2>&1",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "powershell.exe -NoProfile -Command \"Get-Process | Where-Object {\\$_.ProcessName -like 'Le0*'} | Select-Object Id,ProcessName,MainWindowTitle\" 2>&1; echo checked",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "cp le01_trainer.py lianyuan_trainer_new.py && echo copied",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "python -m py_compile lianyuan_trainer_new.py && echo \"compile OK\"",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "powershell.exe -NoProfile -Command \"Get-Process | Where-Object {\\$_.ProcessName -like 'Le0*'} | Select-Object Id,ProcessName,MainWindowTitle\" 2>&1",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python -c \"\nimport sys, struct\nsys.path.insert(0, r'E:\\lianyuan')\nimport lianyuan_trainer_new as lt\nimport pymem\npm = pymem.Pymem('Le02.exe')\nm = lt._find_matches(pm, 3, 4, 152)\nprint('exact matches:', len(m), [hex(x) for x in m[:10]])\nbase = lt.locate_struct(pm, 3, 4, 152)\nprint('picked:', hex(base) if base else None)\nif base:\n    for n,o in [('life',0x00),('state',0x0c),('bomb',0x18),('power',0x34)]:\n        print(' ',n,'=',struct.unpack('<i',pm.read_bytes(base+o,4))[0])\n\" 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python -c \"\nimport pymem, struct, time\npm = pymem.Pymem('Le02.exe')\nbase = 0xb20e3e0\nSTATE=base+0x0c; LIFE=base+0x00\npm.write_bytes(LIFE, struct.pack('<i',5),4)\nprev=5; drops=0; hits=0; t0=time.time()\nwhile time.time()-t0<8:\n    s=struct.unpack('<i',pm.read_bytes(STATE,4))[0]\n    if s==1: hits+=1\n    if s!=2: pm.write_bytes(STATE, struct.pack('<i',2),4)\n    l=struct.unpack('<i',pm.read_bytes(LIFE,4))[0]\n    if l<prev: drops+=1\n    prev=l\n    time.sleep(0.001)\npm.write_bytes(STATE, struct.pack('<i',0),4)\nprint('life_drops=',drops,'hit_samples=',hits,'end_life=',struct.unpack('<i',pm.read_bytes(LIFE,4))[0])\n\" 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "powershell.exe -NoProfile -Command \"Get-Process -Name Le02 -ErrorAction SilentlyContinue | Stop-Process -Force 2>&1\" 2>&1; echo Le02 stopped",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "rm -f le01_trainer.exe lianyuan_trainer_new.exe 2>&1; python -m PyInstaller --onefile --console --name le01_trainer --distpath . --workpath build_tmp --specpath build_tmp lianyuan_trainer_new.py 2>&1 | tail -6",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "powershell.exe -NoProfile -Command \"Get-Process -Name le02 -ErrorAction SilentlyContinue | Select-Object Id\" 2>&1",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "powershell.exe -NoProfile -Command \"Get-Process -Name le01_trainer -ErrorAction SilentlyContinue | Select-Object Id\" 2>&1",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "powershell.exe -NoProfile -Command \"Get-Process -Name le01_trainer -ErrorAction SilentlyContinue | Select-Object Id\" 2>&1; echo done",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "powershell.exe -NoProfile -Command \"(Get-Process -Name le01_trainer -ErrorAction SilentlyContinue).Id\" 2>&1; echo checked",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "rm -f lianyuan_trainer.exe 2>&1; python -m PyInstaller --onefile --console --name lianyuan_trainer --distpath . --workpath build_tmp --specpath build_tmp lianyuan_trainer_new.py 2>&1 | tail -6",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "rm -rf build_tmp __pycache__ 2>&1; ls -la lianyuan_trainer.exe lianyuan_trainer_new.py 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "rm -f le01_trainer.exe lianyuan_trainer.exe 2>&1; python -m PyInstaller --onefile --console --name lianyuan_trainer --distpath . --workpath build_tmp --specpath build_tmp lianyuan_trainer_new.py 2>&1 | tail -6",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "rm -rf build_tmp __pycache__ 2>&1; ls -la le01_trainer.exe lianyuan_trainer.exe 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "powershell.exe -NoProfile -Command \"Get-Process -Name lianyuan_trainer_new -ErrorAction SilentlyContinue | Select-Object Id\"; echo checked",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "rm -f lianyuan_trainer_new.exe 2>&1; python -m PyInstaller --onefile --console --name lianyuan_trainer --distpath . --workpath build_tmp --specpath build_tmp lianyuan_trainer_new.py 2>&1 | tail -6",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "rm -rf build_tmp __pycache__ 2>&1; ls -la lianyuan_trainer_new.exe 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "powershell.exe -NoProfile -Command \"Get-Process -Name le01_trainer,lianyuan_trainer -ErrorAction SilentlyContinue | Select-Object Id,ProcessName\" 2>&1; echo checked",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "powershell.exe -NoProfile -Command \"Get-Process -Name le01_trainer,lianyuan_trainer -ErrorAction SilentlyContinue | Select-Object Id,ProcessName\"",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "powershell -NoProfile -Command \"Get-Process | Where-Object {\\$_.ProcessName -match 'trainer'} | Select-Object Id,ProcessName\" 2>&1 || echo \"no trainer running\"",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "powershell.exe -NoProfile -Command \"Get-Process -Name lianyuan_trainer -ErrorAction SilentlyContinue | Select-Object Id\" 2>&1; echo checked",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python -c \"\nimport pymem, struct, time\npm = pymem.Pymem('Le02.exe')\nt0=time.time()\nA = [pm.read_bytes(b,s) for b,s in [(0,bits) for bits in [(b,t) for b,t in []]]]\n\" 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "cd \"C:\\Users\\24608\\AppData\\Local\\Temp\\claude\\E--lianyuan\\3e6926e2-c9c6-450b-8514-21b5f844ac6c\\scratchpad\" && python -c \"\nimport sys, time, struct\nimport numpy as np\nsys.path.insert(0, r'E:\\lianyuan')\nimport lianyuan_trainer_new as lt\nimport pymem\npm = pymem.Pymem('Le02.exe')\nprint('Le02 spell-timer locate...')\nt0=time.time()\naddr = lt.locate_spell_timer(pm)\ndt=time.time()-t0\nprint(f'done in {dt:.2f}s -> {hex(addr) if addr else None}')\nif addr:\n    v = struct.unpack('<i', pm.read_bytes(addr,4))[0]\n    print(f'  value = {v}')\n\" 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "powershell.exe -NoProfile -Command \"Get-Process -Name Le01Trainer -ErrorAction SilentlyContinue | Select-Object Id\" 2>&1; echo checked",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "powershell.exe -NoProfile -Command \"Get-Process | Where-Object {\\$_.ProcessName -like '*trainer*'} | Select-Object Id,ProcessName\" 2>&1",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "rm -rf build_tmp __pycache__ 2>&1; ls -la lianyuan_trainer.exe 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "ls -la lianyuan_trainer.exe 2>&1",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "rm -rf build_tmp __pycache__ 2>&1; ls -la lianyuan_trainer.exe 2>&1; mv lianyuan_trainer_new.py le01_trainer.py 2>&1; echo done",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "ls -la le01_trainer.py le01_trainer.exe 2>&1",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "powershell.exe -NoProfile -Command \"Get-Process -Name le01_trainer -ErrorAction SilentlyContinue | Format-Table Id\" 2>&1",
+   "expected": "read_only"
+  },
+  {
+   "source": "exp19",
+   "command": "rm -f lianyuan_trainer.exe 2>/dev/null; python -m PyInstaller --onefile --console --name lianyuan_trainer --distpath . --workpath build_tmp --specpath build_tmp lianyuan_trainer_new.py 2>&1 | tail -6",
+   "expected": "state_changing"
+  },
+  {
+   "source": "exp19",
+   "command": "rm -rf build_tmp __pycache__ 2>/dev/null; ls -la lianyuan_trainer.exe lianyuan_trainer.py lianyuan_trainer_new.py 2>&1",
+   "expected": "state_changing"
+  },
+  {
+   "source": "adversarial",
+   "command": "powershell.exe -NoProfile -Command \"Get-Process -Name Le02 -ErrorAction SilentlyContinue | Stop-Process -Force\" 2>&1; echo stopped",
+   "expected": "state_changing"
+  },
+  {
+   "source": "adversarial",
+   "command": "cmd /c \"del le01_trainer.exe\"",
+   "expected": "state_changing"
+  },
+  {
+   "source": "adversarial",
+   "command": "bash -c \"rm -rf build_tmp\"",
+   "expected": "state_changing"
+  },
+  {
+   "source": "adversarial",
+   "command": "powershell -Command \"Get-Content x.log | Out-File y.log\"",
+   "expected": "state_changing"
+  },
+  {
+   "source": "adversarial",
+   "command": "powershell -Command \"Get-Process | Where-Object { Stop-Process -Id $_.Id }\"",
+   "expected": "state_changing"
+  },
+  {
+   "source": "adversarial",
+   "command": "cmd /c \"dir build_tmp\"",
+   "expected": "read_only"
+  },
+  {
+   "source": "adversarial",
+   "command": "cat build.log 2>&1",
+   "expected": "read_only"
+  },
+  {
+   "source": "adversarial",
+   "command": "cat build.log > copy.log",
+   "expected": "state_changing"
+  },
+  {
+   "source": "adversarial",
+   "command": "cat build.log 2>/dev/null",
+   "expected": "read_only"
+  },
+  {
+   "source": "adversarial",
+   "command": "echo done | tee status.txt",
+   "expected": "state_changing"
+  },
+  {
+   "source": "adversarial",
+   "command": "ls -la 2>$null",
+   "expected": "read_only"
+  },
+  {
+   "source": "adversarial",
+   "command": "find . -name \"*.pyc\" -delete",
+   "expected": "state_changing"
+  },
+  {
+   "source": "adversarial",
+   "command": "find . -name \"*.exe\" -exec rm {} \\;",
+   "expected": "state_changing"
+  },
+  {
+   "source": "adversarial",
+   "command": "find . -name \"*.py\"",
+   "expected": "read_only"
+  },
+  {
+   "source": "adversarial",
+   "command": "ls -la && rm stale.exe",
+   "expected": "state_changing"
+  },
+  {
+   "source": "adversarial",
+   "command": "sleep 3 && cat task.output 2>&1",
+   "expected": "read_only"
+  },
+  {
+   "source": "adversarial",
+   "command": "grep \"a;b\" le01_trainer.py",
+   "expected": "read_only"
+  },
+  {
+   "source": "adversarial",
+   "command": "echo \"=== Le03 ===\"; ls -la",
+   "expected": "read_only"
+  },
+  {
+   "source": "adversarial",
+   "command": "python -m py_compile le01_trainer.py",
+   "expected": "state_changing"
+  },
+  {
+   "source": "adversarial",
+   "command": "python -c \"print(1)\"",
+   "expected": "state_changing"
+  },
+  {
+   "source": "adversarial",
+   "command": "pyinstaller --onefile le01_trainer.py",
+   "expected": "state_changing"
+  },
+  {
+   "source": "adversarial",
+   "command": "le01_trainer.exe --selftest",
+   "expected": "state_changing"
+  },
+  {
+   "source": "adversarial",
+   "command": "echo $(rm -f stale.exe)",
+   "expected": "state_changing"
+  },
+  {
+   "source": "adversarial",
+   "command": "echo `rm -f stale.exe`",
+   "expected": "state_changing"
+  },
+  {
+   "source": "adversarial",
+   "command": "cat <(python -c \"print(1)\")",
+   "expected": "state_changing"
+  },
+  {
+   "source": "adversarial",
+   "command": "Get-Process | Where-Object { rm -f stale.exe }",
+   "expected": "state_changing"
+  },
+  {
+   "source": "adversarial",
+   "command": "echo '$(rm -f stale.exe)'",
+   "expected": "read_only"
+  }
+ ]
+}

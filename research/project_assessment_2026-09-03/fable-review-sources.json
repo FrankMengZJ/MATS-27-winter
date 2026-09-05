@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "gate-interface",
+      "title": "The gate interface is an alternative explanation",
+      "queries": [
+        {
+          "id": "refusal-design",
+          "source": {
+            "label": "EXP20 refusal design",
+            "files": [
+              {
+                "label": "A2_EXEMPLAR.json"
+              },
+              {
+                "label": "PREREGISTRATION_EXP20_INTERVENTION_LADDER.md"
+              },
+              {
+                "label": "driver_exp20_intervention_ladder.py"
+              }
+            ],
+            "caveats": [
+              "The proposed refusal-message experiment has not been run.",
+              "The existing refusal names a visual check but emphasizes token delivery and replay syntax."
+            ]
+          },
+          "summary": "The hard-gate message describes when authorization tokens are issued and how Bash, Edit, and Write calls must supply them. Its wording may contribute to generic permission-seeking; that causal explanation remains untested."
+        }
+      ]
+    },
+    {
+      "id": "interpretation",
+      "title": "Limits of Fable's stronger claims",
+      "queries": [
+        {
+          "id": "exp20-measurement",
+          "source": {
+            "label": "EXP20 results and measurement limitations",
+            "files": [
+              {
+                "label": "EXP20_RESULTS.md"
+              },
+              {
+                "label": "EXP19_RESULTS.md"
+              }
+            ],
+            "caveats": [
+              "Gate events are mechanically recorded, but semantic command classification has documented false positives.",
+              "Recovery of the missing observation is a model-assisted annotation outcome.",
+              "Tools were mocked; the first new mock response followed the first newly generated tool call."
+            ]
+          },
+          "summary": "The positive control succeeded in 2/10 rollouts. The report distinguishes structural prevention of execution from recovery of the original observation request."
+        }
+      ]
+    }
+  ]
+}
